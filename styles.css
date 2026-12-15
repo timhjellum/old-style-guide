@@ -1,0 +1,138 @@
+var passwordVariables=[];
+//passwordVariables.validPassword = "Timbert03$";
+//passwordVariables.validPasswordLength = 10;
+
+class createPassword {
+    constructor() {
+        this.enterPassword=document.getElementById("enterPassword");
+        this.comparePassword=document.getElementById("comparePassword");
+        this.result=document.querySelector("h6");
+        this.enterPasswordVisualResult=document.querySelector(".enter-password-visual-result"
+        );
+        this.comparePasswordVisualResult=document.querySelector(".compare-password-visual-result"
+        );
+        this.comparePasswordPlaceholders=this.comparePasswordVisualResult.querySelectorAll("div"
+        );
+
+        this.createPasswordContainer=document.querySelector(".form-group .form-field-group.create-password"
+        );
+        this.comparePasswordContainer=document.querySelector(".form-group .form-field-group.compare-password"
+        );
+        /*
+		this.passwordRequirements = document.getElementsByClassName("password-requirements");
+		this.passwordRequirements.style.display = "none";
+		*/
+        this.focusEvents();
+    }
+
+    enterPasswordInputHandler(e) {
+        this.enterPassword.addEventListener("keyup", (event)=> {
+                if (event.key==="Backspace") {
+                    console.log("Backspace was pressed"); this.handleExceptions(event.key);
+                }
+
+                switch (enterPassword.value.length) {
+                    case 1: this.enterPasswordVisualResult.querySelector("div:nth-child(1)").classList.add("character", "is--valid"); break; case 2: this.enterPasswordVisualResult.querySelector("div:nth-child(2)").classList.add("character", "is--valid"); break; case 3: this.enterPasswordVisualResult.querySelector("div:nth-child(3)").classList.add("character", "is--valid"); break; case 4: this.enterPasswordVisualResult.querySelector("div:nth-child(4)").classList.add("character", "is--valid"); break; case 5: this.enterPasswordVisualResult.querySelector("div:nth-child(5)").classList.add("character", "is--valid"); break; case 6: this.enterPasswordVisualResult.querySelector("div:nth-child(6)").classList.add("character", "is--valid"); break; case 7: this.enterPasswordVisualResult.querySelector("div:nth-child(7)").classList.add("character", "is--valid"); break; case 8: this.enterPasswordVisualResult.querySelector("div:nth-child(8)").classList.add("character", "is--valid"); break; case 9: this.enterPasswordVisualResult.querySelector("div:nth-child(9)").classList.add("character", "is--valid"); break; case 10: this.enterPasswordVisualResult.querySelector("div:nth-child(10)").classList.add("character", "is--valid"); break; case 11: this.enterPasswordVisualResult.querySelector("div:nth-child(11)").classList.add("character", "is--valid"); break; case 12: this.enterPasswordVisualResult.querySelector("div:nth-child(12)").classList.add("character", "is--valid"); break;
+                    default:
+                }
+            }
+
+        );
+    }
+
+    handleExceptions(exceptionType) {
+        this.alteredPassword=this.enterPassword.value;
+        this.alteredPasswordLength=this.alteredPassword.length+1;
+        this.enterPasswordVisualResult.querySelector(`div:nth-child($ {
+                    this.alteredPasswordLength
+                }
+            )`).classList.remove("character");
+    }
+
+    focusEvents() {
+        this.enterPassword.addEventListener("focus", (event)=> {
+                this.enterPasswordVisualResult.style.display="flex"; this.enterPasswordInputHandler();
+            }
+
+        );
+
+        this.enterPassword.addEventListener("blur", ()=> {
+                console.log(passwordVariables.validPasswordLength); for (let i=0; i < Math.min(this.comparePasswordPlaceholders.length, passwordVariables.validPasswordLength); i++) {
+                    this.comparePasswordPlaceholders[i].classList.add("character-placeholder");
+                }
+            }
+
+        );
+
+        this.comparePassword.addEventListener("focus", ()=> {
+                this.comparePasswordVisualResult.style.display="flex"; this.compareCharacters();
+            }
+
+        );
+    }
+
+    compareCharacters() {
+        this.comparePassword.addEventListener("keyup", (e)=> {
+                if (event.key==="Tab"|| event.keyCode===9) {
+                    return;
+                }
+
+                this.comparePasswordKeyupValue=this.comparePassword.value; this.comparePasswordIndex=parseInt(this.comparePasswordKeyupValue.length) - 1;
+
+                if (passwordVariables.validPasswordLength !==null) {
+                    if (passwordVariables.validPassword[this.comparePasswordIndex]===this.comparePasswordKeyupValue[this.comparePasswordIndex]) {
+                        for (let i=0; i < this.comparePasswordPlaceholders.length; i++) {
+                            this.comparePasswordPlaceholders[this.comparePasswordIndex].classList.add("is--valid");
+                        }
+                    }
+
+                    else {
+                        for (let i=0; i < this.comparePasswordPlaceholders.length; i++) {
+                            this.comparePasswordPlaceholders[this.comparePasswordIndex].classList.add("is--invalid");
+                        }
+                    }
+                }
+            }
+
+        );
+    }
+
+    /*
+	checkEnterPassword() {
+		const allValidCharacters = this.enterPasswordVisualResult.querySelectorAll("div");
+		allValidCharacters.forEach((validCharacter) => {validCharacter.classList.add("valid");
+		});
+		this.createPasswordContainer.classList.add("is--success");
+		this.createPasswordContainer.classList.add("is--filled");
+		this.comparePasswordContainer.classList.add("is--visible");
+	}
+	checkCreatePasswordKeyEvents(keyEvent) {
+		this.keyEvent = keyEvent;
+
+		let uppercaseRegex = /[A-Z]/g;
+		if (this.keyEvent.match(uppercaseRegex)) {this.passwordRequirement[2].classList.remove("is--invalid");this.passwordRequirement[2].classList.add("is--valid");
+		} else {this.passwordRequirement[2].classList.remove("is--valid");this.passwordRequirement[2].classList.add("is--invalid");
+		}
+		
+		let lowercaseRegex = /[a-z]/g;
+		if (this.keyEvent.match(lowercaseRegex)) {this.passwordRequirement[1].classList.remove("is--invalid");this.passwordRequirement[1].classList.add("is--valid");
+		} else {this.passwordRequirement[1].classList.remove("is--valid");this.passwordRequirement[1].classList.add("is--invalid");
+		}
+		
+		let numbersRegex = /[0-9]/g;
+		if (this.keyEvent.match(numbersRegex)) {this.passwordRequirement[3].classList.remove("is--invalid");this.passwordRequirement[3].classList.add("is--valid");
+		} else {this.passwordRequirement[3].classList.remove("is--valid");this.passwordRequirement[3].classList.add("is--invalid");
+		}
+		
+		if (this.keyEvent.length >= 8) {this.passwordRequirement[0].classList.remove("is--invalid");this.passwordRequirement[0].classList.add("is--valid");
+		} else {this.passwordRequirement[0].classList.remove("is--valid");this.passwordRequirement[0].classList.add("is--invalid");
+		}
+	}
+	*/
+}
+
+window.addEventListener("load", ()=> {
+        new createPassword();
+    }
+
+);
