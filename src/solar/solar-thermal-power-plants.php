@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>Solar thermal-electric power systems collect and concentrate sunlight to produce the high temperatures needed to generate electricity. All solar thermal-electric power systems have solar energy collectors with two main components: <em>reflectors</em> (mirrors) that capture and focus sunlight and <em>receivers</em>, which receive the sunlight from the reflectors. In most types of systems, a heat-transfer fluid is heated and circulated in the receiver and used to produce steam. The steam is converted into mechanical energy in a turbine, which powers a generator to produce electricity. Solar thermal power systems have tracking systems that keep sunlight focused onto the receiver throughout the day as the sun changes position in the sky. Solar thermal power plants usually have a large field, or array, of collectors that supply heat to a turbine and generator. Several solar thermal power facilities in the United States have two or more solar power plants with separate arrays and generators.</p>
 
@@ -121,13 +121,13 @@
 						<p>The United States has no utility-scale solar dish-engine projects in commercial operation.</p>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in solar section; this is shared across solar pages -->
+	<!--     Also in solar section; this is shared across solar pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -139,7 +139,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -149,7 +149,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 					
 			
 						<p>Biofuels that have similar properties to and can be used for the same purposes as <a href="/tools/glossary/index.php?id=Distillate%20fuel%20oil">petroleum distillate fuels</a> include biodiesel, renewable diesel, renewable jet/aviation fuel, and renewable heating oil. Along with fuel ethanol, they qualify for the U.S. <a href="https://www.epa.gov/renewable-fuel-standard-program">Renewable Fuel Standard (RFS) Program</a> and may also qualify for state government <a href="https://afdc.energy.gov/laws/state">fuel standards and programs</a>.</p>
@@ -35,7 +35,7 @@
 							
 																		
 							
-								<!--<div class="article-image-slide">
+			<!--     <div class="article-image-slide">
 									<div class="article-chart" id="feedstocks-for-biofuels-production"></div>
 									<p class="click-to-enlarge"><a class="enlarge-chart" href="#feedstocks-for-biofuels-production"> <span class="ico magnify"></span>Click to enlarge</a></p>
 								</div>-->
@@ -60,13 +60,13 @@
 								
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biofuels section; this is shared across biofuels pages -->
+	<!--     Also in biofuels section; this is shared across biofuels pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -82,7 +82,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -92,7 +92,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

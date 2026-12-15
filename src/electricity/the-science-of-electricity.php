@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Everything is made of atoms</h2>
 
 						<p>To understand electricity, it helps to know a little about <em>atoms</em>. Atoms are the tiny building blocks that make up everything in the universe—every star, every tree, every animal, and humans, too. Air and water are also made of atoms. Atoms are incredibly small; millions of them could fit on the head of a pin.</p>
@@ -78,13 +78,13 @@
 
 						<p>Lightning is also a form of electricity. Lightning is electrons moving from one cloud to another or electrons jumping from a cloud to the ground.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -94,7 +94,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

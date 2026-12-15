@@ -101,9 +101,9 @@ class FancyApps {
 		window.addEventListener('resize', getDebounce(runCarousel, 300))
 		window.addEventListener('load', runCarousel)
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 enlarge image            $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 enlarge image            $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.bind('.enlarge-image', {
 			type: 'image',
@@ -144,9 +144,9 @@ class FancyApps {
 			}
 		});
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 enlarge chart            $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 enlarge chart            $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.bind('.enlarge-chart', {
 			type: 'inline',
@@ -180,9 +180,9 @@ class FancyApps {
 			}
 		})
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 enlarge content          $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 enlarge content          $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.bind('.enlarge-content', {
 			type: 'inline',
@@ -204,9 +204,9 @@ class FancyApps {
 
 		})
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$          bind lightbox to FancyApps v4          $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $          bind lightbox to FancyApps v4          $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		var hasLightbox = document.getElementsByClassName('lightbox')
 		for (var i = 0; i < hasLightbox.length; i++) {
@@ -224,9 +224,9 @@ class FancyApps {
 		}
 
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ iframe $$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $ $ $ $ iframe  $ $ $ $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 		var hasiFrame = document.getElementsByClassName('iframe');
 		for (var i = 0; i < hasiFrame.length; i++) {
 			const href = hasiFrame[i].getAttribute('href');
@@ -247,9 +247,9 @@ class FancyApps {
 		}
 
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$                FancyApps Defaults               $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $                FancyApps Defaults               $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.defaults.hideScrollbar = true
 		Fancybox.defaults.ScrollLock = false

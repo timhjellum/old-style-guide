@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>How do recent gasoline prices compare with historical prices?</h2>
 
@@ -44,13 +44,13 @@
 							<li><a href="/outlooks/aeo/"><em>Annual Energy Outlook</em> (AEO)</a>&mdash;This report includes projections for average real and nominal prices for U.S. retail gasoline out to the year 2050. You can find these projections in the Counterfactual Baseline case <a href="/outlooks/aeo/tables_ref.php">Table 12. Petroleum and Other Liquids Prices</a> and in the <a href="/outlooks/aeo/tables_side_xls.php">side cases</a>.</li> 
 						</ul>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in gasoline section; this is shared across gasoline pages -->
+	<!--     Also in gasoline section; this is shared across gasoline pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -61,7 +61,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -70,7 +70,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

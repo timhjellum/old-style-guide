@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>The industrial sector consists of all facilities and equipment used for producing, processing, or assembling goods. The industrial sector includes <a href="/tools/glossary/index.php?id=Manufacturing">manufacturing</a>, agriculture (farming), construction, fishing, forestry, and mining (which includes oil and natural gas extraction).</p>
 
@@ -57,13 +57,13 @@
 <p><sup>1</sup> 2018 is the most recent year for which MECS data are available.</p>
 
 						<p><em>Last reviewed: January 15, 2025</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in use of energy section; this is shared across use of energy pages -->
+	<!--     Also in use of energy section; this is shared across use of energy pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -74,7 +74,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -84,7 +84,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

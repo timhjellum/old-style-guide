@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>There are five main types of renewable energy</h2>
 
@@ -39,7 +39,7 @@
 								<li>Residues from forestry operations and lumber, paper, and furniture mills for use as industrial process heat and to generate electricity</li>
 								<li>Fuel wood and wood pellets for space heating and cooking in homes and businesses</li>
 								</ul>
-							<!---  SUPPRESS The largest single source of wood energy in the United States is <em>black liquor</em>, a residue of pulp, paper, and paperboard production. Wood pellets are mostly used for heating homes in the United States. The United States also <a href="/biofuels/biomass/#dashboard">exports wood pellets (densified biomass) to Europe</a>./!--->
+		<!--     -  SUPPRESS The largest single source of wood energy in the United States is <em>black liquor</em>, a residue of pulp, paper, and paperboard production. Wood pellets are mostly used for heating homes in the United States. The United States also <a href="/biofuels/biomass/#dashboard">exports wood pellets (densified biomass) to Europe</a>./!--->
 						</li>
 						</ul>
 						
@@ -89,13 +89,13 @@
 	
 						<br>					
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in renewable sources section; this is shared across renewable sources pages -->
+	<!--     Also in renewable sources section; this is shared across renewable sources pages -->
                         <?php include('includes/sidenav.inc');?>
 					
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -109,7 +109,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -119,7 +119,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

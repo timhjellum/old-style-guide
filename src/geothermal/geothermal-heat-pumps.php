@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Geothermal heat pumps heat and cool buildings</h2>
 						
 						<p>Although air temperatures above ground change throughout the day and with the seasons, the temperature of the earth 10 feet below ground is surprisingly steady, between 50 degrees Fahrenheit (°F) and 60°F. For much of the United States, the soil temperature is usually warmer than the air temperature in winter and cooler than in summer. Geothermal heat pumps use the earth's steady temperature to heat and cool buildings.</p>
@@ -49,13 +49,13 @@
 						<p>According to the U.S. Environmental Protection Agency (EPA), geothermal heat pumps are the most energy-efficient, environmentally friendly, and cost-effective systems for heating and cooling buildings. Many types of buildings can use geothermal heat pumps, including homes, office buildings, schools, and hospitals.</p>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in geothermal section; this is shared across geothermal pages -->
+	<!--     Also in geothermal section; this is shared across geothermal pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -66,7 +66,7 @@
 						</div>
 						
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

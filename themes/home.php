@@ -1,4 +1,6 @@
-<h1 class="eia-h1">Themes</h1>
+<div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Themes</h1>
 <p class="eia-para"></p>
 <h2 class="eia-h2">Theme Rules</h2>
 <p>Theme Rules aren't as often used within a project and because of that, they aren't included as part of the core types. Some projects may have a need for them, though, as we did when working on Yahoo! Mail.</p>

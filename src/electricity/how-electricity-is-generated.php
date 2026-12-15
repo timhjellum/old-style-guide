@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>An electric generator is a device that converts a form of energy into electricity. There are many different types of electricity generators. Most electricity generation is from generators that are based on scientist <a href="/kids/history-of-energy/famous-people/faraday.php">Michael Faraday’s</a> discovery in 1831. He found that moving a magnet inside a coil of wire makes (induces) an electric current flow through the wire. He made the first electricity generator, called a <a href="https://en.wikipedia.org/wiki/Electric_generator#Faraday_disk_generator">Faraday disk</a>, which operates on the relationship between magnetism and electricity and led to the design of the electromagnetic generators we use today.</p>
 
@@ -33,15 +33,15 @@
 						<p>Most U.S. and world electricity generation is from electric power plants that use a <a href="/tools/glossary/index.php?id=Turbine"><em> turbine</em></a> to drive electricity generators. In a turbine generator, a moving fluid&mdash;water, steam, combustion gases, or air&mdash;pushes a series of blades mounted on a rotor shaft. The force of the fluid on the blades spins (rotates) the rotor shaft of a generator. The generator, in turn, converts the mechanical (kinetic) energy of the rotor to electrical energy. Different types of turbines include steam turbines, combustion (gas) turbines, hydroelectric turbines, and wind turbines.</p>
 
 						<div class="article-image">
-							<!---<div class="article-image-slide">/!--->
+		<!--     -<div class="article-image-slide">/!--->
 							<div class="image-img">
 							<img src="electricity/images/electricity-generation-turbine.png" alt="Diagram of an electric turbine generator."/>
 							</div>
-							<!---</div>/!--->
-							<!---  SUPPRESS<div class="article-image-slide">
+		<!--     -</div>/!--->
+		<!--     -  SUPPRESS<div class="article-image-slide">
 							<p class="image-source">Source: U.S. Energy Information Administration (public domain)</p>/!--->
 							</div>
-						<!---</div>/!--->
+	<!--     -</div>/!--->
 
 						<p><a href="/tools/glossary/index.php?id=Steam%20turbine">Steam turbines</a> are used to generate most of the world’s electricity, and they accounted for about 42% of U.S. electricity generation in 2022. Most steam turbines have a boiler where fuel is burned to produce hot water and steam in a heat exchanger, and the steam powers a turbine that drives a generator. <a href="nuclear/nuclear-power-plants-types-of-reactors.php"> Nuclear power reactors</a> use nuclear fuel rods to produce steam. <a href="solar/solar-thermal-power-plants.php">Solar thermal power plants</a> and most <a href="geothermal/geothermal-power-plants.php">geothermal power plants</a> use steam turbines. Most of the <a href="electricity/electricity-in-the-us-top-10.php">largest U.S. electric power plants</a> use steam turbines.</p>
 						
@@ -203,13 +203,13 @@
 	</div>
 			
 					<p><em>Last updated: October 31, 2023, with data available at the time of update.</em></p>
-					<!--end EE page content-->
+<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -220,7 +220,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -229,7 +229,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

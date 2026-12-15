@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p class="list-header">The price that consumers pay for natural gas has two main components, which include various taxes and fees: <sup>1</sup></p>
 						<ul>
@@ -77,13 +77,13 @@
 						<div class="footnotes"><p><sup>1</sup> Unless otherwise indicated, prices are <a href=" /tools/glossary/index.php?id=Nominal price ">nominal prices</a> or prices that have not been adjusted to remove the effect of changes in the purchasing power of the U.S. dollar. Prices that are adjusted for changes in the purchasing power of the U.S. dollar are identified as <a href=" /tools/glossary/index.php?id=Real price">real prices</a>.</p></div>
 						
 						<p><em>Last updated: December 21, 2023, with data available at the time of update.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in natural gas section; this is shared across natural gas pages -->
+	<!--     Also in natural gas section; this is shared across natural gas pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -96,7 +96,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -106,7 +106,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

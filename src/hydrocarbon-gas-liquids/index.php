@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 					
 						<h2>What are hydrocarbon gas liquids?</h2>
 						<p >Natural gas and crude oil are mixtures of different hydrocarbons. <a href="/tools/glossary/index.php?id=Hydrocarbon">Hydrocarbons</a> are molecules of carbon and hydrogen in various combinations. <a href="/tools/glossary/index.php?id=Hydrocarbon%20gas%20liquids"><em>Hydrocarbon gas liquids</em> (HGL)</a> are hydrocarbons that occur as gases at atmospheric pressure and as liquids under higher pressures. HGLs can also be liquefied by cooling. The specific pressures and temperatures at which the gases liquefy vary by type of HGL. HGLs may be described as being <em>light</em> or <em>heavy</em> according to the number of carbon atoms and hydrogen atoms in an HGL molecule.</p>
@@ -98,13 +98,13 @@
 						</div>
 						
 						<p><em>Last updated: December 26, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
+	<!--     Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -118,7 +118,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -128,7 +128,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

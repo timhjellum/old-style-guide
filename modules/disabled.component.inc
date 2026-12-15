@@ -1,12 +1,14 @@
 
-  <h1 class="eia-h1">Disabled</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Disabled</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 -->
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 	<div class="l-row l-two-col-left-wide">
 		<div class="primary l-col form-area">
 
@@ -39,8 +41,8 @@
 </dl>
 -->
 <!-- Example -->
-<h3 class="eia-h3">Example</h3>
-<div class="eia-card">
+<div class="example__preview">
+
 	<div class="l-row l-two-col-left-wide">
 		<div class="primary l-col form-area">
 
@@ -56,13 +58,13 @@
 	<div class="l-col"></div>
 </div>
 <!-- HTML -->
-<h3 class="eia-h3">HTML</h3>
+
 <pre><code class="language-html" id="Disabled"></code></pre>
 <!-- Copy Button -->
 <p>
-	<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Disabled">
+<!--  button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Disabled">
 		<span></span>Copy to clipboard
-	</button>
+	</button -->
 </p>
 </div>
 	</section>

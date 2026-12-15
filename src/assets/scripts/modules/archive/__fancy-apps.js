@@ -7,9 +7,9 @@ class FancyApps {
 	constructor() {
 
 		Carousel.Plugins.Autoplay = Autoplay;
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$                     Debounce                    $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $                     Debounce                    $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		function debounce(func, time) {
 			var time = time || 100 // 100 by default if no param
@@ -21,9 +21,9 @@ class FancyApps {
 			}
 		}
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 Multi Carousel           $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 Multi Carousel           $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		const multiCarousel = document.querySelector('.carousel.multi');
 		const homeCarousel = document.querySelector('.carousel.home');
@@ -84,9 +84,9 @@ class FancyApps {
 				);
 			}
 
-			/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-			/* $$$$$           FancyApps v4 Home Carousel            $$$$$ */
-			/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+			/* $ $ $ $ $ $ $ $ $ $ */
+			/* $           FancyApps v4 Home Carousel            $ */
+			/* $ $ $ $ $ $ $ $ $ $ */
 
 			if (typeof homeCarousel != 'undefined' && homeCarousel != null) {
 				const homeCarousel = new Carousel(
@@ -115,9 +115,9 @@ class FancyApps {
 
 			}
 
-			/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-			/* $$$$$      FancyApps v4 Energy Outlook Carousel       $$$$$ */
-			/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+			/* $ $ $ $ $ $ $ $ $ $ */
+			/* $      FancyApps v4 Energy Outlook Carousel       $ */
+			/* $ $ $ $ $ $ $ $ $ $ */
 
 			if (typeof energyOutlooksCarousel != 'undefined' && energyOutlooksCarousel != null) {
 				var energyOutlooksSettings = {
@@ -160,9 +160,9 @@ class FancyApps {
 		window.addEventListener('resize', getDebounce(runCarousel, 300))
 		window.addEventListener('load', runCarousel)
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 enlarge image            $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 enlarge image            $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.bind('.enlarge-image', {
 			type: 'image',
@@ -189,9 +189,9 @@ class FancyApps {
 			}
 		});
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 enlarge chart            $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 enlarge chart            $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.bind('.enlarge-chart', {
 			type: 'inline',
@@ -235,9 +235,9 @@ class FancyApps {
 			}
 		})
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$           FancyApps v4 enlarge content          $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $           FancyApps v4 enlarge content          $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.bind('.enlarge-content', {
 			type: 'inline',
@@ -253,9 +253,9 @@ class FancyApps {
 
 		})
 */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$          bind lightbox to FancyApps v4          $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $          bind lightbox to FancyApps v4          $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		var hasLightbox = document.getElementsByClassName('lightbox')
 		for (var i = 0; i < hasLightbox.length; i++) {
@@ -273,9 +273,9 @@ class FancyApps {
 		}
 
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ iframe $$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $ $ $ $ iframe  $ $ $ $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 		var hasiFrame = document.getElementsByClassName('iframe');
 		for (var i = 0; i < hasiFrame.length; i++) {
 			const href = hasiFrame[i].getAttribute('href');
@@ -297,9 +297,9 @@ class FancyApps {
 		}
 
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$      FancyApps v4 Primary Navigation / Menu     $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $      FancyApps v4 Primary Navigation / Menu     $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 		if (document.querySelector('.nav-primary-item-link')) {
 			var selectedNavItem = ''
 			const mainCarousel = new Carousel(document.querySelector('#mainCarousel'), {
@@ -386,9 +386,9 @@ document.querySelectorAll('.nav-primary-item-link.menu-toggle').forEach(function
 				});
 			});
 		}
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$                FancyApps Defaults               $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $                FancyApps Defaults               $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.defaults.hideScrollbar = true
 		Fancybox.defaults.ScrollLock = false

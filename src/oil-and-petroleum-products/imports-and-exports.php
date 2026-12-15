@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>The United States became a total petroleum net exporter in 2020</h2>
 
@@ -35,7 +35,7 @@
 						<p><!---  SUPPRESS Net imports (gross imports minus gross exports) of petroleum relative to petroleum consumption is one measure of how imports help meet domestic petroleum demand. /!--->After generally increasing every year from 1954 through 2005, U.S. gross and net total petroleum imports peaked in 2005. Since 2005, increased domestic petroleum production and increased petroleum exports have helped to reduce annual total petroleum net imports.</p>
 
 
-					<!---  SUPPRESS because it does not make sense when imports are less than consumption	
+<!--     -  SUPPRESS because it does not make sense when imports are less than consumption	
 						<div class="article-image">
 							<div class="article-image-slide wide">
 								<div class="article-chart" id="net-imports-petroleum-shares-consumption"></div>
@@ -135,14 +135,14 @@
 						</div>
 						
 						<p><em>Last updated: January 19, 2024, with data from the <a href="/petroleum/supply/annual/volume1/">Petroleum Supply Annual</a>, August 2023, and <a href="/totalenergy/data/monthly/#petroleum">Monthly Energy Review</a>, September 2023.</em> <!---  SUPPRESS ; data for 2022 are preliminary.</em>/!---></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     
 					<div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -158,7 +158,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -169,7 +169,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

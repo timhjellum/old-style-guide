@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 												
 					<p>Liquefied natural gas (LNG) is natural gas that has been cooled to a liquid state (<em>liquefied</em>), to about -260&deg; Fahrenheit, for shipping and storage. The volume of natural gas in a liquid state is about 600 times smaller than its volume in a gaseous state (in natural gas pipelines). The <em>liquefaction</em> process, developed in the 19<sup>th</sup> century, makes it possible to transport natural gas to places natural gas pipelines do not reach and to use natural gas as a transportation fuel.</p>
 
@@ -139,13 +139,13 @@
 
 					
 						<p><em>Last updated: June 21, 2024, with data from the <a href="/naturalgas/monthly/"><em>Natural Gas Monthly</em></a>, March 2024; preliminary data for 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in natural gas section; this is shared across natural gas pages -->
+	<!--     Also in natural gas section; this is shared across natural gas pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -160,7 +160,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -170,7 +170,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

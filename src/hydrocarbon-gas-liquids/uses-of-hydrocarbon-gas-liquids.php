@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Hydrocarbon gas liquids have many uses</h2>
 						<p><a href="/todayinenergy/index.php?tg=HGL%20(hydrocarbon%20gas%20liquid)">Hydrocarbon gas liquids (HGL)</a> are versatile products used in every end-use sector&mdash;residential, commercial, industrial (manufacturing and agriculture), transportation, and electric power. The chemical compositions of HGL <em>purity products</em> (HGL streams that are at least 90% of one type of HGL) are similar, but their uses vary.</p>
 
@@ -128,13 +128,13 @@
 						<p>The United States exports natural gasoline to Canada where it is used as a diluent (to reduce viscosity) for Canada's heavy crude oil so that it can be more easily moved in pipelines and railcars.</p>
 						
 						<p><em>Last updated: December 26, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
+	<!--     Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -149,7 +149,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -159,7 +159,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

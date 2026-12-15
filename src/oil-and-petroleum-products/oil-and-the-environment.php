@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>How does oil affect the environment?</h2>
 
@@ -74,13 +74,13 @@
 						<p>Some old offshore oil rigs are tipped over and left on the sea floor in a Rigs-to-Reefs program. Within a year after a rig is toppled, barnacles, coral, sponges, clams, and other sea creatures cover the rig. These artificial reefs attract fish and other marine life, and they increase fish populations and recreational fishing and diving opportunities.</p>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -90,7 +90,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

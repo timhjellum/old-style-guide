@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 
 						<h2>What are greenhouse gases?</h2>
 						
@@ -70,13 +70,13 @@
 
 						<p><a href="/tools/glossary/index.php?id=O#ozone">Ozone</a> is technically a greenhouse gas, but ozone can be helpful or harmful, depending on where it is in the earth's atmosphere. Ozone occurs naturally at higher elevations in the atmosphere (the <a href="/tools/glossary/index.php?id=Stratosphere">stratosphere</a>), where it blocks ultraviolet (UV) light, which is harmful to plant and animal life, from reaching the earth's surface. The protective benefits of stratospheric ozone outweigh its contribution to the greenhouse effect. The United States and countries all around the world ban and control production and use of several industrial gases that destroy atmospheric ozone and create holes in the ozone layer. You can learn more about ozone layer protection on the <a href="https://www.epa.gov/ozone-layer-protection">U.S Environmental Protection Agency's (EPA)</a> website. At lower elevations of the atmosphere (the <a href="/tools/glossary/index.php?id=Troposphere">troposphere</a>), ozone is harmful to human health. The EPA also has information about <a href="https://www.epa.gov/ground-level-ozone-pollution">ground-level ozone</a> pollution and what is being done to reduce ozone pollution.</p>
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in energy and the environment section; this is shared across energy and the environment pages -->
+	<!--     Also in energy and the environment section; this is shared across energy and the environment pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -86,7 +86,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

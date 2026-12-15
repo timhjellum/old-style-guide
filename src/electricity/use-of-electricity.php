@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Electricity consumption in the United States was about 4 trillion kilowatthours (kWh) in 2025</h2>
 
 						<p>Electricity is an essential part of modern life and just as important to the U.S. economy. We use electricity for lighting, heating, cooling, refrigeration, appliance and machinery operation, and public transportation systems. Total U.S. electricity consumption in 2025 was about 4.20 trillion kWh, the highest recorded and 14 times greater than electricity use in 1950. Total annual U.S. electricity consumption increased in all but 12 years between 1950 and 2025, and 9 of the years with year-over-year decreases occurred after 2007.</p>
@@ -110,7 +110,7 @@
 
 <p>In the <a href="/outlooks/ieo/"><em>International Energy Outlook 2023</em></a> Reference case, global electricity consumption is expected to increase in all <a href="/outlooks/aeo/data/browser/#/?id=22-IEO2023&region=6-0&cases=Reference&start=2020&end=2050&f=A&linechart=Reference-d230822.5-22-IEO2023.6-0~Reference-d230822.12-22-IEO2023.6-0~Reference-d230822.19-22-IEO2023.6-0~Reference-d230822.26-22-IEO2023.6-0&ctype=linechart&sourcekey=0">major energy end-use sectors</a> through 2050. Much of the increase is because, over time, we expect that electricity grids will expand in regions where access to an electricity grid is limited. For example, as electrification expands throughout China, India, and Africa and energy consumers gain access to electricity and, in turn, consume less end-use fossil fuels, electricity consumption increases. Efficiency improvements will offset some of the consumption increases, but increases in consumption due to electrification surpass decreases in consumption due to efficiency improvements.</p>
 
-						<!---  SUPPRESS NEED NEW CONENT- World electricity use may grow fastest in non-OECD countries</h2> <p>The member countries of the <a href="/tools/glossary/index.php?id=Organization%20for%20Economic%20Cooperation%20and%20Development%20%28OECD%29">Organization for Economic Cooperation and Development (OECD)</a> accounted for about 40% of total <a href="https://www.eia.gov/international/data/world/electricity/electricity-consumption?pd=2&p=0000002&u=0&f=A&v=mapbubble&a=-&i=none&vo=value&t=R&g=none&l=249--249&l=164--164&l=170--170&s=315532800000&e=1609459200000&">world electricity consumption in 2021</a>. In the <a href="/outlooks/ieo/"><em>International Energy Outlook 2023</em></a> Reference case. we project that , non-OECD country electricity consumption will grow about 2% per year and OECD member country electricity use will grow about 1% per year through 2050. OECD nations' share of world electricity use will be 33% in 2050./!---> 
+	<!--     -  SUPPRESS NEED NEW CONENT- World electricity use may grow fastest in non-OECD countries</h2> <p>The member countries of the <a href="/tools/glossary/index.php?id=Organization%20for%20Economic%20Cooperation%20and%20Development%20%28OECD%29">Organization for Economic Cooperation and Development (OECD)</a> accounted for about 40% of total <a href="https://www.eia.gov/international/data/world/electricity/electricity-consumption?pd=2&p=0000002&u=0&f=A&v=mapbubble&a=-&i=none&vo=value&t=R&g=none&l=249--249&l=164--164&l=170--170&s=315532800000&e=1609459200000&">world electricity consumption in 2021</a>. In the <a href="/outlooks/ieo/"><em>International Energy Outlook 2023</em></a> Reference case. we project that , non-OECD country electricity consumption will grow about 2% per year and OECD member country electricity use will grow about 1% per year through 2050. OECD nations' share of world electricity use will be 33% in 2050./!---> 
 						
 											
 
@@ -122,13 +122,13 @@
 						</div>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -142,7 +142,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -152,7 +152,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

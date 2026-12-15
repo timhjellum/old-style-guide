@@ -8,20 +8,22 @@
 	</nav>
 </aside>
 <main>
-	<h1 class="eia-h1">Color Palette</h1>
+	<div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Color Palette</h1>
 	<section>
-		<div class="eia-container">
-			<!-- h2 class="eia-h2"></h2 -->
-			<!-- p class="eia-para"></p -->
-			<h3 class="eia-h3">Example</h3>
-			<div class="eia-card">
-				<div class="l-margin-bottom eia-container-resizer">
-					<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-					<!-- $$$$$$$$$$     Default   $$$$$$$$$$ -->
-					<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+		
+<!--    h2 class="eia-h2"></h2 -->
+<!--    p class="eia-para"></p -->
+	<div class="example__preview">
+			
+				
+					
+<!--      Default    -->
+					
 					<h2 class="eia-h2">Default Colors</h2>
 					<div class=" uk-child-width-expand@s uk-text-center">
-						<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+	<!--      darker    -->
 						<div>
 							<div class="eia-card eia-dark-blue-60 swatch"></div>
 						</div>
@@ -31,7 +33,7 @@
 						<div>
 							<div class="eia-card eia-dark-blue-30 swatch"></div>
 						</div>
-						<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+	<!--      neutral   -->
 						<div>
 							<div class="eia-card eia-dark-blue-15 swatch"></div>
 						</div>
@@ -41,7 +43,7 @@
 						<div>
 							<div class="eia-card eia-light-blue-15 swatch"></div>
 						</div>
-						<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+	<!--      lighter   -->
 						<div>
 							<div class="eia-card eia-light-blue-30 swatch"></div>
 						</div>
@@ -54,13 +56,13 @@
 					</div>
 				</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$      red      $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  red       -->
+	
 	<section class="red">
-		<div class="eia-container">
+		
 			<div class=" uk-child-width-expand@s uk-text-center">
-				<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+<!--     darker    -->
 				<div>
 					<div class="eia-card eia-dark-red-60 swatch"></div>
 				</div>
@@ -70,7 +72,7 @@
 				<div>
 					<div class="eia-card eia-dark-red-30 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+<!--     neutral   -->
 				<div>
 					<div class="eia-card eia-dark-red-15 swatch"></div>
 				</div>
@@ -80,7 +82,7 @@
 				<div>
 					<div class="eia-card eia-light-red-15 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+<!--     lighter   -->
 				<div>
 					<div class="eia-card eia-light-red-30 swatch"></div>
 				</div>
@@ -93,13 +95,13 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$     green     $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  green      -->
+	
 	<section class="green">
-		<div class="eia-container">
+		
 			<div class=" uk-child-width-expand@s uk-text-center">
-				<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+<!--     darker    -->
 				<div>
 					<div class="eia-card eia-dark-green-60 swatch"></div>
 				</div>
@@ -109,7 +111,7 @@
 				<div>
 					<div class="eia-card eia-dark-green-30 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+<!--     neutral   -->
 				<div>
 					<div class="eia-card eia-dark-green-15 swatch"></div>
 				</div>
@@ -119,7 +121,7 @@
 				<div>
 					<div class="eia-card eia-light-green-15 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+<!--     lighter   -->
 				<div>
 					<div class="eia-card eia-light-green-30 swatch"></div>
 				</div>
@@ -132,13 +134,13 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$     yellow    $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  yellow     -->
+	
 	<section class="yellow">
-		<div class="eia-container">
+		
 			<div class=" uk-child-width-expand@s uk-text-center">
-				<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+<!--     darker    -->
 				<div>
 					<div class="eia-card eia-dark-yellow-60 swatch"></div>
 				</div>
@@ -148,7 +150,7 @@
 				<div>
 					<div class="eia-card eia-dark-yellow-30 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+<!--     neutral   -->
 				<div>
 					<div class="eia-card eia-dark-yellow-15 swatch"></div>
 				</div>
@@ -158,7 +160,7 @@
 				<div>
 					<div class="eia-card eia-light-yellow-15 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+<!--     lighter   -->
 				<div>
 					<div class="eia-card eia-light-yellow-30 swatch"></div>
 				</div>
@@ -171,13 +173,13 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$     orange    $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  orange     -->
+	
 	<section class="orange">
-		<div class="eia-container">
+		
 			<div class=" uk-child-width-expand@s uk-text-center">
-				<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+<!--     darker    -->
 				<div>
 					<div class="eia-card eia-dark-orange-60 swatch"></div>
 				</div>
@@ -187,7 +189,7 @@
 				<div>
 					<div class="eia-card eia-dark-orange-30 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+<!--     neutral   -->
 				<div>
 					<div class="eia-card eia-dark-orange-15 swatch"></div>
 				</div>
@@ -197,7 +199,7 @@
 				<div>
 					<div class="eia-card eia-light-orange-15 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+<!--     lighter   -->
 				<div>
 					<div class="eia-card eia-light-orange-30 swatch"></div>
 				</div>
@@ -210,13 +212,13 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$     brown    $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  brown     -->
+	
 	<section class="brown">
-		<div class="eia-container">
+		
 			<div class=" uk-child-width-expand@s uk-text-center">
-				<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+<!--     darker    -->
 				<div>
 					<div class="eia-card eia-dark-brown-60 swatch"></div>
 				</div>
@@ -226,7 +228,7 @@
 				<div>
 					<div class="eia-card eia-dark-brown-30 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+<!--     neutral   -->
 				<div>
 					<div class="eia-card eia-dark-brown-15 swatch"></div>
 				</div>
@@ -236,7 +238,7 @@
 				<div>
 					<div class="eia-card eia-light-brown-15 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+<!--     lighter   -->
 				<div>
 					<div class="eia-card eia-light-brown-30 swatch"></div>
 				</div>
@@ -250,12 +252,12 @@
 		</div>
 	</section>
 	<section class="purple">
-		<div class="eia-container">
-			<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-			<!-- $$$$$$$$$$     purple    $$$$$$$$$$ -->
-			<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+		
+			
+<!--    purple     -->
+			
 			<div class=" uk-child-width-expand@s uk-text-center">
-				<!-- $$$$$$$$$$$$  darker   $$$$$$$$$$$$ -->
+<!--     darker    -->
 				<div>
 					<div class="eia-card eia-dark-purple-60 swatch"></div>
 				</div>
@@ -265,7 +267,7 @@
 				<div>
 					<div class="eia-card eia-dark-purple-30 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  neutral  $$$$$$$$$$$$ -->
+<!--     neutral   -->
 				<div>
 					<div class="eia-card eia-dark-purple-15 swatch"></div>
 				</div>
@@ -275,7 +277,7 @@
 				<div>
 					<div class="eia-card eia-light-purple-15 swatch"></div>
 				</div>
-				<!-- $$$$$$$$$$$$  lighter  $$$$$$$$$$$$ -->
+<!--     lighter   -->
 				<div>
 					<div class="eia-card eia-light-purple-30 swatch"></div>
 				</div>
@@ -288,11 +290,11 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$   greyscale   $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  greyscale    -->
+	
 	<section class="greyscale">
-		<div class="eia-container">
+		
 			<h2 class="eia-h2">Greyscales</h2>
 
 			<div class=" uk-child-width-expand@s uk-text-center">

@@ -1,4 +1,4 @@
-<h2 id="" class="eia-h2 eia-margin-xlarge-top">Branded Checkbox</h2>
+<h2 class="example__title">Branded Checkbox</h2>
 <h5>Checkboxes</h5>
 <p>A toggle checkbox that can only be one of two states: checked or unchecked. The value is only submitted by the form if the checkbox is checked.</p>
 <!-- Live Examples -->
@@ -7,8 +7,8 @@
 	<dd><a>placeholder</a></dd>
 </dl>
 <!-- Example -->
-<h3 class="eia-h3">Example</h3>
-<div class="eia-card">
+<div class="example__preview">
+
 	<div class="l-row l-two-col-left-wide">
 		<div class="primary l-col form-area">
 			<ul class="checkbox-container">
@@ -30,11 +30,11 @@
 	<div class="l-col"></div>
 </div>
 <!-- HTML -->
-<h3 class="eia-h3">HTML</h3>
+
 <pre><code class="language-html" id="BrandedCheckbox"></code></pre>
 <!-- Copy Button -->
 <p>
-	<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#BrandedCheckbox">
+<!--  button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#BrandedCheckbox">
 		<span></span>Copy to clipboard
-	</button>
+	</button -->
 </p>

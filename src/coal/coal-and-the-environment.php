@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>Coal is an abundant fuel source that is relatively inexpensive to produce and convert to useful energy. However, producing and using coal affects the environment.</p>
 
@@ -80,13 +80,13 @@
 						<p>Reusing and recycling waste produced from burning coal can also reduce the environmental effects of coal production and consumption. Land that was previously used for coal mining can be reclaimed and used for airports, landfills, and golf courses. Waste products captured by scrubbers can be used to produce products such as cement and synthetic gypsum for wallboard.</p>
 						
 						<p><em>Last updated: April 17, 2024.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in coal section; this is shared across coal pages -->
+	<!--     Also in coal section; this is shared across coal pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -101,7 +101,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -111,7 +111,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

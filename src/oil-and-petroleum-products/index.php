@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>What is crude oil and what are petroleum products?</h2>
 						<p>We call crude oil and petroleum <em>fossil fuels</em> because they are mixtures of hydrocarbons that formed from the remains of animals and plants (diatoms) that lived millions of years ago in a marine environment before dinosaurs existed. Over millions of years, the remains of these animals and plants were covered by layers of sand, silt, and rock. Heat and pressure from these layers turned the remains into what we now call crude oil or petroleum. The word <em>petroleum</em> means rock oil or oil from the earth.</p>  
@@ -63,13 +63,13 @@
 						</div>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -80,7 +80,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -92,7 +92,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

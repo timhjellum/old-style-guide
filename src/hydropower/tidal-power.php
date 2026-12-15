@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Tidal power in the United States</h2>
 						
@@ -78,13 +78,13 @@
 						<p>A tidal fence has vertical-axis turbines mounted on the sea bed in a fence or row, similar to tidal turbines. Water passing through the turbines generates electricity.</p>
 						
 				
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in hydropower section; this is shared across hydropower pages -->
+	<!--     Also in hydropower section; this is shared across hydropower pages -->
                         <?php include('includes/sidenav.inc');?>
 
-							<!--Also on Energy Explained section-->
+		<!--     Also on Energy Explained section-->
 							<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -93,7 +93,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

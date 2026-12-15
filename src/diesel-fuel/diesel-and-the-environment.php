@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Diesel fuel engines</h2>
 
@@ -49,13 +49,13 @@
 
 						<p>In 2025, diesel (distillate) fuel consumption accounted for about 24%, or 452 million metric tons of <a href="https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T11.05#/?f=A&start=1973&end=2025&charted=12-4">total U.S. transportation sector CO<sub>2</sub> emissions</a> and about 9% of <a href="/totalenergy/data/browser/index.php?tbl=T11.01#/?f=A&start=1973&end=2025&charted=13">total U.S. energy-related CO<sub>2</sub> emissions</a>.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Diesel fuel section; this is shared across Diesel fuel pages -->
+	<!--     Also in Diesel fuel section; this is shared across Diesel fuel pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -67,7 +67,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -77,7 +77,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

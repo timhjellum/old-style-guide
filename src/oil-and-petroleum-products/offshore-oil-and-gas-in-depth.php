@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Offshore oil and natural gas production</h2>
 						
@@ -55,13 +55,13 @@
 						<p>Other types of energy technologies are operating or under development offshore in the United States, including <a href="wind/where-wind-power-is-harnessed.php">wind energy</a>, <a href="hydropower/wave-power.php">wave energy</a>, <a href="hydropower/tidal-power.php">tidal energy</a>, <a href="hydropower/ocean-thermal-energy-conversion.php">ocean thermal energy conversion</a>, and <a href="https://www.energy.gov/fe/science-innovation/oil-gas-research/methane-hydrate">methane gas hydrates</a>.
 						
 						<p><em>Last updated: April 16, 2024.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 							<li class="head"><h2>Learn more</h2></li>
@@ -78,7 +78,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -89,7 +89,7 @@
 						</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

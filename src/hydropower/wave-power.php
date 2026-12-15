@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Waves have a lot of energy</h2>
 						
@@ -62,13 +62,13 @@
 						<p>The United States has no commercially operating wave energy projects, but several research projects are underway or planned. The U.S. Department of Energy's <a href="https://openei.org/wiki/Marine_and_Hydrokinetic_Technology_Database">Marine and Hydrokinetic Technology Database</a> provides information on marine and hydrokinetic renewable energy in the United States and around the world.</p> 
 						
 						<p><em>Last updated: May 23, 2024.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in hydropower section; this is shared across hydropower pages -->
+	<!--     Also in hydropower section; this is shared across hydropower pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -81,7 +81,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -91,7 +91,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

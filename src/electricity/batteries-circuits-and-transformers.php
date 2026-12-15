@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Batteries produce electricity</h2>
 						<p>Batteries generate electricity using two different metals submerged in a chemical solution called an <em>electrolyte</em>. One end of the battery is attached to one of the metals, and the other end is attached to the other metal. A chemical reaction occurs between the metals and the electrolyte. This reaction causes one metal to release more electrons than the other. </p>
 						
@@ -68,13 +68,13 @@
 						<p>High-voltage transmission lines (the ones you see hanging between tall metal towers) carry electricity over long distances. Higher voltage electricity is more efficient and less expensive for long distance travel. Lower voltage electricity is safer to use in homes and businesses. Transformers play a crucial role by either increasing (stepping up) or reducing (stepping down) voltages as <a href="electricity/delivery-to-consumers.php">electricity travels from power plants</a> to homes and businesses.</p>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -85,7 +85,7 @@
 						</div>
 						
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

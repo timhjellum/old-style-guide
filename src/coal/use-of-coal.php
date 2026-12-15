@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>In 2022, about 513 million short tons (MMst) of coal were consumed in the United States. On an energy content basis, this was equal to about 9.8% of total U.S. energy consumption in 2022, or 9.85 quadrillion British thermal units, and the lowest percentage share since at least 1949. Although coal use was once common in the industrial, transportation, residential, and commercial sectors, today the primary use for coal in the United States is to generate electricity. The <a href="/tools/glossary/index.php?id=Electric%20power%20sector">electric power sector</a> has accounted for the majority of U.S. coal consumption since 1961.</p>
 						
@@ -93,13 +93,13 @@
 
 
 						<p><em>Last updated: September 14, 2023, with data from source reports as indicated; data for 2022 are preliminary.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in coal section; this is shared across coal pages -->
+	<!--     Also in coal section; this is shared across coal pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -117,7 +117,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -127,7 +127,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Gasoline prices may be higher in other regions</h2>
 						
 						<p>Gasoline prices vary over time and among states and regions. In addition to differences in state and local taxes, other factors contribute to regional differences in gasoline prices, including distance from supply, supply disruptions, retail competition, and operating costs.</p>
@@ -121,13 +121,13 @@
 						<p>California refineries need to run at near-full capacity to meet the state's gasoline demand. If more than one of its refineries experiences operating problems, California's gasoline prices can increase substantially. Even when supplies are available from other West Coast refineries, U.S. Gulf Coast refineries, or from foreign refineries, they can still take a relatively long time to arrive in California.</p>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in gasoline section; this is shared across gasoline pages -->
+	<!--     Also in gasoline section; this is shared across gasoline pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -140,7 +140,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -150,7 +150,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

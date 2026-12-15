@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Hydrogen production</h2>
 						
 						<p>To use hydrogen, it first must be separated from the other elements it’s combined with in molecules. Hydrogen can be produced from many different sources and in various ways for use as a fuel. The two most common methods to produce hydrogen are <em>steam-methane reforming</em> and <em>electrolysis</em> (splitting water with electricity). Researchers are exploring other hydrogen production methods, or <em>pathways</em>.</p>
@@ -72,14 +72,14 @@
 
 
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in hydrogen section; this is shared across hydrogen pages -->
+	<!--     Also in hydrogen section; this is shared across hydrogen pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -90,7 +90,7 @@
 								</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

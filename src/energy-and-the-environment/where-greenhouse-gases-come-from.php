@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>In the United States, most (about 74%) human-caused (<a href="/tools/glossary/index.php?id=Anthropogenic">anthropogenic</a>) greenhouse gas (GHG)</a> emissions come from burning fossil fuels&mdash;coal, natural gas, and petroleum&mdash;for energy use. Economic growth (with short-term fluctuations in growth rate) and weather patterns that affect heating and cooling needs are the main factors that drive the amount of energy consumed. Energy prices and government policies can also affect the sources or types of energy consumed.</p>
 
@@ -126,13 +126,13 @@
 						</div>
 						
 						<p><em>Last updated: June 18, 2024; data for 2023 are preliminary.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in energy and the environment section; this is shared across energy and the environment pages -->
+	<!--     Also in energy and the environment section; this is shared across energy and the environment pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -145,7 +145,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -156,7 +156,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

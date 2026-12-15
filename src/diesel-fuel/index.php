@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>What is diesel fuel?</h2>
 						<p>Diesel fuel is the common term for <a href="/tools/glossary/index.php?id=Distillate fuel oil">distillate fuel oil</a>, which is sold for motor vehicles that have a <a href="https://www1.eere.energy.gov/vehiclesandfuels/pdfs/basics/jtb_diesel_engine.pdf">compression ignition engine</a>. The inventor of the diesel engine, German engineer <a href="/kids/energy.php?page=fp_diesel">Rudolf Diesel</a>, patented his original design in 1892.</p>
@@ -78,14 +78,14 @@
 						</div>
 
 									
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Diesel fuel section; this is shared across Diesel fuel pages -->
+	<!--     Also in Diesel fuel section; this is shared across Diesel fuel pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -96,7 +96,7 @@
 						</div>
 						
 											
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

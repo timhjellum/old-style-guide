@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>How wind turbines work</h2>
 						<p>Wind turbines use blades to collect the wind's kinetic energy. Wind flows over the blades creating <em>lift</em> (similar to the effect on airplane wings), which causes the blades to turn. The blades are connected to a drive shaft that turns an electric generator, which produces (generates) electricity.</p>
@@ -47,13 +47,13 @@
 												
 						<p>Total annual U.S. <a href="https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T07.02A&freq=m">electricity generation</a> from wind energy increased from about 6 billion kilowatthours (kWh) in 2000 to about 464 billion kWh in 2025. In 2025, wind turbines were the source of about 10.5% of total U.S. utility-scale electricity generation. Utility scale includes facilities with at least one megawatt (1,000 kilowatts) of electricity generation capacity.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in wind section; this is shared across wind pages -->
+	<!--     Also in wind section; this is shared across wind pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -66,7 +66,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -76,7 +76,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

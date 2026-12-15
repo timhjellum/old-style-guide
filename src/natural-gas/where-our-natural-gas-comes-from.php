@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>The United States now produces nearly all of the natural gas that it uses</h2>
 
 						<p>In 2022, U.S. <a href="/tools/glossary/index.php?id=Dry%20natural%20gas">dry natural gas</a> production was about 36.35 trillion cubic feet (Tcf), an average of about 96.60 billion cubic feet per day and an annual record high. Most of the production increases since 2005 are the result of horizontal drilling and hydraulic fracturing techniques, notably in shale, sandstone, carbonate, and other tight geologic formations. Natural gas is produced from onshore and offshore natural gas and oil wells and from coalbeds. In 2022, U.S. dry natural gas production was about 13% higher than total U.S. natural gas consumption. Domestic production fullfills most U.S. natural gas consumption, so the United States <a href="natural-gas/imports-and-exports.php">imports some natural gas</a> to help supply domestic demand.</p>
@@ -98,7 +98,7 @@
 						<p>Large-scale natural gas production from shale began around 2000, when shale gas production became a commercial reality in the Barnett Shale located in North Central Texas. Natural gas production in the Barnett Shale was pioneered by the Mitchell Energy and Development Corporation. During the 1980s and 1990s, Mitchell Energy experimented with alternative methods of hydraulically fracturing the Barnett Shale. By 2000, the company had developed a hydraulic fracturing technique that produced commercial volumes of shale gas. As the commercial success of the Barnett Shale became apparent, other companies started drilling wells in this formation, and by 2005, the Barnett Shale was producing almost half a trillion cubic feet (Tcf) of natural gas per year. As natural gas producers gained confidence in their abilities to profitably produce natural gas in the Barnett Shale and saw confirmed results in the Fayetteville Shale in northern Arkansas, producers started developing other shale formations. These new formations included the Haynesville in eastern Texas and north Louisiana, the Woodford in Oklahoma, the Eagle Ford in southern Texas, and the Marcellus and Utica shales in northern Appalachia.</p>
 												
 						<div class="article-image">
-							<!-- <div class="article-image-slide dyk wide">
+		<!--      <div class="article-image-slide dyk wide">
 								<div class="image-img">
 									<div class="title">
 										<p><span>did you</span>know</p><div>?</div>
@@ -141,13 +141,13 @@
 						</div>
 </p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in natural gas section; this is shared across natural gas pages -->
+	<!--     Also in natural gas section; this is shared across natural gas pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -159,7 +159,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -169,7 +169,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>Crude oil prices are driven by global supply and demand. Economic growth is one of the biggest factors affecting petroleum products&mdash;and therefore crude oil&mdash;demand. Growing economies mean a higher demand for energy, in general, especially for transporting goods from producers to consumers. The world’s transportation sector depends almost totally on petroleum products such as gasoline and diesel fuel. Many countries also rely primarily on petroleum fuels for heating, cooking, or generating electricity. Petroleum products made from crude oil and other hydrocarbon liquids account for about one-third of total world energy consumption.</p>
 
@@ -111,13 +111,13 @@
 						</p>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -132,7 +132,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -142,7 +142,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

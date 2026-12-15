@@ -1,12 +1,14 @@
 
-  <h1 class="eia-h1">Energy Education</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Energy Education</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 -->
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 	<div class="l-row l-three-col-even energy-education">
 		<h1 class="l-border-bottom l-border-thin">Energy Education</h1>
 		<p class="eia-para"></p>
@@ -62,7 +64,7 @@
 </div>
 <!-- Example -->
 <div class="">Example 2</div>
-<div class="eia-card">
+
 	<div class="l-row l-three-col-even energy-education">
 		<h1 class="l-border-bottom l-border-thin">Energy Education</h1>
 		<p class="eia-para"></p>
@@ -117,13 +119,13 @@
 	</div>
 </div>
 <!-- HTML -->
-<h3 class="eia-h3">HTML</h3>
+
 <pre><code class="language-html" id="EnergyEducation">Code sample not ready yet.</code></pre>
 <!-- Copy Button -->
 <p>
-	<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#EnergyEducation">
+<!--  button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#EnergyEducation">
 		<span></span>Copy to clipboard
-	</button>
+	</button -->
 </p>
 </div>
 	</section>

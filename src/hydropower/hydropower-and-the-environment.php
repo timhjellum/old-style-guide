@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Dams are not just for generating electricity</h2>
   
 						<p>Most dams in the United States were built mainly for flood control, municipal water supply, and irrigation. Although many dams have hydroelectric generators, most dams were not built specifically for hydropower generation. Hydropower generators produce clean energy because they do not directly emit air pollutants. However, dams, reservoirs, and hydroelectric generators can affect the environment.</p>
@@ -62,13 +62,13 @@
 						
 						<p>Many species of fish, such as salmon and shad, swim up rivers and streams from the sea to reproduce in their spawning grounds. Dams can block their way. Different approaches to fixing this problem include constructing <em>fish ladders</em> and elevators that help fish move around or over dams to the spawning grounds upstream.</p> 
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in hydropower section; this is shared across hydropower pages -->
+	<!--     Also in hydropower section; this is shared across hydropower pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -78,7 +78,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

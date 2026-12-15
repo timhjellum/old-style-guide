@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 
 						<h2>Geographic coverage of statistics for 1635&#8211;1945</h2>
 <p>The <a href="https://www.eia.gov/energyexplained/us-energy-facts/images/U.S._Primary_Energy_Consumption_1635-1945.pdf">Estimated primary energy consumption in the United States, selected years, 1635&#8211;1945</a> table presents estimates of U.S. energy consumption by energy source for a period that begins a century and a half before the original 13 colonies formed a political union and continues through the decades when the United States was still expanding territorially.</p>
@@ -52,14 +52,14 @@
 						
 						
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in U.S. energy facts section; this is shared across U.S. energy facts pages -->
+	<!--     Also in U.S. energy facts section; this is shared across U.S. energy facts pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -68,7 +68,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

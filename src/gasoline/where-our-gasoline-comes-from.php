@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<H3>Determining the source of the gasoline you purchase</H3>
 						
@@ -66,7 +66,7 @@
 						
 
 																					
-						<!---  SUPPRESSed  Moved  <div class="article-image">
+	<!--     -  SUPPRESSed  Moved  <div class="article-image">
 							<div class="article-image-slide wide">
 								<div class="image-img">
 									<img src="gasoline/images/crudeoil.png" alt="A graphic illustration showing the flow of imported crude oil from the tanker to the gas station.">
@@ -87,14 +87,14 @@
 						<p>The source of the crude oil and other liquids used at refineries may vary. Most refiners use a mix of crude oils from various domestic and foreign sources. The mix of crude oils can change based on the relative cost and availability of crude oil from those sources.</p>/!--->
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in gasoline section; this is shared across gasoline pages -->
+	<!--     Also in gasoline section; this is shared across gasoline pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -104,7 +104,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

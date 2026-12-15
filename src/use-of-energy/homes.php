@@ -97,7 +97,7 @@
 				</ul>
 				<p>Visit our <em><a href="https://www.eia.gov/consumption/residential/">Residential Energy Consumption Survey</a></em> page to access EIA’s most recent data on U.S. housing characteristics, consumption, and expenditures.</p>
 
-				<!---  SUPPRESS <p>The decline in average household site energy consumption has offset the increase in the number of homes overall, resulting in relatively flat residential sector energy consumption since the mid-1990s.</p>
+<!--    -  SUPPRESS <p>The decline in average household site energy consumption has offset the increase in the number of homes overall, resulting in relatively flat residential sector energy consumption since the mid-1990s.</p>
 						
 						<div class="article-image print-page-break">
 							<div class="article-image-slide wide">
@@ -108,13 +108,13 @@
 						</p>/!--->
 
 
-				<!--end EE page content-->
+<!--    end EE page content-->
 			</div>
 			<div class="l-col">
-				<!--Also in use of energy section; this is shared across use of energy pages -->
+<!--    Also in use of energy section; this is shared across use of energy pages -->
 				<?php include('includes/sidenav.inc');?>
 
-				<!--Also on Energy Explained section-->
+<!--    Also on Energy Explained section-->
 				<div class="secondary">
 					<ul>
 						<li class="head">
@@ -127,7 +127,7 @@
 					</ul>
 				</div>
 
-				<!--Frequently asked questions section-->
+<!--    Frequently asked questions section-->
 				<div class="secondary">
 					<ul>
 						<li class="head">

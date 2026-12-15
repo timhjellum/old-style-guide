@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Natural gas prices are affected by market supply and demand</h2>
 
@@ -48,7 +48,7 @@
 
 						<p>From 1986 through 2016, annual natural gas consumption was higher than dry natural gas production in the United States. However, dry natural gas production began increasing substantially in 2006. The <a href="/totalenergy/data/browser/index.php?tbl=T04.01#/?f=A&start=1949&end=2022&charted=11-3">gap</a> closed in 2017 when production exceeded consumption. Annual dry natural gas production remained higher than annual consumption through 2022. The average annual U.S. <a href="/dnav/ng/hist/rngwhhda.htm">natural gas spot prices</a> and <a href="/dnav/ng/hist/n3010us3a.htm">residential prices</a> decreased in 2009 and in most years through 2018 before increasing in 2019 and each year through 2022. The price increases were partly due to increased <a href="natural-gas/use-of-natural-gas.php">demand</a> by most consuming sectors and to increased <a href="natural-gas/imports-and-exports.php">natural gas exports</a>, especially liquefied natural gas (LNG).</p>
 						
-						<!---  SUPPRESS OLD:</em>The United States produces most of the natural gas that it consumes. <a href="/dnav/ng/hist/n9070us2A.htm">Annual U.S. dry natural gas production</a> generally increased from 2005 through 2019, and U.S. natural gas prices generally decreased during the same period and have been less volatile since 2010.</p>/!--->
+	<!--     -  SUPPRESS OLD:</em>The United States produces most of the natural gas that it consumes. <a href="/dnav/ng/hist/n9070us2A.htm">Annual U.S. dry natural gas production</a> generally increased from 2005 through 2019, and U.S. natural gas prices generally decreased during the same period and have been less volatile since 2010.</p>/!--->
 						
 						<div class="article-image">
 							<div class="article-image-slide wide">
@@ -97,13 +97,13 @@
 						<div class="footnotes"><p><sup>1</sup> Unless otherwise indicated, prices are <a href="/tools/glossary/index.php?id=Nominal price">nominal prices</a>&mdash;prices that have not been adjusted to remove the effect of changes in the purchasing power of the U.S. dollar. Prices that are adjusted for changes in the purchasing power of the U.S. dollar are identified as <a href=" /tools/glossary/index.php?id=Real price">real prices</a>.</p></div>
 						
 						<p><em>Last updated: October 25, 2023, with data available at the time of update.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in natural gas section; this is shared across natural gas pages -->
+	<!--     Also in natural gas section; this is shared across natural gas pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -116,7 +116,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -127,7 +127,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

@@ -8,19 +8,21 @@
 	</nav>
 </aside>
 <main>
-	<h1 class="eia-h1">Padding</h1>
+	<div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Padding</h1>
 	<section>
-		<div class="eia-container">
-			<!-- h2 class="eia-h2"></h2 -->
+		
+<!--    h2 class="eia-h2"></h2 -->
 			<p class="eia-para">A collection of utility classes to add spacing between elements and their content.</p>
 
 			<h2 id="usage" class="">Usage</h2>
 			<p>To apply this component, add one of the following classes to a block element.</p>
 			<div>
-				<!-- p class="eia-para"></p -->
-				<h3 class="eia-h3">Example</h3>
-				<div class="eia-card">
-					<div class="l-margin-bottom eia-container-resizer">
+<!--     p class="eia-para"></p -->
+		<div class="example__preview">
+				
+					
 
 						<table class="eia-table eia-table-divider">
 							<thead>
@@ -67,7 +69,7 @@
 							</li>
 						</ul>
 					</div>
-					<hr class="uk-margin-large">
+					
 					<h2 id="remove-padding" class="">Remove padding</h2>
 					<p>In some cases you want to remove padding from an element, rather than adding it. To do so, apply one of the following classes.</p>
 					<div>

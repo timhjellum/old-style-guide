@@ -24,7 +24,7 @@
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
 
-						<!--EE page content-->
+	<!--     EE page content-->
 
 
 						<p>The <a href="/tools/glossary/index.php?id=Commercial%20sector">commercial sector</a> consists of a variety of facilities and equipment that consume energy, including those found in <a href="/tools/glossary/index.php?id=Commercial%20building">commercial buildings</a>. The U.S. Energy Information Administration (EIA) periodically conducts the <a href="/consumption/commercial/">Commercial Buildings Energy Consumption Survey</a> (CBECS), a national-sample survey that publishes information on the number (stock) of U.S. commercial buildings, to understand energy-related building characteristics in relation to how much energy commercial buildings consume. CBECS includes data for energy use by <a href="/consumption/commercial/building-type-definitions.php">type of commercial building</a> according to the principal activity taking place in the building, by type of energy source, and by the type of use the energy is consumed for in a building. The most recent CBECS was conducted in 2018.</p>			
@@ -150,17 +150,17 @@
 
 					
 						<p><em>Last updated: June 29, 2023, with most recent data available.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                		</div>
 
                     <div class="l-col">
 					
 
 
-						<!--Also in use of energy section; this is shared across use of energy pages -->
+	<!--     Also in use of energy section; this is shared across use of energy pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -174,7 +174,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -185,7 +185,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

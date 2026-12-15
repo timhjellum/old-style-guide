@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Propane is produced from crude oil refining and natural gas processing</h2>
 
 						<p>Propane production is generally consistent throughout the year because it results from natural gas processing and crude oil refining. Most U.S. propane production occurs during natural gas processing.</p>
@@ -55,14 +55,14 @@
 						</div>
 						
 						<p><em>Last updated: December 26, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
 					
                     <div class="l-col">
-						<!--Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
+	<!--     Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -77,7 +77,7 @@
 							</ul>
 						</div> 
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -87,7 +87,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

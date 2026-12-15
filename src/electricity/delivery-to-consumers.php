@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>The electric power grid</h2>
 
 						<p>Electricity is generated at power plants and then travels through a complex system, often called the <em>grid</em>. The grid includes electricity substations, transformers, and power lines that connect electricity producers and consumers. Most local grids are interconnected to each other, forming larger, reliable networks that ensure there is always enough electricity to meet demand.</p>
@@ -138,13 +138,13 @@
 							<li>Protecting the grid from physical and cyber attacks</li>
 						</ul>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -154,7 +154,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

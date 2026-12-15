@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Gasoline is a petroleum product</h2>
 
@@ -56,7 +56,7 @@
 							</div>
 						</div>
 						
-						<!---  SUPPRESS <p>Before 1996, lead was added to gasoline as a lubricant to reduce wear on engine valves. Leaded motor gasoline was completely phased out of the U.S. fuel system by 1996. /!---></p>
+	<!--     -  SUPPRESS <p>Before 1996, lead was added to gasoline as a lubricant to reduce wear on engine valves. Leaded motor gasoline was completely phased out of the U.S. fuel system by 1996. /!---></p>
 						
 						<h2>Gasoline also varies by formulation</h2>
 						
@@ -77,14 +77,14 @@
 						
 						<p>The characteristics of gasoline depend on the <a href="oil-and-petroleum-products/refining-crude-oil-inputs-and-outputs.php">type of crude oil</a> used to produce it and the setup of the refinery that produces it. Gasoline characteristics are also affected by other ingredients that may be included in the blend, such as <a href="biofuels/ethanol.php">ethanol</a>.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in gasoline section; this is shared across gasoline pages -->
+	<!--     Also in gasoline section; this is shared across gasoline pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -94,7 +94,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

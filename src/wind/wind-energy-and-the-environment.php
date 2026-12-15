@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Wind is an emissions-free source of energy</h2>
 						
@@ -46,14 +46,14 @@
 
 						<p>A small number of wind turbines have caught fire, and some have leaked lubricating fluids, but these occurrences are rare. Producing the metals and other materials used to make wind turbine components can also affect the environment, and fossil fuels may be used to produce those components. Although most materials used to make wind turbines can be reused or recycled, turbine blades, as currently constructed, cannot be recycled. Researchers at the U.S. Department of Energy’s National Renewable Energy Laboratory (NREL) established an approach to manufacturing wind turbine blades using a thermoplastic resin system. These thermoplastic resins allow wind turbine blades to be recycled and reduce the energy required to manufacture blades.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in wind section; this is shared across wind pages -->
+	<!--     Also in wind section; this is shared across wind pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -64,7 +64,7 @@
 						</div>
 						
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

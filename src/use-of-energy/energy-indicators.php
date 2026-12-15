@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 
 						<h2>Energy consumption indicators</h2> 
 						<p>Energy indicators are metrics that help analysts, policy makers, and researchers understand how energy <a href="us-energy-facts/">consumption</a> changes over time and compare changes in geographic regions, types of end user, or types of end use. For example, with the right amount of data, energy consumption indicators can assess how energy consumption changes after new technology, <a href="use-of-energy/efficiency-and-conservation.php">energy efficiency programs, or energy conservation efforts </a> are introduced. These examples are just a few ways that you can use energy indicators to analyze energy markets.</p>
@@ -78,13 +78,13 @@
 						<p>Energy indicators and the types and levels of indicators discussed above are not limited to energy consumption. You can apply these concepts to energy production and energy expenditures. Examples of energy production indicators include the amount of oil extracted from a single well or the <a href="/electricity/data/browser/#/topic/3?agg=2,0,1&fuel=vtvv&geo=g&sec=g&linechart=ELEC.CONS_EG.NG-US-99.M&columnchart=ELEC.CONS_EG.COW-US-99.M&map=ELEC.CONS_EG.COW-US-99.M&freq=M&start=200101&end=202210&ctype=linechart&ltype=pin&rtype=s&maptype=0&rse=0&pin="> amount of natural gas used to produce electricity</a>. <a href="/totalenergy/data/browser/index.php?tbl=T01.07#/?f=A&start=1949&end=2021&charted=5">Energy expenditure indicators </a> can quantify energy costs for end users or the costs to produce or transform energy. </p>
 
 						<p><em>Last reviewed: July 16, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in use of energy section; this is shared across use of energy pages -->
+	<!--     Also in use of energy section; this is shared across use of energy pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -95,7 +95,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -107,7 +107,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

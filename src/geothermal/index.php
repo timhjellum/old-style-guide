@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>What is geothermal energy?</h2>
 
@@ -67,13 +67,13 @@
 						<p>The earth's crust is broken into large pieces called <em>tectonic plates</em>. Magma gets close to the surface where these plates meet, which is where volcanoes occur. The molten rock that erupts from volcanoes is called lava. <em>Lava</em> is essentially magma that has reached the earth's surface.</p>
 						
 	
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in geothermal section; this is shared across geothermal pages -->
+	<!--     Also in geothermal section; this is shared across geothermal pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -83,7 +83,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>An alternative to fossil fuel</h2>
 										
@@ -79,14 +79,14 @@
 						</div>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biomass section; this is shared across biomass pages -->
+	<!--     Also in biomass section; this is shared across biomass pages -->
                         <?php include('includes/sidenav.inc');?>
 						
 
-							<!--Also on Energy Explained section-->
+		<!--     Also on Energy Explained section-->
 							<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -96,7 +96,7 @@
 							</ul>
 						</div>
 
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

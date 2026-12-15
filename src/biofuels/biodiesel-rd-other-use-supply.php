@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 										
 						<h2>Renewable diesel is the second-most consumed biofuel after fuel ethanol</h2>
@@ -75,13 +75,13 @@
 						<p>Production and consumption of renewable diesel, SAF, renewable heating oil, and other non-ethanol biofuels (excluding biodiesel) in the United States is likely to increase as <a href="/todayinenergy/detail.php?id=48916">announced and developing projects</a> are completed. How much of that capacity is used to produce each type of biofuel will depend on market factors and how national and state biofuels policies evolve over the next few years. According to our most recent <em><a href="https://www.eia.gov/outlooks/steo/tables/pdf/4dtab.pdf">Short-Term Energy Outlook</a></em>, we forecast that U.S. production of Other Biofuels is expected to average 40,000 barrels per day (b/d) in 2026 and 50,000 b/d in 2027. Although we do not publish a forecast for each fuel that makes up the category, we expect increased SAF production to drive most of that rise.</p>
 					
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biofuels section; this is shared across biofuels pages -->
+	<!--     Also in biofuels section; this is shared across biofuels pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -98,7 +98,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 							<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -108,7 +108,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

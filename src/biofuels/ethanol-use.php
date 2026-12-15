@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Ethanol can be used as a transportation fuel</h2>
 
@@ -103,13 +103,13 @@
 							<p>The EPA is developing processes and procedures on how ethanol blends greater than E10 can be sold. The EPA ruled in January 2011 that E15 can be used in cars and light trucks built after the 2001 model year. The EPA also approved a new E15 label for gasoline pumps so consumers know what fuel they are buying. Only flex-fuel vehicles can use higher blends, such as E85.</p>
 
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biofuels section; this is shared across biofuels pages -->
+	<!--     Also in biofuels section; this is shared across biofuels pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -122,7 +122,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -132,7 +132,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

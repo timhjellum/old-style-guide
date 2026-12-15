@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 												
 						<h2>The United States is a net exporter of coal</h2>
 						
@@ -110,13 +110,13 @@
 
 
 						<p><em>Last updated: September 14, 2023, with data from the <a href="/totalenergy/data/monthly/"><em>Monthly Energy Review</em></a>, June 2023, and <a href="/coal/production/quarterly/"><em>Quarterly Coal Report</em></a>, 4th quarter 2022, April 2023; data for 2022 are preliminary.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in coal section; this is shared across coal pages -->
+	<!--     Also in coal section; this is shared across coal pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -127,7 +127,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 							<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -137,7 +137,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

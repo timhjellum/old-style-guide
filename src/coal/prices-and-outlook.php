@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>The price of coal varies by coal <a href="/tools/glossary/index.php?id=Coal%20rank">rank</a> and <a href="/tools/glossary/index.php?id=Coal%20grade">grade</a>, mining method, and <a href="/tools/glossary/index.php?id=Coal-producing%20regions">geographic region</a>.<sup>1</sup></p>
 						
@@ -109,13 +109,13 @@
 					</div>
 
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in coal section; this is shared across coal pages -->
+	<!--     Also in coal section; this is shared across coal pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -129,7 +129,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -138,7 +138,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

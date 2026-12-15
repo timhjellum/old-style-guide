@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Diesel fuel prices account for expenses</h2>
 						<p class="list-header">The retail price of a gallon of diesel fuel reflects the costs and profits (or losses) of producing and delivering the product to customers. The retail price of diesel fuel has four components:</p>
@@ -66,13 +66,13 @@
 
 						<p>Diesel fuel prices on the West Coast, especially in California, are higher than in other regions of the country because of taxes and supply issues. Unlike other U.S. markets, which are interconnected by pipelines and river systems, the West Coast liquid fuels market is relatively isolated and largely supplied by in-region refinery production. Because of this relative isolation, it can be costly to transport supply from outside the region when a refinery outage occurs.</p>
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Diesel fuel section; this is shared across Diesel fuel pages -->
+	<!--     Also in Diesel fuel section; this is shared across Diesel fuel pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -86,7 +86,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -96,7 +96,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

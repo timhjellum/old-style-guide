@@ -1,15 +1,17 @@
 
-  <h1 class="eia-h1">Margin</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Margin</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 --><p class="eia-para">A collection of utility classes to add spacing between elements.</p>
 <h2 id="usage" class="">Usage</h2>
 <p>Add one or more of the following classes to any element to create the same vertical and/or horizontal margin that a paragraph usually has.</p>
 <div>
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 
 	<table class="eia-table eia-table-divider">
 		<thead>
@@ -42,7 +44,7 @@
 		</tbody>
 	</table>
 </div>
-<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 <div class="margin eia-alert-primary">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 </div>
@@ -50,21 +52,21 @@
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 </div>
 <!-- HTML -->
-<h3 class="eia-h3">HTML</h3>
+
 <pre><code id="margin">&lt;div class="margin"&gt;&lt;/div&gt;</code></pre>
 <!-- Copy Button -->
 <p>
-	<button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin">
+<!--  button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin">
 		Cut to clipboard
 	</button>
 </p>
 </div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 
 
 
@@ -104,29 +106,28 @@
 				</tbody>
 			</table>
 		</div>
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 		<div class="margin-small eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
 		<div class="margin-small eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code id="margin-small">&lt;div class="margin-small"&gt;&lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-small">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-small">
 				Cut to clipboard
 			</button>
-		</p>
-	</div>
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 
 
 
@@ -166,29 +167,28 @@
 				</tbody>
 			</table>
 		</div>
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 		<div class="margin-medium eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
 		<div class="margin-medium eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code id="margin-medium">&lt;div class="margin-medium"&gt;&lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-medium">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-medium">
 				Cut to clipboard
 			</button>
-		</p>
-	</div>
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 
 
 
@@ -230,29 +230,28 @@
 		</div>
 
 
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 		<div class="margin-large eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
 		<div class="margin-large eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code id="margin-large">&lt;div class="margin-large"&gt;&lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-large">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-large">
 				Cut to clipboard
 			</button>
-		</p>
-	</div>
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 
 
 
@@ -293,19 +292,19 @@
 		</div>
 
 
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 		<div class="margin-xlarge eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
 		<div class="margin-xlarge eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code id="margin-xlarge">&lt;div class="margin-xlarge"&gt;&lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-xlarge">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-xlarge">
 				Cut to clipboard
 			</button>
 		</p>
@@ -316,11 +315,11 @@
 
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 id="remove-margin" class="">Remove margin</h2>
 		<p>Add one of the following classes to remove margin from block elements.</p>
 		<div>
@@ -372,38 +371,37 @@
 			</table>
 		</div>
 
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 		<div class="margin-remove eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
 		<div class="margin-remove eia-alert-primary">
 			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code id="margin-remove">&lt;div class="margin-remove"&gt;&lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-remove">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="cut" data-clipboard-target="#margin-remove">
 				Cut to clipboard
 			</button>
-		</p>
-	</div>
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<section class="dilly">
-	<div class="eia-container">
 
-		<!--
+<!-- dilly       -->
+
+<section class="dilly">
+	
+
+<!--  
 </div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-		<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-		<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!--   dilly       -->
+		
 		<section class="dilly">
-			<div class="eia-container">
+			
 				<h3 id="responsive" class="uk-h4 "><a href="#responsive">Responsive</a></h3>
 				<p>UIkit provides a number of responsive classes to remove margin. Basically, they work just like the usual margin remove classes, except that they have suffixes that represent the breakpoint from which they come to effect.</p>
 				<div>
@@ -436,11 +434,11 @@
 				</div>
 			</div>
 		</section>
-		<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-		<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-		<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+		
+<!--   dilly       -->
+		
 		<section class="dilly">
-			<div class="eia-container">
+			
 				<h2 id="auto-margin" class=""><a href="#auto-margin">Auto margin</h2>
 				<p>Add one of the following classes to set auto margin. This can be useful to center or otherwise align block elements with a fixed width as well as flex elements.</p>
 				<div>
@@ -481,7 +479,7 @@
 				</div>
 
 
-				<h3 class="eia-h3">Example</h3>
+		<div class="example__preview">
 
 				<ul class="margin">
 					<li class="uk-active">
@@ -501,11 +499,11 @@
 			</div>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h3 id="responsive-2" class="uk-h4 "><a href="#responsive-2">Responsive</a></h3>
 		<p>UIkit provides a number of responsive margin auto classes. Basically, they work just like the usual margin auto classes, except that they have suffixes that represent the breakpoint from which they come to effect.</p>
 		<div>
@@ -538,7 +536,7 @@
 		</div>
 
 
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 
 		<ul class="margin">
 			<li class="uk-active">
@@ -553,16 +551,16 @@
 	</div>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 id="dynamic-wrapping" class=""><a href="#dynamic-wrapping">Dynamic wrapping</h2>
 		<p>To add spacing to stacking elements, for example inline elements that wrap on smaller viewports, just add the <code>margin</code> attribute to their parent container. It will automatically add the <code>.margin-small-top</code> class to the lower element.</p>
 
 
-		<h3 class="eia-h3">Example</h3>
+<div class="example__preview">
 
 		<ul class="margin">
 			<li class="uk-active">
@@ -586,11 +584,11 @@
 	</div>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- dilly       -->
+
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 id="component-options" class=""><a href="#component-options">Component options</h2>
 		<p>Any of these options can be applied to the component attribute. Separate multiple options with a semicolon. <a href="/docs/javascript#component-configuration">Learn more</a></p>
 		<div>

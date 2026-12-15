@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Hydropower is energy in moving water</h2>
 						
@@ -53,7 +53,7 @@
 								<div class="image-img">
 									<img src="hydropower/images/hydro-dam.png" alt="Image of how a hydropower plant works. The water flows from behind the dam through penstocks, turns the turbines, and causes the generators to generate electricity. The electricity is carried to users by a transmission line. Other water flows from behind the dam over spillways and into the river below."/>
 								</div>
-								<!---  SUPPRESS <p class="image-source">Source: Tennessee Valley Authority (public domain)</p>/!--->
+			<!--     -  SUPPRESS <p class="image-source">Source: Tennessee Valley Authority (public domain)</p>/!--->
 							</div>
 						</div>
 
@@ -94,13 +94,13 @@
 						</div>
 
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in hydropower section; this is shared across hydropower pages -->
+	<!--     Also in hydropower section; this is shared across hydropower pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -112,7 +112,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -124,7 +124,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

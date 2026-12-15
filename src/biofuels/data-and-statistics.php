@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>U.S. total biofuel statistics</h2>
 						<p>Data for 2025, except where noted.</p>
 
@@ -69,11 +69,11 @@
 										<td>341,502</td>
 										<td>936</td>
 									</tr>
-								<!---  SUPPRESS </tbody>
+			<!--     -  SUPPRESS </tbody>
 								<tfoot>
 									<tr>
 										<td colspan="3">Source: U.S. data: <a href="/totalenergy/data/monthly/#renewable"><em>Monthly Energy Review</em></a>, June 2021, Table 10.3, preliminary data; World data: <a href="/international/data/world">International Energy Statistics</a>, as of July 12, 2021</td>/!--->
-									<!--- SUPPRESS </tfoot>
+				<!--     - SUPPRESS </tfoot>
 							   </table>
 							<table class="basic-table width-100">
 								<tbody>/!--->
@@ -210,7 +210,7 @@
 									<td></td>
 									</tr>
 								<tr>
-								<!---  SUPPRESS no IES data for renwable diesel<td><a href="/international/data/world/biofuels/biofuels-production?pd=79&p=000000g&u=0&f=A&v=mapbubble&a=-&i=none&vo=value&&t=C&g=00000000000000000000000000000000000000000000000001&l=249-ruvvvvvfvtvnvv1vrvvvvfvvvvvvfvvvou20evvvvvvvvvvnvvvs0008&s=315532800000&e=1546300800000">World production</a></td>
+			<!--     -  SUPPRESS no IES data for renwable diesel<td><a href="/international/data/world/biofuels/biofuels-production?pd=79&p=000000g&u=0&f=A&v=mapbubble&a=-&i=none&vo=value&&t=C&g=00000000000000000000000000000000000000000000000001&l=249-ruvvvvvfvtvnvv1vrvvvvfvvvvvvfvvvou20evvvvvvvvvvnvvvs0008&s=315532800000&e=1546300800000">World production</a></td>
 								<td>2019</td>
 								<td>12.34 </td>
 								<td>293.83</td>
@@ -281,13 +281,13 @@
 						</div></p>
 						
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
 					<div class="l-col">
-						<!--Also in biofuels section; this is shared across biofuels pages -->
+	<!--     Also in biofuels section; this is shared across biofuels pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -297,7 +297,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -307,7 +307,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

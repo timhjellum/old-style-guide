@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>The inventor of the diesel engine, <a href="/kids/energy.php?page=fp_diesel">Rudolf Diesel</a>, originally designed his engine to use coal dust as fuel. He also experimented with vegetable oil before the petroleum industry began making petroleum diesel fuel. Most diesel fuel used in the United States is refined from crude oil. However, use of <a href="biofuels/biodiesel-rd-other-basics.php">biodiesel and renewable diesel</a> is increasing.</p>
 
@@ -80,13 +80,13 @@
 							
 
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Diesel fuel section; this is shared across Diesel fuel pages -->
+	<!--     Also in Diesel fuel section; this is shared across Diesel fuel pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -101,7 +101,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -112,7 +112,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

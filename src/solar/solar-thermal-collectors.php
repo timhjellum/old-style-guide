@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Heating with the sun's energy</h2>
 						
@@ -69,13 +69,13 @@
 
 						<p>These systems have a highly reflective collector that focuses, or concentrates, solar energy onto an absorber. The collector usually moves during the day with the sun to keep the sunlight focused on the absorber. <a href="solar/solar-thermal-power-plants.php">Solar thermal power plants</a> use concentrating solar collector systems because they can produce the high-temperature heat needed to generate electricity.</p>
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in solar section; this is shared across solar pages -->
+	<!--     Also in solar section; this is shared across solar pages -->
                         <?php include('includes/sidenav.inc');?>
 
-							<!--Also on Energy Explained section-->
+		<!--     Also on Energy Explained section-->
 							<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -85,7 +85,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

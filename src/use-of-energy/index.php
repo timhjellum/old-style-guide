@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 
 						<h2>Analyzing energy use</h2>
 
@@ -84,13 +84,13 @@
 						<p>Along with per capita energy consumption, another measure of energy consumption is how efficiently the economy uses energy to produce every dollar of gross domestic product (GDP). The amount of <a href="/totalenergy/data/browser/index.php?tbl=T01.07#/?f=A&start=1949&end=2023&charted=3">U.S. energy consumption per real 2017 dollar of GDP</a>&mdash;the adjusted value to account for changes in the value of the U.S. dollar&mdash;declined in most years from 1949 through 2022. In 2023, energy use per dollar of GDP was 4% lower than in 2022. Although growth of U.S. energy consumption is closely tied to growth in GDP and other economic factors, it is partially offset by improvements in energy efficiency and other changes in the economy that result in lower energy use per unit of economic output. Many of the factors that contribute to lower per capita energy consumption also contribute to lower energy consumption per dollar of GDP.</p>
 										
 				
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in use of energy section; this is shared across use of energy pages -->
+	<!--     Also in use of energy section; this is shared across use of energy pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -101,7 +101,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

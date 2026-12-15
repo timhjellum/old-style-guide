@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<p>The U.S. natural gas pipeline network is a highly integrated network that moves natural gas throughout the continental United States. The pipeline network has about 3 million miles of mainline and other pipelines that link natural gas production areas and storage facilities with consumers. In 2022, this natural gas transportation network <a href="/dnav/ng/ng_cons_sum_a_EPG0_vgt_mmcf_a.htm">delivered</a> about 29.2 trillion cubic feet (Tcf) of natural gas to about 78.3 million <a href="/dnav/ng/ng_cons_num_dcu_nus_a.htm">consumers</a>.</p>
 						
 						<h2>What makes up this transportation network?</h2>
@@ -56,13 +56,13 @@
 						<p>Natural gas prices increased substantially between 2003 and 2008. Higher prices gave natural gas producers an incentive to expand development of existing fields and to begin exploration of previously undeveloped natural gas fields. Advances in drilling and production techniques led to increases in natural gas production and transportation (and <a href="https://www.eia.gov/energyexplained/hydrocarbon-gas-liquids/transporting-and-storing-hydrocarbon-gas-liquids.php">hydrocarbon gas liquids</a>) from shale and other tight geologic formations. These increases in production contributed to general declines in average annual <a href="natural-gas/prices.php">natural gas prices</a> from 2008 through 2020, which in turn, contributed to increases in <a href="natural-gas/use-of-natural-gas.php">demand</a> for natural gas for electricity generation, industrial processes, and export. As a result, new transmission pipelines were constructed and others are being built to link the expanded and new production sources to more consumers around the country, notably in the Northeast.</p>
 						
 						<p><em>Last updated: March 19, 2024.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in natural gas section; this is shared across natural gas pages -->
+	<!--     Also in natural gas section; this is shared across natural gas pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -75,7 +75,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -85,7 +85,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

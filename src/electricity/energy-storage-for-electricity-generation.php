@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Energy storage for electricity generation</h2>
 
 						<p>An energy storage system (ESS) for electricity generation uses electricity (or some other energy source, such as solar-thermal energy) to charge an energy storage system or device, which is discharged to supply (generate) electricity when needed at desired levels and quality. ESSs provide a variety of services to support <a href=" /tools/glossary/index.php?id=Electric%20power%20grid"> electric power grids</a>. In some cases, ESSs may be paired or co-located with other generation resources to improve the economic efficiency of one or both systems.</p>
@@ -334,7 +334,7 @@
 						</div>
 
 						<p>Pairing or co-locating batteries with renewable energy generators is increasingly common and is expected to continue. In 2011, two BESSs were co-located with renewable energy power plants&mdash;one with a solar photovoltaic plant and one with a wind power plant. In 2022, 207 BESS plants were co-located with renewable-energy generators, nearly all of which were co-located with solar photovoltaic plants. Fourteen BESSs were co-located with wind energy projects.</p>
-						<!---  SUPPRESS Monthly usage factors—the ratio of actual gross electricity generation to the theoretical gross generation if the system were to operate continuously during a specified period of time (expressed as a percentage)—for BESS in recent years have varied by relatively small amounts compared to PSH usage factors. This generally indicates that use of utility-scale battery storage is less oriented to seasonal load following and peak shaving compared to PSH systems./!--->
+	<!--     -  SUPPRESS Monthly usage factors—the ratio of actual gross electricity generation to the theoretical gross generation if the system were to operate continuously during a specified period of time (expressed as a percentage)—for BESS in recent years have varied by relatively small amounts compared to PSH usage factors. This generally indicates that use of utility-scale battery storage is less oriented to seasonal load following and peak shaving compared to PSH systems./!--->
 						
 						<h3>Types of energy storage batteries</h3>
 
@@ -421,13 +421,13 @@
 
 						<p><em>Last updated: August 28, 2023, with data available as of March 2023; data for 2022 are preliminary.</em></p>
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -442,7 +442,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -452,7 +452,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

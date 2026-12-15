@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 
 						<h2>Clean energy</h2>
 						
@@ -55,14 +55,14 @@
 							</div>
 						</div>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in geothermal section; this is shared across geothermal pages -->
+	<!--     Also in geothermal section; this is shared across geothermal pages -->
                         <?php include('includes/sidenav.inc');?>
 
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -73,7 +73,7 @@
 						</div>
 						
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

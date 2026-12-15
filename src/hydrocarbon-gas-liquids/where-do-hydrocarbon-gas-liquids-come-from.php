@@ -23,8 +23,8 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
-						<!---  SUPPRESS BECAUSE not needed<h2>Hydrocarbon gas liquids are derived from natural gas and crude oil</h2>/!--->
+	<!--     EE page content-->
+	<!--     -  SUPPRESS BECAUSE not needed<h2>Hydrocarbon gas liquids are derived from natural gas and crude oil</h2>/!--->
 
 						<p><a href="/tools/glossary/index.php?id=Hydrocarbon gas liquids">Hydrocarbon gas liquids (HGL)</a> are produced when raw natural gas is processed at natural gas processing plants and when crude oil is refined into petroleum products. Most HGLs produced in the United States are separated from natural gas at natural gas processing plants.</p>
 						  
@@ -66,14 +66,14 @@
 							</div>
 						</div>
 						<p><em>Last updated: December 26, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
 					
                     <div class="l-col">
-						<!--Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
+	<!--     Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -88,7 +88,7 @@
 							</ul>
 						</div> 
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -98,7 +98,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

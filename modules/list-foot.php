@@ -8,31 +8,33 @@
   </nav>
 </aside>
 <main>
-  <h1 class="eia-h1">List Foot</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">List Foot</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 -->
       <!-- p class="eia-para"></p -->		<p>Add <code>.foot</code> to the <code>li</code> of any list item to apply <strong>bold</strong> to the font, and an <a>&rsaquo;</a> to the end of a link.</p>
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<div class="example__preview">
+		
 			<app-example-foot></app-example-foot>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="listFoot">&lt;ul class="basic"&gt;
 		  &lt;li&gt;Lorem ipsum dolor sit amet&lt;/li&gt;
 		  &lt;li&gt;Lorem ipsum dolor sit amet&lt;/li&gt;
 		  &lt;li class="foot"&gt;&lt;a&gt;Lorem ipsum dolor sit amet&lt;/a&gt;&lt;/li&gt;
 		&lt;/ul&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#listFoot">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#listFoot">
 				<span></span>Copy to clipboard
-			</button>
+			</button -->
 		</p>
 </div>
 	</section>

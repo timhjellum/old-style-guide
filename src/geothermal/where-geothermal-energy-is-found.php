@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>How does geothermal heat reach the surface?</h2>
 						
@@ -63,13 +63,13 @@
 						<p>Most geothermal power plants in the United States are in western states and Hawaii, where geothermal energy resources are close to the earth's surface. California leads the United States in generating electricity from geothermal energy. <em>The Geysers</em> in Northern California is the largest known <em>dry steam</em> field in the world and has been producing electricity since 1960.</p>
 						
 				
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in geothermal section; this is shared across geothermal pages -->
+	<!--     Also in geothermal section; this is shared across geothermal pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -79,7 +79,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

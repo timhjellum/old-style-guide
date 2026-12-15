@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>The nuclear fuel cycle consists of two phases: the <em>front end</em> and the <em>back end</em>. Front-end steps prepare uranium for use in nuclear reactors. Back-end steps ensure  that used&mdash;or <em>spent</em>&mdash;but still highly radioactive, nuclear fuel is safely managed, prepared, and disposed of.</p>
 						
@@ -133,13 +133,13 @@
 						<p>The final step in the nuclear fuel cycle is to collect the spent fuel assemblies from the interim storage sites for final disposition in a permanent underground repository. The United States currently has no permanent underground repository for high-level nuclear waste.</p>
 						
 						<p><em>Last updated: October 26, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in nuclear section; this is shared across nuclear pages -->
+	<!--     Also in nuclear section; this is shared across nuclear pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 							<li class="head"><h2>Learn more</h2></li>
@@ -156,7 +156,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -167,7 +167,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

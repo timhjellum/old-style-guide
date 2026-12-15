@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Energy has environmental impact</h2>
 						
@@ -64,13 +64,13 @@
 							</div>
 						</div>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in energy and the environment section; this is shared across energy and the environment pages -->
+	<!--     Also in energy and the environment section; this is shared across energy and the environment pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

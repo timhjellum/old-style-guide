@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>The term <em>biofuels</em> usually applies to liquid fuels and blending components produced from biomass materials called <em>feedstocks</em>. Biofuels may also include methane produced from <a href="/biomass/landfill-gas-and-biogas.php">landfill gas and biogas</a> and <a href="/hydrogen/production-of-hydrogen.php">hydrogen</a> produced from renewable resources. Most biofuels are used as transportation fuels, but they may also be used for heating and electricity generation. Fuels produced from biomass may meet the requirements for government programs that promote or require biofuel use.</p>
 
@@ -42,7 +42,7 @@
 						<li><a href="biofuels/biodiesel-rd-other-basics.php">Other biofuels</a>&mdash;include renewable heating oil, renewable jet fuel (sustainable aviation fuel, alternative jet fuel, and biojet), renewable naphtha, renewable gasoline, and other <a href="https://afdc.energy.gov/fuels/emerging.html">emerging biofuels</a> that are in various stages of development and commercialization</li>
 						</ul>
 						</p>
-						<!---  SUPPRESS <p>Gaseous fuels that may be compressed for use as a gaseous biofuel or liquefied for use as a liquid biofuel include <a href="biomass/landfill-gas-and-biogas.php">biogas</a> (renewable natural gas) and <a href="hydrogen/production-of-hydrogen.php">hydrogen</a> produced using renewable resources.</p>
+	<!--     -  SUPPRESS <p>Gaseous fuels that may be compressed for use as a gaseous biofuel or liquefied for use as a liquid biofuel include <a href="biomass/landfill-gas-and-biogas.php">biogas</a> (renewable natural gas) and <a href="hydrogen/production-of-hydrogen.php">hydrogen</a> produced using renewable resources.</p>
 						<p>The table and graphs below provide annual data for the four types of biofuels for which EIA publishes data.</p>/!--->
 						<p>
 						<div class="table-wrapper">
@@ -124,13 +124,13 @@
 						<p><em>Last updated: February 28, 2024, with data from <a href="/petroleum/supply/annual/volume1/">Petroleum Supply Annual</a>, August 2023, and <a href="/totalenergy/data/monthly/">Monthly Energy Review</a>, February 2024.</em></p>
 
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
 					<div class="l-col">
-						<!--Also in biofuels section; this is shared across biofuels pages -->
+	<!--     Also in biofuels section; this is shared across biofuels pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li><li><a href="/totalenergy/data/monthly/#renewable">Monthly and annual data on fuel ethanol, biodiesel, renewable diesel, and other biofuels; Tables 10.3, 10.4a. 10.4b, and 10.4c</a></li>
@@ -142,7 +142,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -152,7 +152,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

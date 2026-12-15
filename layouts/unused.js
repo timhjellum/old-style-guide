@@ -17,7 +17,7 @@ $subSection		= 'Home';
 <!-- content here -->
 <div class="wrapper">
 <h1 class="header"><?=$section*/ ?></h1>
-<p class="para"></p>
+<p class="instruction"></p>
 </div>
 <!-- end top template -->
 <!-- content here -->

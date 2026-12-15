@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Renewable energy requirements and incentives</h2>
 
@@ -59,7 +59,7 @@
 						<p>Net metering allows electric utility customers to install qualifying renewable energy systems on their properties and to connect them to an electric utility's distribution system (or <em>grid</em>). These mainly state-based programs vary, but in general, electric utilities bill their net metering customers for the net electricity their customers use during a defined period. Net electricity is the customer's total electricity consumption minus the electricity that their renewable energy system generates and delivers to the grid. According to the DSIRE website as of July 2026, 43 states and the District of Columbia have some form of state <a href="https://programs.dsireusa.org/system/program?type=37&category=2&">net metering policy</a>. Two states, Idaho and Texas, do not have statewide rules, but several utilities in those states allow net metering. Most net metered systems are <a href="solar/photovoltaics-and-electricity.php">solar photovoltaic (PV)</a> systems.</p>
 						
 						
-					<!---  SUPPRESS 	As of August 2021, 37 states and the District of Columbia have state-developed mandatory <a href="https://ncsolarcen-prod.s3.amazonaws.com/wp-content/uploads/2021/08/DSIRE_Net_Metering_August2021.pdf">net metering</a> programs for certain utilities and 10 states have, or are in transition to, statewide compensation rules other than net metering. /!--->
+<!--     -  SUPPRESS 	As of August 2021, 37 states and the District of Columbia have state-developed mandatory <a href="https://ncsolarcen-prod.s3.amazonaws.com/wp-content/uploads/2021/08/DSIRE_Net_Metering_August2021.pdf">net metering</a> programs for certain utilities and 10 states have, or are in transition to, statewide compensation rules other than net metering. /!--->
 
 						<h3>Feed-in tariffs (FITs)</h3>
 						<p>Several states and individual electric utilities have established special rates for purchasing electricity from certain types of renewable energy systems. These rates, sometimes known as <a href="https://programs.dsireusa.org/system/program?type=92&"><em>feed-in tariffs</em> (FITs)</a>, are generally higher than electricity rates otherwise available to the generator. FITs are intended to encourage new projects for specific types of renewable energy technologies.</p>
@@ -86,13 +86,13 @@
 						<p>The DOE and other federal government agencies fund research and development for renewable energy technologies. The DOE's national laboratories carry out or manage most of this research and development in collaboration with academic institutions and private companies. The availability of these programs depends on annual appropriations from the U.S. Congress.</p>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in renewable sources section; this is shared across renewable sources pages -->
+	<!--     Also in renewable sources section; this is shared across renewable sources pages -->
                         <?php include('includes/sidenav.inc');?>
 					
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -106,7 +106,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -119,7 +119,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

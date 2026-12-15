@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>The coastlines of the United States are not borders of the United States</h2>
 						
@@ -62,14 +62,14 @@
 						<p>Several federal government agencies manage the natural resources in the EEZ. The U.S. Department of the Interior's Bureau of Ocean Energy Management and Bureau of Safety and Environmental Enforcement manage the development of offshore energy resources by private companies. These companies lease some offshore areas for energy development from the federal government. These companies pay royalties to the government on the energy resources they produce from the leased areas in the ocean. Most states control the 3-mile area that extends off their coasts, but Florida, Texas, and some other states control the waters for as much as 9 miles to 12 miles off their coasts.</p>
 
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -79,7 +79,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

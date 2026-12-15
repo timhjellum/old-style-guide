@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>What is a degree day?</h2>
 
@@ -103,13 +103,13 @@
 
 						<p>Historical monthly and annual population-weighted degree days for U.S. census divisions for 20 years and a forecast for one to one-and-a-half years are available in the <a href="/outlooks/steo/data/browser/#/?v=28&f=M&s=&start=199701&end=202412&id=&linechart=ZWCDPUS~ZWHDPUS&maptype=0&ctype=linechart&map="><em>Short-Term Energy Outlook</em> (STEO) Data Browser</a>.</p>
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in units and calculators section; this is shared across units and calculators pages -->
+	<!--     Also in units and calculators section; this is shared across units and calculators pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -121,7 +121,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

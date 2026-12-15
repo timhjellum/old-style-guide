@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<p>Electrons spinning around an <a href="electricity/the-science-of-electricity.php">atom</a>'s center (the nucleus) create a tiny magnetic field. In most objects, the electrons spin in random directions, and their magnetic forces cancel each other out, which is why most things aren’t magnetic.</p>
 
 						<h2>Magnet structure</h2>
@@ -55,14 +55,14 @@
 
 						<p>The special properties of magnets are the key to making electricity. Magnetic fields pull and push electrons. Metals such as copper and aluminum have electrons that are loosely held. Moving a magnet around a coil of wire, or moving a coil of wire around a magnet, pushes out the electrons in the wire and creates an electrical current. <a href="electricity/how-electricity-is-generated.php">Electricity generators</a> essentially convert kinetic energy (the energy of motion) into electrical energy</a>.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -72,7 +72,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

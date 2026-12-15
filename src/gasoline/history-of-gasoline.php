@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Gasoline was initially discarded</h2>
 						<p>Edwin Drake dug the first U.S. crude oil well in Pennsylvania in 1859 and distilled the oil to produce kerosene for  lighting. Although other petroleum products, including gasoline, were also produced in the distillation process, Drake had no use for them, so he discarded them. It wasn't until 1892, when the automobile was invented, that gasoline was recognized as a valuable fuel. By 1920, 9 million vehicles powered by gasoline were on the road, and service stations selling gasoline were opening around the country. Today, gasoline is the fuel for nearly all light-duty vehicles in the United States.</p>
@@ -50,15 +50,15 @@
 						
 						<p>In 2005, the U.S. Congress enacted a Renewable Fuel Standard (RFS) that set minimum requirements for using renewable fuels, including <a href="biofuels/ethanol-use.php">ethanol</a>, in motor fuels. In 2007, the RFS targets were set to rise steadily to 36 billion gallons by 2022. In 2022, about 13.6 billion gallons of fuel ethanol were added to motor gasoline in the United States. In most areas of the country, retail <a href="/tools/glossary/index.php?id=Motor gasoline">finished motor gasoline</a> is about 10% fuel ethanol by volume.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in gasoline section; this is shared across gasoline pages -->
+	<!--     Also in gasoline section; this is shared across gasoline pages -->
                         <?php include('includes/sidenav.inc');?>
 						
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 							<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -69,7 +69,7 @@
 							</ul>
 						</div>
 
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

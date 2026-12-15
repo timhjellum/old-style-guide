@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Electricity is a secondary energy source </h2>
 						<p>Electricity is the flow of electrical power or charge. Electricity is both a basic part of nature and one of the most widely used forms of energy.</p>
 						<p>The electricity we use is a <em>secondary</em> energy source because it is produced by converting <a href="/tools/glossary/index.php?id=Primary%20energy"><em>primary</em></a> sources of energy such as coal, natural gas, nuclear energy, solar energy, and wind energy into electrical power. Electricity is also referred to as an <em>energy carrier</em>, which means it can be converted to other forms of energy such as mechanical energy or heat. Primary energy sources are <a href="renewable-sources">renewable</a> or nonrenewable energy, but the electricity we use is neither renewable nor nonrenewable.</p>
@@ -57,13 +57,13 @@
 
 					
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -77,7 +77,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -87,7 +87,7 @@
 						</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Energy from the sun</h2>
 						<p>The sun has been producing energy for billions of years, and it’s the original source for nearly all the energy we use. People have used the sun's rays (solar radiation) for thousands of years for warmth and for drying food. Over time, we’ve developed technologies to capture solar energy for heat and to convert it into electricity.</p>
@@ -67,13 +67,13 @@
 						</ul>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in solar section; this is shared across solar pages -->
+	<!--     Also in solar section; this is shared across solar pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -84,7 +84,7 @@
 						</div>
 						
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

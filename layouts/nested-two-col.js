@@ -412,7 +412,7 @@
 </div>
 <!-- Copy Button -->
 <p>
-<button class="copy-element uk-button uk-button-primary" data-clipboard-action="copy" data-clipboard-target="#NestedTwoCol">
+<!-- button class="copy-element uk-button uk-button-primary" data-clipboard-action="copy" data-clipboard-target="#NestedTwoCol">
 <span uk-icon="copy"></span>Copy to clipboard
 </button>
 </div>

@@ -84,14 +84,16 @@
 	}
 </style>
 
-  <h1 class="eia-h1">Introduction</h1></h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Introduction</h1></h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2">Basic Table</h2 -->
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 
 		<div class="basic-table">
 			<table class="basic-table full-width">
@@ -138,8 +140,8 @@
 				</tfoot>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="Basic">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -186,17 +188,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Basic">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Basic">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     full-width    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- full-width     -->
+<!-- $ -->
 <section class="fullWidth">
-	<div class="eia-container">
+	
 		<h3 class="">Full Width</h3>
 		<p>
 			Adding a <code>&lt;full-width&gt;</code> to the table class ( &lt;table class="basic-table full-width&gt;).
@@ -247,8 +248,8 @@
 			</table>
 		</div>
 
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="FullWidth">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -294,17 +295,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FullWidth">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FullWidth">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     caption    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- caption     -->
+<!-- $ -->
 <section class="caption">
-	<div class="eia-container">
+	
 		<h3 class="">Caption</h3>
 		<p><code>caption</code></p>
 		<div class="basic-table">
@@ -333,8 +333,8 @@
 			</table>
 		</div>
 
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="Caption">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
 &lt;caption&gt;
@@ -361,17 +361,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Caption">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Caption">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$      section      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- section       -->
+<!-- $ -->
 <section>
-	<div class="eia-container">
+	
 		<h2 class="eia-sub-heading uk-text-center">HEAD</h2>
 		<p><code>&lt;head&gt;...&lt;/head&gt;</code></p>
 		<ul class="  uk-flex-center ">
@@ -428,11 +427,11 @@
 		</ul>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     double-head    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- double-head     -->
+<!-- $ -->
 <section class="doubleHead">
-	<div class="eia-container">
+	
 		<h3 class="">Double Head</h3>
 		<a name="DoubleHeader"></a>
 		<div class=" ">
@@ -477,8 +476,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="DoubleHeader">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
         &lt;thead class="double-header"&gt;
@@ -516,17 +515,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#DoubleHeader">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#DoubleHeader">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$        Head Row         $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- Head Row          -->
+<!-- $ -->
 <section class="rowHead">
-	<div class="eia-container">
+	
 		<h3 class="">Row head</h3>
 		<p>
 			Adding a <code>class="sectionhead"</code> to the table row.
@@ -582,7 +580,7 @@
 				</tbody>
 			</table>
 		</div><!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="RowSectionHead">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -626,17 +624,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowSectionHead">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowSectionHead">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$      section      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- section       -->
+<!-- $ -->
 <section>
-	<div class="eia-container">
+	
 		<h2 class="eia-sub-heading uk-text-center">Table Rows</h2>
 		<p><code>    &lt;tbody&gt;...    &lt;/tbody&gt;</code></p>
 		<p><code>&lt;head&gt;...&lt;/head&gt;</code></p>
@@ -694,11 +691,11 @@
 		</ul>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$         Bold Row        $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- Bold Row         -->
+<!-- $ -->
 <section class="rowBold">
-	<div class="eia-container">
+	
 		<h3 class="">Row Bold</h3>
 		<a name="RowBold"></a>
 		<p>
@@ -754,8 +751,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="RowBold">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -800,17 +797,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowBold">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowBold">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     row-section-head    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- row-section-head     -->
+<!-- $ -->
 <section class="rowHead">
-	<div class="eia-container">
+	
 		<h3 class="">Row Head</h3>
 		<a name="RowHead"></a>
 
@@ -865,8 +861,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="RowHead">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -912,17 +908,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowHead">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowHead">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     row-indent    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- row-indent     -->
+<!-- $ -->
 <section class="rowIndent">
-	<div class="eia-container">
+	
 		<h3 class="">Row Indent</h3>
 		<a name="RowIndent"></a>
 		<p>
@@ -979,8 +974,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="RowIndent">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -1032,17 +1027,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowIndent">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowIndent">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     row-Section-divider    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- row-Section-divider     -->
+<!-- $ -->
 <section class="rowDivider">
-	<div class="eia-container">
+	
 		<h3 class="">Row (Horizontal) Divider</h3>
 		<p>
 			Adding a <code>class="divider"</code> to the table row.
@@ -1097,7 +1091,7 @@
 				</tbody>
 			</table>
 		</div><!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="RowSectionDivider">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
 &lt;caption&gt;Caption&lt;/caption&gt;
@@ -1144,17 +1138,16 @@
 &lt;/div&gt;</code></pre>
 
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowSectionDivider">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowSectionDivider">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     row-total    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- row-total     -->
+<!-- $ -->
 <section class="rowTotal">
-	<div class="eia-container">
+	
 		<h3 class="">Row Total</h3>
 		<div class="basic-table">
 			<table class="basic-table full-width">
@@ -1188,7 +1181,7 @@
 				</tbody>
 			</table>
 		</div><!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="RowTotal">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -1222,18 +1215,17 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowTotal">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#RowTotal">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$      section      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- section       -->
+<!-- $ -->
 <section>
-	<div class="eia-container">
+	
 		<h2 class="eia-sub-heading uk-text-center">Table Columns</h2>
 		<p><code>    &lt;tbody&gt;...    &lt;/tbody&gt;</code></p>
 		<ul class="  uk-flex-center ">
@@ -1290,11 +1282,11 @@
 		</ul>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     column-align    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- column-align     -->
+<!-- $ -->
 <section class="columnAlign">
-	<div class="eia-container">
+	
 		<h3 class="">Column Align</h3>
 		<a name="ColumnAlign"></a>
 		<p>
@@ -1333,8 +1325,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="ColumnAlign">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width align-left-col-2"&gt;
     &lt;thead&gt;
@@ -1368,17 +1360,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnAlign">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnAlign">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     column-divider    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- column-divider     -->
+<!-- $ -->
 <section class="columnDivider">
-	<div class="eia-container">
+	
 		<h3 class="">Column (Vertical) divider</h3>
 		<a name="ColumnDivider"></a>
 
@@ -1444,8 +1435,8 @@
 				</tfoot>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="ColumnDivider">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width vertical-divider-after-col-1"&gt;
     &lt;thead&gt;
@@ -1502,17 +1493,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnDivider">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnDivider">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     column-hide    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- column-hide     -->
+<!-- $ -->
 <section class="columnHide">
-	<div class="eia-container">
+	
 		<h3 class="">Column Hide</h3>
 		<a name="ColumnHide"></a>
 		<p>
@@ -1573,8 +1563,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="ColumnHide">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width hide-col-2 hide-col-4 highlight-col-2  highlight-col-4"&gt;
     &lt;thead&gt;
@@ -1602,17 +1592,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnHide">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnHide">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$ column-highlight $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- $ column-highlight  -->
+<!-- $ -->
 <section class="columnHighlight">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Column Highlight</h2>
 		<a name="ColumnHighlight"></a>
 		<p>
@@ -1645,8 +1634,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="ColumnHighlight">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width highlight-col-2  highlight-col-4"&gt;
     &lt;thead&gt;
@@ -1674,17 +1663,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnHighlight">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#ColumnHighlight">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$            FOOT             $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!--   FOOT              -->
+<!-- $ -->
 <section>
-	<div class="eia-container">
+	
 		<h2 class="eia-sub-heading uk-text-center">FOOT</h2>
 		<p><code>&lt;foot&gt;...&lt;/foot&gt;</code></p>
 		<ul class="  uk-flex-center ">
@@ -1741,11 +1729,11 @@
 		</ul>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$       Table Foot        $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- Table Foot         -->
+<!-- $ -->
 <section class="tableFoot">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Table Foot</h2>
 		<div class="basic-table">
 			<table class="basic-table full-width">
@@ -1775,8 +1763,8 @@
 				</tfoot>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="Foot">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;thead&gt;
@@ -1806,17 +1794,16 @@
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Foot">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Foot">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     footnotes    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- footnotes     -->
+<!-- $ -->
 <section class="Footnotes">
-	<div class="eia-container">
+	
 		<h3 class="">Footnotes</h3>
 
 		<div class="basic-table">
@@ -1855,8 +1842,8 @@
 				</tfoot>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="TableFootnotesOrderedList">&lt;div class="basic-table"&gt;
 	&lt;table class="basic-table full-width"&gt;
 		&lt;tfoot&gt;
@@ -1877,19 +1864,18 @@
 		&lt;/tfoot&gt;
 	&lt;/table&gt;
 &lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableFootnotesOrderedList">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableFootnotesOrderedList">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$      section      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- section       -->
+<!-- $ -->
 <section>
-	<div class="eia-container">
+	
 		<h2 class="eia-sub-heading uk-text-center">Multiple Tables</h2>
 		<ul class="  uk-flex-center ">
 			<li>
@@ -1995,11 +1981,11 @@
 		</ul>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     stacked    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- stacked     -->
+<!-- $ -->
 <section class="stacked">
-	<div class="eia-container">
+	
 		<h3 class="">Stacked</h3>
 
 		<div class="basic-table">
@@ -2054,8 +2040,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="Stacked">&lt;div class="basic-table"&gt;
 	&lt;table class="basic-table full-width"&gt;
 	&lt;caption&gt;Table One&lt;/caption&gt;
@@ -2108,34 +2094,33 @@
 	&lt;/tbody&gt;
 	&lt;/table&gt;
 &lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Stacked">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Stacked">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$      section      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- section       -->
+<!-- $ -->
 <section>
-	<div class="eia-container">
+	
 		<h2 class="eia-sub-heading uk-text-center">custom tables</h2>
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     row-selected    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- row-selected     -->
+<!-- $ -->
 <section class="table">
-	<div class="eia-container">
+	
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$$$$     holiday-schedule    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+<!-- $ -->
+<!-- holiday-schedule     -->
+<!-- $ -->
 <section class="table">
-	<div class="eia-container">
+	
 
 		<div class="basic-table">
 			<table class="basic-table schedule full-width align-left-col-2 align-left-col-3 align-left-col-4 align-left-col-5">
@@ -2257,8 +2242,8 @@
 				</tbody>
 			</table>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="HolidaySchedule">&lt;div class="basic-table"&gt;
 	&lt;table class="basic-table schedule full-width align-left-col-2 align-left-col-3 align-left-col-4 align-left-col-5"&gt;
 	&lt;thead&gt;
@@ -2379,11 +2364,11 @@
 	&lt;/tbody&gt;
 	&lt;/table&gt;
 &lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#HolidaySchedule">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#HolidaySchedule">
 				<span></span>Copy to clipboard
-			</button>
+			</button -->
 		</p>
 </div>
 	</section>

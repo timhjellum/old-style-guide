@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Hydrogen is the simplest element</h2>
 						
 						<p>Each atom of hydrogen has only one proton. Hydrogen is also the most abundant element in the universe. The sun, and other stars, are essentially giant balls of hydrogen and helium gases.</p>
@@ -57,13 +57,13 @@
 						<p>The U.S. Department of Energy's (DOE) Hydrogen Program has a number of participating offices and programs for hydrogen research, development, and deployment. One of the largest programs is the Regional Clean Hydrogen Hubs, sponsored by the Office of Clean Energy Demonstrations, to accelerate hydrogen use as an energy carrier for delivering and storing energy.</p>
 												
 					
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in hydrogen section; this is shared across hydrogen pages -->
+	<!--     Also in hydrogen section; this is shared across hydrogen pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -73,7 +73,7 @@
 								</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

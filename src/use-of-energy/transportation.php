@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 
 						<h2>Transportation energy in the United States</h2>
 						
@@ -80,13 +80,13 @@
 						<p>EIA estimates that light-duty vehicles—<a href="https://www.eia.gov/outlooks/aeo/data/browser/#/?id=45-AEO2026&region=0-0&cases=cb2026&start=2025&end=2050&f=A&linechart=cb2026-d021826b.5-45-AEO2026~cb2026-d021826b.6-45-AEO2026~cb2026-d021826b.7-45-AEO2026&map=&ctype=linechart&sourcekey=0">cars, light trucks, and motorcycles</a>—account for the largest share of total U.S. transportation sector energy consumption.</p>
 				
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in use of energy section; this is shared across use of energy pages -->
+	<!--     Also in use of energy section; this is shared across use of energy pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -97,7 +97,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>Many shipping and delivery companies and freight carriers include a fuel-cost surcharge in their rates and invoices to cover the cost of diesel fuel.</p>
 
@@ -33,14 +33,14 @@
 						<p>You can find <a href="/dnav/pet/pet_pri_gnd_a_epd2d_pte_dpgal_w.htm">weekly retail on-highway diesel fuel prices</a> in our petroleum and other liquids data.</p>
 
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Diesel fuel section; this is shared across Diesel fuel pages -->
+	<!--     Also in Diesel fuel section; this is shared across Diesel fuel pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -50,7 +50,7 @@
 							</ul>
 						</div>
 												
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

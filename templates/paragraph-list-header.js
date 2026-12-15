@@ -6,17 +6,17 @@
 	</dd>
 </dl>
 <!-- Example -->
-<h3 class="eia-h3">Example</h3>
-<div class="eia-card">
+<div class="example__preview">
+
 
 </div>
-<h3 class="eia-h3">HTML</h3>
+
 <pre><code class="language-html" id="xoxoxo"></code></pre>
 <!-- Copy Button -->
 <p>
-	<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#xoxoxo">
+<!--  button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#xoxoxo">
 		<span></span>Copy to clipboard
-	</button>
+	</button -->
 </p>
 
 
@@ -33,14 +33,14 @@
 			</p>
 			<div class="article">
 				<p class="list-header">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem massa, semper nec eros a, lacinia porttitor nunc. Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien. Suspendisse sagittis risus eu sem suscipit sodales. Vivamus ligula turpis, aliquam et maximus vel, tempor sed lectus. Mauris quis posuere massa. Ut quis diam sed mi placerat efficitur eu sed felis. Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem. Vestibulum ut odio id nulla commodo dignissim. Proin a pharetra tellus:</p>
-				<!-- modules/lists/unordered -->
+<!--     modules/lists/unordered -->
 			</div>
 		</div>
 		<div class="l-col">
 			<p class="eia-para">Bad Usage</p>
 			<div class="article">
 				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem massa, semper nec eros a, lacinia porttitor nunc. Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien. Suspendisse sagittis risus eu sem suscipit sodales. Vivamus ligula turpis, aliquam et maximus vel, tempor sed lectus. Mauris quis posuere massa. Ut quis diam sed mi placerat efficitur eu sed felis. Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem. Vestibulum ut odio id nulla commodo dignissim. Proin a pharetra tellus.</p>
-				<!-- modules/lists/unordered -->
+<!--     modules/lists/unordered -->
 			</div>
 		</div>
 	</div>
@@ -50,7 +50,7 @@
 <div>
 	<div class="article">
 		<p class="list-header">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem massa, semper nec eros a, lacinia porttitor nunc. Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien. Suspendisse sagittis risus eu sem suscipit sodales. Vivamus ligula turpis, aliquam et maximus vel, tempor sed lectus. Mauris quis posuere massa. Ut quis diam sed mi placerat efficitur eu sed felis. Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem. Vestibulum ut odio id nulla commodo dignissim. Proin a pharetra tellus:</p>
-		<!-- modules/lists/unordered -->
+<!--   modules/lists/unordered -->
 	</div>
 </div>
 
@@ -63,15 +63,14 @@
 </div>
 
 <!-- HTML -->
-<h3 class="eia-h3">HTML</h3>
+
 <div class="eia-margin-medium">
 
 
 	<pre><code class="language-html" id="LinksLinkLabelAria"></code></pre>
-	<!-- Copy Button -->
-	<p>
-		<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#LinksLinkLabelAria">
+
+<!--   button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#LinksLinkLabelAria">
 			<span></span>Copy to clipboard
-		</button>
+	</button -->
 	</p>
 	<hr class="uk-margin-large" />

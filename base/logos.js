@@ -8,14 +8,16 @@
 	</nav>
 </aside>
 <main>
-	<h1 class="eia-h1">Header Logos</h1>
+	<div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Header Logos</h1>
 	<section>
-		<div class="eia-container">
-			<!-- h2 class="eia-h2"></h2 -->
-			<!-- p class="eia-para"></p -->
-			<h3 class="eia-h3">Example</h3>
-			<div class="eia-card">
-				<div class="l-margin-bottom eia-container-resizer">
+		
+<!--    h2 class="eia-h2"></h2 -->
+<!--    p class="eia-para"></p -->
+	<div class="example__preview">
+			
+				
 
 
 					<div class="eia-cardheader-logo">
@@ -33,9 +35,9 @@
 				</div>
 	</section>
 	<section class="">
-		<div class="eia-container">
+		
 			<h2 class="eia-h2">Header Logos Focus</h2>
-			<!-- Example -->
+<!--    Example -->
 			<div class="eia-cardheader-logo">
 				<h3 class="uk-text-muted">Example</h3>
 				<div class="logo-full-size">
@@ -49,11 +51,11 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  dilly       -->
+	
 	<section class="dilly">
-		<div class="eia-container">
+		
 			<h2 class="eia-h2">Beta Header Logos</h2>
 			<div class="eia-cardheader-logo">
 				<h3 class="uk-text-muted">Example</h3>
@@ -68,11 +70,11 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  dilly       -->
+	
 	<section class="dilly">
-		<div class="eia-container">
+		
 			<h2 class="eia-h2">Beta Header Logos</h2>
 			<div class="eia-cardheader-logo">
 				<h3 class="uk-text-muted">Example</h3>
@@ -87,13 +89,13 @@
 			</div>
 		</div>
 	</section>
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-	<!-- $$$$$$$$$$      dilly      $$$$$$$$$$ -->
-	<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+	
+<!--  dilly       -->
+	
 	<section class="dilly">
-		<div class="eia-container">
+		
 			<h2 class="eia-h2">Print Logo</h2>
-			<div class="eia-card">
+			
 				<div class="uk-text-muted">Example</div>
 				<div class="logo-logo-white-background">
 					<span class="print-logo"></span>

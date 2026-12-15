@@ -73,7 +73,7 @@ $pageTitle = "Sitemap"
 										<td><a href="" target="_blank"></a></td>
 										<td><a href="" target="_blank"></a></td>
 									</tr>
-									<!--
+				<!--     
 <tr>
 <td><a href="" target="_blank"></a></td>
 <td><a href="" target="_blank"></a></td>
@@ -370,13 +370,13 @@ $pageTitle = "Sitemap"
 
 
 
-					<!-- 					
+<!--      					
 <h3>Color Mixins</h3>
 <div class="accordion-content">
 <h2 class="uk-h3 tm-heading-fragment">Greyscales</h2>
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-					<!-- $$$$$$$$$$   greyscale   $$$$$$$$$$ -->
-					<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ 
+$ -->
+<!--      greyscale    -->
+<!--      $ 
 <div class="uk-grid-small uk-child-width-expand@s uk-text-center" uk-grid>
 	<div>
 		<div class="uk-card uk-card-default uk-card-body eia-black swatch"></div>

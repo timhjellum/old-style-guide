@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>How waste-to-energy plants work</h2>
 
@@ -57,7 +57,7 @@
 							 <li>Ash is collected from the boiler and the air-pollution control system.</li>
 						</ol>
 						
-						<!---  SUPPRESS- MOVED TO BASICS PAGE<p>Waste-to-energy plants reduce 2,000 pounds of garbage to ash weighing about 300 pounds to 600 pounds.</p>
+	<!--     -  SUPPRESS- MOVED TO BASICS PAGE<p>Waste-to-energy plants reduce 2,000 pounds of garbage to ash weighing about 300 pounds to 600 pounds.</p>
 
 						<h2>Waste-to-energy around the world</h2>
 
@@ -71,13 +71,13 @@
 						</div> /!--->
 						
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biomass section; this is shared across biomass pages -->
+	<!--     Also in biomass section; this is shared across biomass pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -87,7 +87,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

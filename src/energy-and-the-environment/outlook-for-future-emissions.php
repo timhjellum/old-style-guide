@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>U.S. energy-related CO<sub>2</sub> emissions could fall by 2050</h2>
 						
@@ -60,7 +60,7 @@
 						
 						<p>The future trajectory of global energy consumption and energy-related CO<sub>2</sub> emissions will be determined by complex and interrelated dynamics that play out across regions, sectors, and time. In the <em><a href="/outlooks/ieo">International Energy Outlook 2023</a></em> (IEO2023), <a href="https://www.eia.gov/outlooks/ieo/narrative/index.php#Increasingpopulationand">EIA projects</a> that global energy consumption increases 34% in the Reference case, from 638 quadrillion British thermal units (quads) in 2022 to 855 quads in 2050. Among the side cases, global energy consumption rises from 638 quads to between 739 quads and 999 quads by 2050. Corresponding energy-related CO<sub>2</sub> emissions rise 15% in the <a href="https://www.eia.gov/outlooks/aeo/data/browser/#/?id=10-IEO2023&region=0-0&cases=Reference&start=2020&end=2050&f=A&linechart=Reference-d230822.1-10-IEO2023~Reference-d230822.21-10-IEO2023~Reference-d230822.7-10-IEO2023~Reference-d230822.11-10-IEO2023&ctype=linechart&sourcekey=0">Reference case</a>, from 35.7 billion metric tons in 2022 to 41.0 billion metric tons in 2050. Among the <a href="https://www.eia.gov/outlooks/aeo/data/browser/#/?id=10-IEO2023&region=0-0&cases=HighOilPrice~LowOilPrice~HighMacro~LowMacro~HighZTC~LowZTC&start=2020&end=2050&f=A&linechart=~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~HighOilPrice-d230822.21-10-IEO2023~LowOilPrice-d230823.21-10-IEO2023~HighMacro-d230821.21-10-IEO2023~LowMacro-d230821.21-10-IEO2023~HighZTC-d230821.21-10-IEO2023~LowZTC-d230821.21-10-IEO2023&map=&sourcekey=0">side cases</a>, they vary between 35.1 billion metric tons (a decrease from 2022) and 47.9 billion metric tons by 2050.</p>
 						
-						<!---  SUPPRESS CHART NOT INCLUDED IN IEO 2023 <div class="article-image">
+	<!--     -  SUPPRESS CHART NOT INCLUDED IN IEO 2023 <div class="article-image">
 							<div class="article-image-slide wide">
 								<div class="image-img">
 									<img src="energy-and-the-environment/images/Environment-Emissions-Outlook-WORLD.png" alt="Line graph showing projected world energy-related carbon dioxide emissions from 1990 to 2050 for OECD and non-OECD countries in EIA's International Energy Outlook 2021 Reference case."/>
@@ -76,13 +76,13 @@
  							
 
 
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in energy and the environment section; this is shared across energy and the environment pages -->
+	<!--     Also in energy and the environment section; this is shared across energy and the environment pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -94,7 +94,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -106,7 +106,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

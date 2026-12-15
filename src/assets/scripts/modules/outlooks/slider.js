@@ -13,9 +13,9 @@ class FancyApps {
 		const energyOutlooksCarousel = document.querySelector('.carousel.energy-outlook')
 		function runCarousel() {
 
-			/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-			/* $$$$$      FancyApps v4 Energy Outlook Carousel       $$$$$ */
-			/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+			/* $ $ $ $ $ $ $ $ $ $ */
+			/* $      FancyApps v4 Energy Outlook Carousel       $ */
+			/* $ $ $ $ $ $ $ $ $ $ */
 
 			if (typeof energyOutlooksCarousel != 'undefined' && energyOutlooksCarousel != null) {
 				var energyOutlooksSettings = {
@@ -58,9 +58,9 @@ class FancyApps {
 		window.addEventListener('resize', getDebounce(runCarousel, 300))
 		window.addEventListener('load', runCarousel)
 
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
-		/* $$$$$                FancyApps Defaults               $$$$$ */
-		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $                FancyApps Defaults               $ */
+		/* $ $ $ $ $ $ $ $ $ $ */
 
 		Fancybox.defaults.hideScrollbar = true
 		Fancybox.defaults.ScrollLock = false

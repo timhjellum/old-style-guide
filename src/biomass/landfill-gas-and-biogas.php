@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>What is biogas?</h2>
 						<p>Biogas, which is also called <em>renewable natural gas</em> (RNG) or <em>biomethane</em>, is an energy-rich gas produced from biomass. Biogas is made up mostly of methane (CH<sub>4</sub>) (the main compound in fossil-based natural gas) and carbon dioxide (CO<sub>2</sub>). The composition of biogas varies from 45%–65% methane, depending on the material (feedstock) used to produce the biogas. Biogas is produced from biomass primarily through two processes: <em>anaerobic decomposition</em> and <em>thermochemical conversion</em>.</p>
@@ -108,14 +108,14 @@
 		<p>Biomass can be converted to a gas through <a href="https://www.eia.gov/tools/glossary/index.php?id=Gasification">gasification</a>. The U.S. Department of Energy supports research on biomass gasification for hydrogen production.</p>
 
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biomass section; this is shared across biomass pages -->
+	<!--     Also in biomass section; this is shared across biomass pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -125,7 +125,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

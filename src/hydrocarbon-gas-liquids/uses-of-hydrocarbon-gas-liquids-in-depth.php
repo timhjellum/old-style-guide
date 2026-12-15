@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<p>Propane is the <a href="/tools/glossary/index.php?id=Hydrocarbon%20gas%20liquids">hydrocarbon gas liquid (HGL)</a> that many consumers may be familiar with or most likely consume directly. Consumer-grade propane sold as a fuel contains a minimum of 90% propane by volume. The remaining volume may include other hydrocarbon gas liquids. This product mixture is sometimes labeled LPG (liquid petroleum gas). Propane is an important fuel for some residential consumers and farmers and has distinct patterns in demand related to seasonal changes and other influences.</p>
 						
 						<div class="article-image">
@@ -55,13 +55,13 @@
 						<p>The transportation sector accounts for the smallest share of total U.S. propane consumption&mdash;less than 1% in 2022. Most of this propane use is by operators of vehicle fleets, such as delivery companies, utility companies, government agencies, and public transit agencies. Total transportation sector propane demand is generally flat throughout the year.</p>
 						
 						<p><em>Last updated: December 26, 2023.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
+	<!--     Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -74,7 +74,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -84,7 +84,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

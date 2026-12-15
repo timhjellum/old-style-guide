@@ -1,15 +1,17 @@
 
-  <h1 class="eia-h1">Accordions</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Accordions</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 --><h2 class="eia-h2">All Closed</h2>
 		<p>Add <code>all-closed</code> to the accordion <code class="html">&lt;div class=&#34;accordion all-closed&#34;&gt;</code></p>
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 			<div class="module-outer">
-				<div class="module-inner">
+				<div class="example__preview">
 					<div class="l-row l-two-col-left-wide">
 						<div class="l-col primary">
 							<span class="expand-collapse-container">
@@ -47,7 +49,7 @@
 				</div>
 			</div>
 		</div>
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code id="accordionAllClosed">&lt;div class="primary"&gt;
   &lt;span class="expand-collapse-container"&gt;
     &lt;span class="ico expand"&gt;
@@ -82,33 +84,32 @@
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#accordionAllClosed">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#accordionAllClosed">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$      All Open      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- $      All Open       -->
+
 <section class="allOpen">
-	<div class="eia-container">
+	
 
 
 
 
 		<h2 class="eia-h2">All Open</h2>
 		<p>Add <code>all-open</code> to the accordion <code class="html">&lt;div class=&#34;accordion all-open&#34;&gt;</code></p>
-		<!-- Live Examples -->
+<!--   Live Examples -->
 		<h3 class="eia-h3">Live Examples</h3>
 		<dl class="">
 			<dd><a [routerLink]="['/modules/']" [fragment]="'placeholder'">placeholder</dd>
 		</dl>
-		<!-- Example -->
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<!--   Example -->
+<div class="example__preview">
+		
 			<div class="module-outer">
-				<div class="module-inner">
+				<div class="example__preview">
 					<div class="l-row l-two-col-left-wide">
 						<div class="l-col primary">
 							<div class="accordion all-open">
@@ -139,7 +140,7 @@
 			</div>
 		</div>
 
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="AllOpen">&lt;div class="primary"&gt;
   &lt;div class="accordion all-open"&gt;
 	&lt;h3&gt;Lorem ipsum dolor sit amet&lt;/h3&gt;
@@ -166,29 +167,28 @@
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#AllOpen">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#AllOpen">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$    First Open    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- $    First Open     -->
+
 <section class="firstOpen">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">first-open</h2>
 		<p>Add <code>first-open</code> to the accordion <code class="html">&lt;div class=&#34;accordion first-open&#34;&gt;</code></p>
-		<!-- Live Examples -->
+<!--   Live Examples -->
 		<h3 class="eia-h3">Live Examples</h3>
 		<dl class="">
 			<dd><a [routerLink]="['/modules/']" [fragment]="'placeholder'">placeholder</dd>
 		</dl>
-		<!-- Example -->
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<!--   Example -->
+<div class="example__preview">
+		
 			<div class="module-outer">
-				<div class="module-inner">
+				<div class="example__preview">
 					<div class="l-row l-two-col-left-wide">
 						<div class="l-col primary">
 							<span class="expand-collapse-container">
@@ -229,7 +229,7 @@
 			</div>
 		</div>
 
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="FirstOpen">&lt;div class="primary"&gt;
   &lt;span class="expand-collapse-container"&gt;
 	&lt;span class="ico expand"&gt;
@@ -264,9 +264,9 @@
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FirstOpen">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FirstOpen">
 				<span></span>Copy to clipboard
-			</button>
+			</button -->
 		</p>
 </div>
 	</section>

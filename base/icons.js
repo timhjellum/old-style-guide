@@ -8,15 +8,17 @@
 	</nav>
 </aside>
 <main>
-	<h1 class="eia-h1">Introduction</h1>
+	<div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Introduction</h1>
 	<section>
-		<div class="eia-container">
-			<!-- h2 class="eia-h2"></h2 -->
-			<!-- p class="eia-para"></p -->
-			<h3 class="eia-h3">Example</h3>
-			<div class="eia-card">
-				<div class="l-margin-bottom eia-container-resizer"></div>
-				<!-- /section>
+		
+<!--    h2 class="eia-h2"></h2 -->
+<!--    p class="eia-para"></p -->
+	<div class="example__preview">
+			
+				</div>
+<!--     /section>
 	<section class="fileTypes">
 		<div id="FileTypes" class=""></div>
 	</section>

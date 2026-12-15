@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Where does heating oil come from?</h2>
 						
@@ -60,13 +60,13 @@
 						<p>Refiners and other suppliers send heating oil to storage terminals for distribution to consumers. For example, heating oil is sent to a large central distribution area, such as New York Harbor, and then it may be transported by rail or barge to other storage facilities in the Northeast. From those facilities it is trucked to smaller storage tanks close to a retail heating oil seller’s customers or delivered directly to consumers.</p>
 						
 						<p><em>Last updated: October 19, 2023, with data available at the time of update.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in heating oil section; this is shared across heating oil pages -->
+	<!--     Also in heating oil section; this is shared across heating oil pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -81,7 +81,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -91,7 +91,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

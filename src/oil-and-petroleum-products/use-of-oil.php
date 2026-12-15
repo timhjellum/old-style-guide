@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<p>Crude oil and other liquids produced from fossil fuels are refined into <a href="oil-and-petroleum-products/">petroleum products</a> that people use for many different purposes. <a href="biofuels/">Biofuels</a> are also used as petroleum products, mostly in mixtures with gasoline and diesel fuel.</p>
 
@@ -48,15 +48,15 @@
 							<span>66.6%</span>
 							</li>
 							<li>industrial
-								<!---<span class="value-normal">???5 million barrels per day</span>/!--->
+			<!--     -<span class="value-normal">???5 million barrels per day</span>/!--->
 								<span>27.5%</span>
 							</li>
 							<li>residential
-								<!---<span class="value-normal">??? million barrels per day</span>/!--->
+			<!--     -<span class="value-normal">??? million barrels per day</span>/!--->
 								<span>2.8%</span>
 							</li>
 							<li>commercial
-								<!---<span class="value-normal">??? million barrels per day</span>/!--->
+			<!--     -<span class="value-normal">??? million barrels per day</span>/!--->
 								<span>2.5%</span>
 							</li>
 							<li>electric power
@@ -213,16 +213,16 @@
 					<sup>1</sup> The U.S. Energy Information Administration uses <a href="/tools/glossary/index.php?id=Product%20supplied"><em>product supplied</em></a> to represent petroleum consumption. Fuel ethanol consumption is accounted for as refinery and blender inputs to produce finished motor gasoline. 
 					</div>
 
-					<!---  SUPPRESS <sup>2</sup> Source: <a href="/totalenergy/data/monthly/"><em>Monthly Energy Review</em></a>, July 2023; preliminary data for 2022. Unless otherwise indicated, total petroleum consumption includes biofuels.</p></div>/!--->
+<!--     -  SUPPRESS <sup>2</sup> Source: <a href="/totalenergy/data/monthly/"><em>Monthly Energy Review</em></a>, July 2023; preliminary data for 2022. Unless otherwise indicated, total petroleum consumption includes biofuels.</p></div>/!--->
 					
 						<p><em>Last updated: August 22, 2023, with data available from source reports as indicated; data for 2022 are preliminary.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>

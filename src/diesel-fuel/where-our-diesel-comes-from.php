@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Where does the diesel fuel consumed in the United States get produced?</h2>
 
@@ -53,13 +53,13 @@
 
 						<p>Diesel fuel and other petroleum products are sent through shared pipelines in <em>batches.</em> These batches are not physically separated in pipelines, and some mixing, or <em>commingling</em>, of products may occur. Because mixing is possible, the quality of the diesel fuel and other products must be tested to make sure they meet required specifications as they enter and leave pipelines. When products fail to meet local, state, or federal specifications, they are either removed and transported back to a refinery for further processing or are sold as different products.</p>
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Diesel fuel section; this is shared across Diesel fuel pages -->
+	<!--     Also in Diesel fuel section; this is shared across Diesel fuel pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -76,7 +76,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -86,7 +86,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

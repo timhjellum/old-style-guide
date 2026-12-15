@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<h2>Retail propane prices are affected by several factors</h2>
 						<p class="list-header">In addition to the factors that affect <a href="hydrocarbon-gas-liquids/prices-for-hydrocarbon-gas-liquids.php">wholesale propane prices</a>, two other major factors affect the retail price for propane:</p>
 						<ul>
@@ -58,13 +58,13 @@
 						<p> In the fourth week of January 2014, the U.S. average residential propane price reached a record of more than $4.00 per gallon, almost 75% higher than the price in the same week of 2013. The average residential price in the Midwest reached nearly $4.20 per gallon, 137% higher than the price in the same week of 2013. Prices then dropped when the supply constraints and demand eased. </p>
 						
 						<p><em>Last updated: October 11, 2023, with data available at the time of update.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
+	<!--     Also in Hydrocarbon Gas Liquids Explained section; this is shared across HGL pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -79,7 +79,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -89,7 +89,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

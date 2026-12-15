@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						
 						<h2>Types of electric vehicles</h2>
@@ -48,7 +48,7 @@
 							</div>
 						</div>
 
-							<!---  SUPPRESS Learn more about PHEVs. /!--->
+		<!--     -  SUPPRESS Learn more about PHEVs. /!--->
 
 							<div class="article-image">
 								<div class="article-image-slide dyk">
@@ -68,7 +68,7 @@
 							</div>
 							</div>
 							
-							<!---  SUPPRESS  Learn more about hybrid electric vehicles. /!--->
+		<!--     -  SUPPRESS  Learn more about hybrid electric vehicles. /!--->
 							
 					
 							<h2>Vehicle range and battery technology</h2>
@@ -119,14 +119,14 @@
 						<p>Electric utilities are developing programs to encourage EV owners to charge during off-peak hours (like overnight) or when electricity costs are lower, helping to manage grid demand more efficiently.</p>
 				
 				
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in use of energy section; this is shared across use of energy pages -->
+	<!--     Also in use of energy section; this is shared across use of energy pages -->
                         <?php include('includes/sidenav.inc');?>
 
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -137,7 +137,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

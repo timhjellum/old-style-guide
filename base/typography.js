@@ -1,14 +1,16 @@
 
-  <h1 class="eia-h1">Typography</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Typography</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 -->		<p class="eia-para">A collection of utility classes to style text.</p>
-		<!-- p>Combine this component with the <a href="/docs/heading">Heading component</a> to style your content.</p -->
+<!--   p>Combine this component with the <a href="/docs/heading">Heading component</a> to style your content.</p -->
 		<h2 id="Headers" class="">Headers</h2>
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 
 
 		<div>

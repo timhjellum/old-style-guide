@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						<p>Although electricity is a clean and relatively safe form of energy, electricity generation and transmission affects the environment. Nearly all types of electric power plants effect the environment, but some power plants have larger effects than others. </p>
 						
 						<p>The United States has laws that govern the effects that electricity generation and transmission can have on the environment. The <a href="https://www.epa.gov/laws-regulations/summary-clean-air-act">Clean Air Act</a> regulates air pollutant emissions from  most power plants. The U.S. Environmental Protection Agency (EPA) administers the Clean Air Act and sets emissions standards for power plants through various programs such as the <a href="https://www.epa.gov/airmarkets/acid-rain-program">Acid Rain Program</a>. The Clean Air Act has helped to substantially reduce emissions of some major air pollutants in the United States. </p>
@@ -118,13 +118,13 @@
 
 						
 						<p><em>Last updated: April 16, 2024.</em></p>
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in electricity section; this is shared across electricity pages -->
+	<!--     Also in electricity section; this is shared across electricity pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -139,7 +139,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -149,7 +149,7 @@
 								</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Frequently asked questions</h2></li>

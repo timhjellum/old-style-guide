@@ -1,7 +1,9 @@
 
-  <h1 class="eia-h1">Enctype</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Enctype</h1>
   <section>
-    <div class="eia-container">
+    
       <!-- h2 class="eia-h2"></h2 -->
       <!-- p class="eia-para"></p --><h4>enctype</h4>
 <p>
@@ -12,9 +14,9 @@
 <p>
 	The <strong>default</strong> value.
 </p>
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 
 <!-- Live Examples --
 <h3 class="eia-h3">Live Examples</h3>
@@ -55,8 +57,8 @@
 </dl>
 -->
 <!-- Example -->
-<h3 class="eia-h3">Example</h3>
-<div class="eia-card">
+<div class="example__preview">
+
 	<div class="l-row l-two-col-left-wide">
 		<div class="primary l-col form-area">
 
@@ -89,8 +91,8 @@
 </dl>
 -->
 <!-- Example -->
-<h3 class="eia-h3">Example</h3>
-<div class="eia-card">
+<div class="example__preview">
+
 	<div class="l-row l-two-col-left-wide">
 		<div class="primary l-col form-area">
 
@@ -106,14 +108,14 @@
 	<div class="l-col"></div>
 </div>
 <!-- HTML -->
-<h3 class="eia-h3">HTML</h3>
+
 
 <pre><code class="language-html" id="Enctype"></code></pre>
 <!-- Copy Button -->
 <p>
-	<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Enctype">
+<!--  button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Enctype">
 		<span></span>Copy to clipboard
-	</button>
+	</button -->
 </p>
 </div>
 	</section>

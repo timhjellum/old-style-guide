@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>What is a nuclear reactor?</h2>
 
@@ -62,14 +62,14 @@
 
 						<p>The U.S. Department of Energy is supporting the design, certification, and commercialization of small modular reactors (SMRs). SMRs are about one-third the size of the reactors that are operating and under construction in the United States. SMRs have simple, compact designs that can be assembled in a factory and transported by train or truck to the power plant site. The size and simplicity of the SMRs could reduce the time it takes to construct a new nuclear power plant.</p>
 				
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in nuclear section; this is shared across nuclear pages -->
+	<!--     Also in nuclear section; this is shared across nuclear pages -->
                         <?php include('includes/sidenav.inc');?>
 
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -79,7 +79,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

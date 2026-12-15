@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Ethanol is made from biomass</h2>
 						
@@ -84,13 +84,13 @@
 						<p>Ethanol use increased temporarily during World War II when oil and other resources were scarce. In the 1970s, interest in ethanol as a transportation fuel was revived as oil embargoes, rising oil prices, and growing dependence on imported oil increased interest in alternative fuels. Since that time, ethanol use and production has been encouraged by tax benefits and by environmental regulations that require cleaner-burning fuels, which have led to large increases in <a href="https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T10.03#/?f=A&start=1981&end=2021&charted=19-8">fuel ethanol production and consumption</a>.</p>
 																	
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in biofuels section; this is shared across biofuels pages -->
+	<!--     Also in biofuels section; this is shared across biofuels pages -->
                         <?php include('includes/sidenav.inc');?>
 
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -101,7 +101,7 @@
 							</ul>
 						</div>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

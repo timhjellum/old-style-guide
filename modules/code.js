@@ -1,17 +1,19 @@
 
-  <h1 class="eia-h1">Code</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Code</h1>
   <section>
-    <div class="eia-container">
+    
       <h2 class="eia-h2">Opendata Dashboard</h2>
       <!-- p class="eia-para"></p -->
-      <h3 class="eia-h3">Example</h3>
-      <div class="eia-card">
-        <div class="l-margin-bottom eia-container-resizer">
+      <div class="example__preview">
+      
+        
 
 
 		<div class="l-row l-two-col-left-narrow code-container">
 			<div class="l-col">
-				<h2 id="" class="eia-h2 eia-margin-xlarge-top">API URL:</h2>
+				<h2 class="example__title">API URL:</h2>
 			</div>
 			<div class="l-col">
 				<pre><code class="language-html">http://apidev.eia.gov/v2/electricity/state-electricity-profiles/source-disposition/data/</code></pre>
@@ -21,16 +23,16 @@
 		<br />
 		<div class="l-row l-two-col-left-narrow code-container">
 			<div class="l-col">
-				<h2 id="" class="eia-h2 eia-margin-xlarge-top">Method:</h2>
+				<h2 class="example__title">Method:</h2>
 			</div>
 			<div class="l-col">
 				<pre><code class="language-json">Get</code></pre>
 			</div>
 		</div>
-		<!-- notice no space -->
+<!--   notice no space -->
 		<div class="l-row l-two-col-left-narrow code-container">
 			<div class="l-col">
-				<h2 id="" class="eia-h2 eia-margin-xlarge-top">Series description:</h2>
+				<h2 class="example__title">Series description:</h2>
 			</div>
 			<div class="l-col">
 				<pre><code class="language-json">State Specific Data</code></pre>
@@ -63,7 +65,7 @@
 }</code></pre>
 			</div>
 		</div>
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="OpendataDashboard">&lt;div class="l-row l-two-col-left-narrow code-container"&gt;
 	&lt;div class="l-col"&gt;
 	&lt;h3&gt;API URL:&lt;/h3&gt;
@@ -119,29 +121,27 @@
 	&lt;/div&gt;
 &lt;/div&gt;</code></pre>
 	</div>
-	<!-- Copy Button -->
-	<p>
-		<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#OpendataDashboard">
+
+<!--   button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#OpendataDashboard">
 			<span></span>Copy to clipboard
-		</button>
-	</p>
+	</button -->
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$     Code Block Wrap      $$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- $     Code Block Wrap       -->
+
 <section class="codeBlockWrap">
-	<div class="eia-container">
-		<h2 id="" class="eia-h2 eia-margin-xlarge-top">Code Block Wrap</h2>
+	
+		<h2 class="example__title">Code Block Wrap</h2>
 		<p>Add <code>class="wrap"</code> to the <code>pre</code> HTML tag, like <code>&lt;pre class="wrap"&gt;</code>.</p>
 		<h3 class="eia-h3">Live Examples</h2>
-			<!-- dl class="">
+<!--    dl class="">
 				<dd><a href="https://www.eia.gov/opendata/">https://www.eia.gov/opendata/</a></li>
 					</ul-->
 	</div>
-	<!-- Example -->
-	<h3 class="eia-h3">Example</h3>
-	<div class="eia-card">
+<!--  Example -->
+<div class="example__preview">
+	
 
 		<div class="code-container">
 			<pre class="wrap"><code class="json hljs language-json"><span class="hljs-punctuation">{</span>
@@ -175,7 +175,7 @@
 <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
 <span class="hljs-etc">…</span></code></pre>
 		</div>
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="CodeBlockWrap">&lt;div class="code-container"&gt;
   &lt;pre class="wrap"&gt;
     &lt;code&gt;{
@@ -211,28 +211,26 @@
   &lt;/pre&gt;
 &lt;/div&gt;</code></pre>
 	</div>
-	<!-- Copy Button -->
-	<p>
-		<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#CodeBlockWrap">
+
+<!--   button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#CodeBlockWrap">
 			<span></span>Copy to clipboard
-		</button>
-	</p>
+	</button -->
 	</div>
 </section>
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$    Code Block    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- $    Code Block     -->
+
 <section class="codeBlock">
-	<div class="eia-container">
-		<h2 id="" class="eia-h2 eia-margin-xlarge-top">Code Block</h2>
+	
+		<h2 class="example__title">Code Block</h2>
 		<h3 class="eia-h3">Live Examples</h2>
-			<!-- dl class="">
+<!--    dl class="">
 				<dd><a href="https://www.eia.gov/opendata/">https://www.eia.gov/opendata/</a></li>
 					</ul -->
 	</div>
-	<!-- Example -->
-	<h3 class="eia-h3">Example</h3>
-	<div class="eia-card">
+<!--  Example -->
+<div class="example__preview">
+	
 
 		<div class="code-container">
 			<pre><code class="json hljs language-json"><span class="hljs-punctuation">{</span>
@@ -271,7 +269,7 @@
 
 
 
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="CodeBlock">&lt;div class="code-container"&gt;
   &lt;pre&gt;
     &lt;code&gt;{
@@ -307,40 +305,37 @@
   &lt;/pre&gt;
 &lt;/div&gt;</code></pre>
 	</div>
-	<!-- Copy Button -->
-	<p>
-		<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#CodeBlock">
+
+<!--   button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#CodeBlock">
 			<span></span>Copy to clipboard
-		</button>
-	</p>
+	</button -->
 	</div>
 </section>
 
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
-<!-- $$$$$$$    StandAloneCodeBlock    $$$$$$$$$$ -->
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ -->
+
+<!-- $    StandAloneCodeBlock     -->
+
 <section class="standAloneCodeBlock">
-	<div class="eia-container">
-		<h2 id="" class="eia-h2 eia-margin-xlarge-top">Code Block</h2>
-		<!-- h3 class="uk-heading-small">Live Examples</h2>
+	
+		<h2 class="example__title">Code Block</h2>
+<!--   h3 class="uk-heading-small">Live Examples</h2>
 			<dl class="">
 				<dd><a href="https://www.eia.gov/opendata/">https://www.eia.gov/opendata/</a></li>
 					</ul -->
 	</div>
-	<!-- Example -->
-	<h3 class="eia-h3">Example</h3>
-	<div class="eia-card">
+<!--  Example -->
+<div class="example__preview">
+	
 
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem massa, semper nec eros a, lacinia porttitor nunc: <code>https://api.eia.gov/v2/electricity/retail-sales?api_key=your_api_key</code>. Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien. Suspendisse sagittis risus eu sem suscipit sodales. Vivamus ligula turpis, aliquam et maximus vel, tempor sed lectus. Mauris quis posuere massa. Ut quis diam sed mi placerat efficitur eu sed felis. Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem. Vestibulum ut odio id nulla commodo dignissim. Proin a pharetra tellus.</p>
 
-		<h3 class="eia-h3">HTML</h3>
+		
 		<pre><code class="language-html" id="StandAloneCodeBlock">&lt;p&gt;Lorem ipsum dolor nunc: &lt;code&gt;https://api.eia.gov/v2/electricity/retail-sales?api_key=your_api_key&lt;/code&gt;. Vivamus ligula turpis, aliquam et maximus vel, tempor sed lectus. Mauris quis posuere massa. Ut quis diam sed mi placerat efficitur eu sed felis. Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem. Vestibulum ut odio id nulla commodo dignissim. Proin a pharetra tellus.&lt;/p&gt;</code></pre>
 	</div>
-	<!-- Copy Button -->
-	<p>
-		<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#StandAloneCodeBlock">
+
+<!--   button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#StandAloneCodeBlock">
 			<span></span>Copy to clipboard
-		</button>
+	</button -->
 	</p>
 </div>
 	</section>

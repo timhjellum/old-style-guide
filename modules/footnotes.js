@@ -1,12 +1,14 @@
 
-  <h1 class="eia-h1">Footnotes</h1>
+  <div class="pattern-page pattern-page--forms pattern-page--gallery" data-page-script="pattern-examples" data-keep-eia-classes>
+    <section class="example" id="select">
+        <h2 class="example__title">Footnotes</h1>
 <p class="eia-para"></p>
 <section class="dilly">
-	<div class="eia-container">
-		<!-- Example -->
-		<h3 class="eia-h3">Example</h3>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+	
+<!--   Example -->
+<div class="example__preview">
+<!--   HTML -->
+		
 		<div class="eia-margin-medium">
 			<p class="footnotes"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 			<p class="footnotes"> Donec lorem massa, semper nec eros a, lacinia porttitor nunc.</p>
@@ -17,8 +19,8 @@
 			<p class="footnotes">Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem.</p>
 			<p class="footnotes">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="Footnotes">&lt;p class="footnotes"&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
 &lt;p class="footnotes"&gt; Donec lorem massa, semper nec eros a, lacinia porttitor nunc.&lt;/p&gt;
 &lt;p class="footnotes"&gt; Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.&lt;/p&gt;
@@ -28,19 +30,18 @@
 &lt;p class="footnotes"&gt;Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem.&lt;/p&gt;
 &lt;p class="footnotes"&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
 </code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Footnotes">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#Footnotes">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 <section class="dilly">
-	<div class="eia-container">
-		<!-- Example -->
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+	
+<!--   Example -->
+<div class="example__preview">
+		
 			<p><sup>1</sup>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 			<p><sup>2</sup>Donec lorem massa, semper nec eros a, lacinia porttitor nunc.</p>
 			<p><sup>3</sup>Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.</p>
@@ -52,8 +53,8 @@
 			<p><sup>9</sup>Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem.</p>
 			<p><sup>10</sup>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem massa, semper nec eros a, lacinia porttitor nunc. Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.</p>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="FootnotesSuperscript">&lt;p class="footnotes"&gt;&lt;sup&gt;1&lt;/sup&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
 &lt;p class="footnotes"&gt;&lt;sup&gt;2&lt;/sup&gt;Donec lorem massa, semper nec eros a, lacinia porttitor nunc.&lt;/p&gt;
 &lt;p class="footnotes"&gt;&lt;sup&gt;3&lt;/sup&gt;Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.&lt;/p&gt;
@@ -64,19 +65,18 @@
 &lt;p class="footnotes"&gt;&lt;sup&gt;8&lt;/sup&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
 &lt;p class="footnotes"&gt;&lt;sup&gt;9&lt;/sup&gt;Aliquam ipsum metus, bibendum vel ipsum sed, lobortis fringilla sem.&lt;/p&gt;
 &lt;p class="footnotes"&gt;&lt;sup&gt;10&lt;/sup&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem massa, semper nec eros a, lacinia porttitor nunc. Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.&lt;/p&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FootnotesSuperscript">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FootnotesSuperscript">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Footnotes</h2>
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<div class="example__preview">
+		
 			<ul class="footnotes eia">
 				<li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
 				<li>Donec lorem massa, semper nec eros a, lacinia porttitor nunc.</li>
@@ -84,33 +84,32 @@
 				<li>Suspendisse sagittis risus eu sem suscipit sodales.</li>
 			</ul>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="FootnotesList">&lt;ul class="footnotes"&gt;
   &lt;li&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/li&gt;
   &lt;li&gt;Donec lorem massa, semper nec eros a, lacinia porttitor nunc.&lt;/li&gt;
   &lt;li&gt;Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.&lt;/li&gt;
   &lt;li&gt;Suspendisse sagittis risus eu sem suscipit sodales.&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FootnotesList">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#FootnotesList">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Ordered Numerical Footnotes</h2>
 		<p>Note adding the <code>sup</code> to the footnotes class: <code>&lt;ol class="footnotes"&gt;</code> will apply a sequential numerical superscript to the footnotes.</p>
 		<div class="">Live Example</div>
 		<dl class="">
 			<dd><a href="https://wwwdev.eia.gov/international/analysis/country/ECU/background">https://wwwdev.eia.gov/international/analysis/country/ECU/background</a></dd>
 		</dl>
-		<!-- Example -->
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<!--   Example -->
+<div class="example__preview">
+		
 			<ol class="sup footnotes eia">
 				<li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
 				<li>Donec lorem massa, semper nec eros a, lacinia porttitor nunc.</li>
@@ -118,27 +117,26 @@
 				<li>Suspendisse sagittis risus eu sem suscipit sodales.</li>
 			</ol>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="OrderedListFootnotesSuperscripts">&lt;ol class="sup footnotes"&gt;
   &lt;li&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/li&gt;
   &lt;li&gt;Donec lorem massa, semper nec eros a, lacinia porttitor nunc.&lt;/li&gt;
   &lt;li&gt;Phasellus ex dolor, ultricies eu ornare ut, placerat non sapien.&lt;/li&gt;
   &lt;li&gt;Suspendisse sagittis risus eu sem suscipit sodales.&lt;/li&gt;
 &lt;/ol&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#OrderedListFootnotesSuperscripts">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#OrderedListFootnotesSuperscripts">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Table Footnotes</h2>
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<div class="example__preview">
+		
 			<div class="basic-table">
 				<table class="basic-table full-width">
 					<thead>
@@ -178,8 +176,8 @@
 				</table>
 			</div>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="TableFootnotes">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
       &lt;tfoot&gt;
@@ -202,19 +200,18 @@
     &lt;/tfoot&gt;
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableFootnotes">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableFootnotes">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Table Paragraph Footnotes Superscript</h2>
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<div class="example__preview">
+		
 			<div class="basic-table">
 				<table class="basic-table full-width">
 					<thead>
@@ -250,8 +247,8 @@
 				</table>
 			</div>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="TableParagraphFootnotesSuperscript">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;tfoot&gt;
@@ -270,19 +267,18 @@
     &lt;/tfoot&gt;
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableParagraphFootnotesSuperscript">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableParagraphFootnotesSuperscript">
 				<span></span>Copy to clipboard
-			</button>
-		</p>
-	</div>
+			</button -->
+		</div>
 </section>
 <section class="dilly">
-	<div class="eia-container">
+	
 		<h2 class="eia-h2">Table Footnotes Ordered List Superscript</h2>
-		<h3 class="eia-h3">Example</h3>
-		<div class="eia-card">
+<div class="example__preview">
+		
 			<div class="basic-table">
 				<table class="basic-table full-width">
 					<thead>
@@ -320,8 +316,8 @@
 				</table>
 			</div>
 		</div>
-		<!-- HTML -->
-		<h3 class="eia-h3">HTML</h3>
+<!--   HTML -->
+		
 		<pre><code class="language-html" id="TableFootnotesOrderedListSuperscript">&lt;div class="basic-table"&gt;
   &lt;table class="basic-table full-width"&gt;
     &lt;tfoot&gt;
@@ -342,11 +338,11 @@
     &lt;/tfoot&gt;
   &lt;/table&gt;
 &lt;/div&gt;</code></pre>
-		<!-- Copy Button -->
+<!--   Copy Button -->
 		<p>
-			<button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableFootnotesOrderedListSuperscript">
+<!--    button class="copy-element eia-button eia-button-primary" data-clipboard-action="copy" data-clipboard-target="#TableFootnotesOrderedListSuperscript">
 				<span></span>Copy to clipboard
-			</button>
+			</button -->
 		</p>
 </div>
 	</section>

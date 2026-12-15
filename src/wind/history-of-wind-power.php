@@ -22,7 +22,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>People have been using wind energy for thousands of years</h2>
 						
@@ -60,13 +60,13 @@
 						<p>The share of U.S. electricity generation from wind energy has grown from less than 1% in 1990 to about 10.5% in 2025. Financial and other incentives for wind energy in Europe have resulted in a large expansion of wind energy use there. China has invested heavily in wind energy and is now the world's largest wind electricity generator. In 1990, 16 countries generated a total of about 3.6 billion kWh of wind electricity. In 2024, at least 135 countries (including Puerto Rico) generated about 2,511 billion kWh of wind electricity.</p>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in wind section; this is shared across wind pages -->
+	<!--     Also in wind section; this is shared across wind pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -79,7 +79,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -91,7 +91,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>

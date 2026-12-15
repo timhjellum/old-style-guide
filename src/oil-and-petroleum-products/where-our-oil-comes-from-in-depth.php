@@ -23,7 +23,7 @@
             
                 <div class="l-row l-two-col-right-narrow">
                     <div class="l-col article-content">
-						<!--EE page content-->
+	<!--     EE page content-->
 						
 						<h2>Crude oil discovery and production</h2>
 						<p>The search for crude oil begins with geologists who study the structure and history of rock layers below the earth's surface to locate areas that may contain deposits of oil and natural gas.</p>
@@ -86,7 +86,7 @@
 						</ul>
 
 						<div class="article-image">
-							<!-- <div class="article-image-slide dyk wide">
+		<!--      <div class="article-image-slide dyk wide">
 								<div class="image-img">
 									<div class="title">
 										<p><span>did you</span>know</p><div>?</div>
@@ -103,13 +103,13 @@
 						</div>
 						
 						
-						<!--end EE page content-->
+	<!--     end EE page content-->
                     </div>
                     <div class="l-col">
-						<!--Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
+	<!--     Also in oil and petroleum products section; this is shared across oil and petroleum products pages -->
                         <?php include('includes/sidenav.inc');?>
 						
-						<!--Learn more section-->
+	<!--     Learn more section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Learn more</h2></li>
@@ -122,7 +122,7 @@
 							</ul>
 						</div>
 						
-						<!--Also on Energy Explained section-->
+	<!--     Also on Energy Explained section-->
                         <div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on Energy Explained</h2></li>
@@ -131,7 +131,7 @@
 							</ul>
 						</div>
 						
-						<!--Frequently asked questions section-->
+	<!--     Frequently asked questions section-->
 						<div class="secondary">
 							<ul>
 								<li class="head"><h2>Also on EIA.gov</h2></li>
