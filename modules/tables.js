@@ -435,7 +435,7 @@
 		<h3 class="">Double Head</h3>
 		<a name="DoubleHeader"></a>
 		<div class=" ">
-			<h3 id="" class=""><span class=" -danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class=" -danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<p class="accessibility p">
 				Add a <code>scope="colgroup"</code> whenever you use a <code>colspan="x"</code>.
 			</p>
@@ -530,7 +530,7 @@
 			Adding a <code>class="sectionhead"</code> to the table row.
 		</p>
 		<div class=" ">
-			<h3 id="" class=""><span class=" -danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class=" -danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<p class="accessibility p">
 				Add a <code>scope="colgroup"</code> whenever you use a <code>colspan="x"</code>.
 			</p>
@@ -1042,7 +1042,7 @@
 			Adding a <code>class="divider"</code> to the table row.
 		</p>
 		<div class=" ">
-			<h3 id="" class=""><span class=" -danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class=" -danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<p class="accessibility p">
 				Add a <code>scope="colgroup"</code> whenever you use a <code>colspan="x"</code>.
 			</p>

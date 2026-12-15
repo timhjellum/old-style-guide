@@ -17,7 +17,7 @@
 		<section class="accessibleEIABrandedSelect">
 			<h2 class="example__title">Accessible EIA Branded Select</h2>
 			<div>
-				<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+				<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 				<ul>
 					<li> The <code> for="previousReports"</code> associates the label with the form input </li>
 					<li> The <code>id="previousReports"</code> should reference the label <code> for="previousReports"</code> </li>
@@ -52,7 +52,7 @@
 	<section class="accessibleButton">
 		<h2 class="example__title">Accessible Button</h2>
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code>role="button"</code> lets screen-readers know the element is a button </li>
 				<li> the <code>id="submitFeedback"</code> should describe the function of the button </li>
@@ -67,7 +67,7 @@
 		<h2 class="example__title">Accessible Checkbox Group</h2>
 		<p>Checkboxes should be utilized when the user has a list of options to choose from. Checkboxes should always allow for multiple selections.</p>
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code>for="itemX"</code> associates the label with the form input <code>id="itemX"</code> </li>
 				<li> The name is the common checkbox group name <code>name="items"</code> </li>
@@ -91,7 +91,7 @@
 	<section class="accessibleButton">
 		<h2 class="example__title">Accessible Button</h2>
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code>role="button"</code> lets screen-readers know the element is a button </li>
 				<li> the <code>id="submitFeedback"</code> should describe the function of the button </li>
@@ -133,7 +133,7 @@
 	<section class="accessibleLabelAndInput">
 		<h2 class="example__title">Accessible Label and Input</h2>
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code> for="name"</code> associates the label with the form input </li>
 				<li> the <code>id="name"</code> should reference the label <code> for="name"</code> </li>
@@ -184,7 +184,7 @@
 		<h2 class="example__title">Accessible Radiobutton Group</h2>
 		<p>Radiobuttones should be utilized when the user has a list of options to choose from. Radiobuttones should always allow for multiple selections.</p>
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code>for="itemX"</code> associates the label with the form input <code>id="itemX"</code> </li>
 				<li> The name is the common radiobutton group name <code>name="radioItems"</code> </li>
@@ -227,7 +227,7 @@
 		<h2 class="example__title">Accessible Stand-alone Check-Box</h2>
 		<p>A stand-alone checkbox should be utilized when the user has a single option to choose from. The label should always be positive and never negative. For example: "Active rather than Not Active," or "Yes rather than No."</p>
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code> for="itemX"</code> associates the label with the form input </li>
 				<li> The <code>id="itemX"</code> should reference the label <code> for="itemX"</code> </li>
@@ -262,7 +262,7 @@
 			</ul>
 			<h2 class="example__title">Textarea Autofocus</h2>
 			<div class="instructions">
-				<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+				<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 				<ul>
 					<li> Do not use the <code>autofocus=""</code>.</li>
 				</ul>
@@ -413,7 +413,7 @@
 	<section class="accessibleLabelAndInput">
 		<h2 class="example__title">Accessible Label and Input</h2> <!-- <app-text-input-config></app-text-input-config> -->
 		<div class="instructions">
-			<h3 id="" class=""><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
+			<h3><span class="uk-label uk-label-danger">ACCESSIBILITY REQUIREMENT</span></h3>
 			<ul>
 				<li> The <code> for="name"</code> associates the label with the form input </li>
 				<li> the <code>id="name"</code> should reference the label <code> for="name"</code> </li>

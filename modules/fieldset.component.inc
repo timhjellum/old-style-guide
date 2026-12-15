@@ -20,7 +20,7 @@
 	</fieldset>
 </div>
 
-<h3 id="" class="">Legend</h3>
+<h3>Legend</h3>
 <p>
 	Defines a <strong>caption</strong> for the fieldset.
 </p>
