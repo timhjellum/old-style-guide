@@ -1,0 +1,69 @@
+{
+	"name": "@eia/global",
+	"version": "2.0.0",
+	"scripts": {
+		"global": "webpack --config=src/build-scripts/webpack.config.global.js",
+		"navigator": "webpack --config=src/build-scripts/webpack.config.navigator.js",
+		"reports": "webpack --config=src/build-scripts/webpack.config.reports.js",
+		"mecs": "webpack --config=src/build-scripts/webpack.config.mecs.js",
+		"legacy": "webpack --config=src/build-scripts/webpack.config.legacy.js",
+		"twip": "webpack --config=src/build-scripts/webpack.config.twip.js",
+		"twipp": "webpack --config=src/build-scripts/webpack.config.twip-print.js",
+		"opendata": "webpack --config=src/build-scripts/webpack.config.opendata.js",
+		"sas": "webpack --config=src/build-scripts/webpack.config.sas.js",
+		"beta": "webpack --config=src/build-scripts/webpack.config.beta.js",
+		"print": "webpack --config=src/build-scripts/webpack.config.print.js",
+		"aeo": "webpack --config=src/build-scripts/webpack.config.aeo.js",
+		"ieo": "webpack --config=src/build-scripts/webpack.config.ieo.js",
+		"outlooks": "webpack --config=src/build-scripts/webpack.config.outlooks.js",
+		"aeop": "webpack --config=src/build-scripts/webpack.config.aeo-page-nav.js",
+		"ieop": "webpack --config=src/build-scripts/webpack.config.ieo-page-nav.js",
+		"pno": "webpack --config=src/build-scripts/webpack.config.page-nav-offset.js",
+		"pnn": "webpack --config=src/build-scripts/webpack.config.page-nav-nested.js",
+		"pagenav": "webpack --config=src/build-scripts/webpack.config.page-nav.js",
+		"h": "webpack --config=src/build-scripts/webpack.config.homepage.js",
+		"styleguide": "webpack --config=src/build-scripts/webpack.config.style-guide.js",
+		"sh": "webpack --config=src/build-scripts/webpack.config.search-highlight.js",
+		"l-ng": "webpack --config=src/build-scripts/webpack.config.l-ng.js",
+		"tables": "webpack --config=src/build-scripts/webpack.config.table.js"
+	},
+	"dependencies": {
+		"@fancyapps/ui": "^4.0.31",
+		"highlight.js": "^11.2.0",
+		"jquery": "^3.3.1",
+		"offcanvas": "^3.2.2",
+		"path": "^0.12.7",
+		"save-svg-as-png": "^1.4.17",
+		"smooth-scroll-top": "^1.0.4"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.14.6",
+		"@babel/helper-compilation-targets": "^7.16.7",
+		"@babel/plugin-proposal-class-properties": "^7.14.5",
+		"@babel/preset-env": "^7.14.7",
+		"babel-loader": "^8.0.6",
+		"clean-webpack-plugin": "^4.0.0-alpha.0",
+		"copy-webpack-plugin": "^9.0.1",
+		"css-loader": "^3.4.2",
+		"css-minimizer-webpack-plugin": "^4.0.0",
+		"file-loader": "^6.2.0",
+		"fs-extra": "^8.1.0",
+		"html-webpack-plugin": "^5.3.2",
+		"less": "^4.1.3",
+		"less-loader": "^11.0.0",
+		"mini-css-extract-plugin": "^2.6.1",
+		"terser-webpack-plugin": "^5.1.4",
+		"webpack": "^5.74.0",
+		"webpack-bundle-analyzer": "^4.5.0",
+		"webpack-cli": "^4.10.0",
+		"webpack-dev-server": "^4.9.3"
+	},
+	"publishConfig": {
+		"registry": "https://nexus.eia.doe.gov/repository/npm-hosted/"
+	},
+	"files": [
+		"src/assets/styles",
+		"package.json",
+		"README.md"
+	]
+}

@@ -33,6 +33,7 @@ module.exports = {
 			test: /\.(less)$/,
 			use: [MiniCssExtractPlugin.loader, 'css-loader']
 		},
+			/*
 			{
 				test: /\.(ttf)$/,
 				use: [
@@ -40,11 +41,12 @@ module.exports = {
 						loader: 'file-loader',
 						options: {
 							name: '[name].[ext]',
-							outputPath: '/fonts'
+	
 						}
 					}
 				]
 			}
+		*/
 		]
 	},
 

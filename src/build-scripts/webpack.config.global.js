@@ -13,7 +13,7 @@ module.exports = {
 	output: {
 		path: path.resolve(__dirname, '../../'),
 		filename: 'scripts/global.min.js',
-		publicPath: '/global/'
+		publicPath: '/global/fonts/'
 	},
 	stats: {
 		colors: true,
@@ -37,31 +37,6 @@ module.exports = {
 			test: /\.(css)$/,
 			use: [MiniCssExtractPlugin.loader, 'css-loader', 'less-loader']
 		},
-<<<<<<< HEAD
-		{
-			test: /\.less$/,
-			use: [
-				MiniCssExtractPlugin.loader,
-				'style-loader',
-				'css-loader',
-				{
-					loader: 'postcss-loader',
-					options: {
-						postcssOptions: {
-							plugins: [
-								//new HtmlWebpackPlugin({
-								//			template: 'index.html',
-								//		}),
-								// Autoprefixer removes outdated/legacy prefixes by default based on your browserslist config
-								['autoprefixer', { remove: true }]
-							],
-						},
-					},
-				},
-				'less-loader',
-			],
-		},
-=======
 {
         test: /\.less$/,
         use: [
@@ -85,7 +60,6 @@ module.exports = {
           'less-loader',
         ],
       },
->>>>>>> ded9afb40c0e5479dd3a9681cad116aacbed8297
 		{
 			test: /\.(ttf)$/,
 			use: [
@@ -93,7 +67,7 @@ module.exports = {
 					loader: 'file-loader',
 					options: {
 						name: '[name].[ext]',
-						outputPath: '/fonts'
+						//resourcePath: '/global/fonts/'
 					}
 				}
 			]

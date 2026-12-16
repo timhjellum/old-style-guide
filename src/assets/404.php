@@ -6,51 +6,51 @@
 					<div _ngcontent-tyu-c1="" class="left">
 						<ul _ngcontent-tyu-c1="">
 							<li _ngcontent-tyu-c1="" class="dropdown-label"><label _ngcontent-tyu-c1="" class="label" for="view">View</label><select _ngcontent-tyu-c1="" name="view" ng-reflect-name="view" ng-reflect-model="electric_overview,US48" class="ng-untouched ng-pristine ng-valid">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-for-of": "[object Object],[object Object"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]",
   "ng-reflect-ng-if-else": "[object Object]"
 }-->
 									<optgroup _ngcontent-tyu-c1="" label="Electricity overview">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-for-of": "[object Object],[object Object"
 }-->
 										<option _ngcontent-tyu-c1="" value="electric_overview,US48" ng-reflect-value="electric_overview,US48">U.S. electricity overview</option>
 										<option _ngcontent-tyu-c1="" value="electric_overview,regional" ng-reflect-value="electric_overview,regional">Regional electricity overview</option>
 										<option _ngcontent-tyu-c1="" value="electric_overview,balancing_authority" ng-reflect-value="electric_overview,balancing_au">Balancing authority electricity overview</option>
 									</optgroup>
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]",
   "ng-reflect-ng-if-else": "[object Object]"
 }-->
 									<optgroup _ngcontent-tyu-c1="" label="Daily generation mix">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-for-of": "[object Object],[object Object"
 }-->
 										<option _ngcontent-tyu-c1="" value="daily_generation_mix,US48" ng-reflect-value="daily_generation_mix,US48">U.S. daily generation mix</option>
 										<option _ngcontent-tyu-c1="" value="daily_generation_mix,regional" ng-reflect-value="daily_generation_mix,regional">Regional daily generation mix</option>
 									</optgroup>
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if-else": "[object Object]"
 }-->
 									<optgroup _ngcontent-tyu-c1="" label="Custom view">
 										<option _ngcontent-tyu-c1="" value="custom,custom" ng-reflect-value="custom,custom">Add / Edit Custom views</option>
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-for-of": ""
 }-->
 										<option _ngcontent-tyu-c1="" hidden="" value="custom,pending" ng-reflect-value="custom,pending">Pending (view not saved)</option>
 									</optgroup>
-				<!--     -->
+									<!---->
 								</select></li>
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<li _ngcontent-tyu-c1="" class="button"><span _ngcontent-tyu-c1="" class="ico unlock"></span><span _ngcontent-tyu-c1="" class="button-title">UNLOCK<br _ngcontent-tyu-c1="">DASHBOARD</span></li>
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 							<li _ngcontent-tyu-c1="" class="button"><span _ngcontent-tyu-c1="" class="ico add-visual"></span><span _ngcontent-tyu-c1="" class="button-title">ADD<br _ngcontent-tyu-c1="">VISUALIZATION</span></li>
@@ -60,7 +60,7 @@
 					<div _ngcontent-tyu-c1="" class="right">
 						<ul _ngcontent-tyu-c1="">
 							<li _ngcontent-tyu-c1="" class="button"><span _ngcontent-tyu-c1="" class="ico download"></span><span _ngcontent-tyu-c1="" class="button-title">DOWNLOAD<br _ngcontent-tyu-c1="">DATA
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								</span></li>
@@ -72,7 +72,7 @@
 	</div>
 	<div class="l-full-width-col">
 		<div class="l-row">
-<!--   bindings={
+			<!--bindings={
   "ng-reflect-ng-if": "true",
   "ng-reflect-ng-if-else": "[object Object]"
 }-->
@@ -84,21 +84,21 @@
 			<div _ngcontent-tyu-c2="" class="subheader-display">
 				<app-switch _ngcontent-tyu-c2="">
 					<h2 class="switch-label">U.S. Electricity Overview (U.S. Lower 48)</h2>
-<!--     bindings={
+					<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 				</app-switch>
 				<app-save-view _ngcontent-tyu-c2="">
-<!--     bindings={
+					<!--bindings={
   "ng-reflect-ng-if": "false",
   "ng-reflect-ng-if-else": "[object Object]"
 }-->
-<!--     bindings={
+					<!--bindings={
   "ng-reflect-ng-if": "true",
   "ng-reflect-ng-if-else": "[object Object]"
 }--><button class="save-trigger"><span class="ico clone"></span><label class="print-hide">CLONE TO CUSTOM VIEW</label></button>
-<!--     -->
-<!--     -->
+					<!---->
+					<!---->
 				</app-save-view>
 			</div>
 		</div>
@@ -106,7 +106,7 @@
 			<div _ngcontent-tyu-c2="" class="dashboard">
 				<div _ngcontent-tyu-c2="" class="dasboard-gridster-main-container" style="height: 2676px;">
 					<gridster _ngcontent-tyu-c2="" class="gridster fixed" ng-reflect-options="[object Object]" style="padding: 0px;">
-	<!--     bindings={
+						<!--bindings={
   "ng-reflect-ng-for-of": ",,,,,,,,,,,,,,,,,,,,,"
 }-->
 						<div class="gridster-column" ng-reflect-ng-style="[object Object]" style="transform: translateX(0px); width: 26px; height: 2649px;"></div>
@@ -131,7 +131,7 @@
 						<div class="gridster-column" ng-reflect-ng-style="[object Object]" style="transform: translateX(817px); width: 26px; height: 2649px;"></div>
 						<div class="gridster-column" ng-reflect-ng-style="[object Object]" style="transform: translateX(860px); width: 26px; height: 2649px;"></div>
 						<div class="gridster-column" ng-reflect-ng-style="[object Object]" style="transform: translateX(903px); width: 26px; height: 2649px;"></div>
-	<!--     bindings={
+						<!--bindings={
   "ng-reflect-ng-for-of": ""
 }-->
 						<div class="gridster-row" ng-reflect-ng-style="[object Object]" style="transform: translateY(0px); width: 929px; height: 26px;"></div>
@@ -196,59 +196,59 @@
 						<div class="gridster-row" ng-reflect-ng-style="[object Object]" style="transform: translateY(2537px); width: 929px; height: 26px;"></div>
 						<div class="gridster-row" ng-reflect-ng-style="[object Object]" style="transform: translateY(2580px); width: 929px; height: 26px;"></div>
 						<div class="gridster-row" ng-reflect-ng-style="[object Object]" style="transform: translateY(2623px); width: 929px; height: 26px;"></div>
-	<!--     bindings={
+						<!--bindings={
   "ng-reflect-ng-for-of": "[object Object],[object Object"
 }-->
 						<gridster-item _ngcontent-tyu-c2="" class="gridster-item" ng-reflect-item="[object Object]" style="display: block; transform: translate3d(0px, 0px, 0px); width: 241px; height: 585px;">
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<div _ngcontent-tyu-c2="" class="dashboard-chart-container gridster-item-content">
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								<app-toolbar-widget _ngcontent-tyu-c2="" class="print-hide" _nghost-tyu-c5="" ng-reflect-item="[object Object]">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
 									<div _ngcontent-tyu-c5="" class="chart-controls-container">
 										<div _ngcontent-tyu-c5="" class="chart-controls right"><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/LatestHourlyUSElectricityDemand-0"><button _ngcontent-tyu-c5="" class="fullscreen"><span _ngcontent-tyu-c5="" class="ico full-screen"></span></button></a><a _ngcontent-tyu-c5="" href="null"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico info"></span></button></a><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/LatestHourlyUSElectricityDemand-0/edit"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico options"></span></button></a>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<div _ngcontent-tyu-c5="" class="right" style="z-index: 999;"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico download"></span></button>
-							<!--     bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
+												<!--bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
 											</div>
 										</div>
 									</div>
 								</app-toolbar-widget>
 								<app-visualization _ngcontent-tyu-c2="" _nghost-tyu-c6="" ng-reflect-item="[object Object]" name="LatestHourlyUSElectricityDemand">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch": "true"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "true"
 }-->
 									<app-key-metric _ngcontent-tyu-c6="" ng-reflect-item="[object Object]" ng-reflect-view="electric_overview" ng-reflect-view-type="gridView">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<div class="info-container">
@@ -260,27 +260,27 @@
 											<p class="info-unit">megawatthours</p>
 											<hr>
 											<div><span class="ico round-up-arrow"></span><span class="info-percentage">+3</span>
-							<!--     bindings={
+												<!--bindings={
   "ng-reflect-ng-if": "true"
 }--><span class="info-bold">% from prior hour</span>
 											</div>
 										</div>
-					<!--     bindings={}-->
+										<!--bindings={}-->
 									</app-key-metric>
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     -->
+									<!---->
 									<app-visualization-options _ngcontent-tyu-c6="" class="print-hide" ng-reflect-item="[object Object]">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<form novalidate="" class="ng-untouched ng-pristine ng-valid">
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 										</form>
@@ -297,45 +297,45 @@
 							<div class="gridster-item-resizable-handler handle-nw" hidden=""></div>
 						</gridster-item>
 						<gridster-item _ngcontent-tyu-c2="" class="gridster-item" ng-reflect-item="[object Object]" style="display: block; transform: translate3d(258px, 0px, 0px); width: 671px; height: 585px;">
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<div _ngcontent-tyu-c2="" class="dashboard-chart-container gridster-item-content">
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								<app-toolbar-widget _ngcontent-tyu-c2="" class="print-hide" _nghost-tyu-c5="" ng-reflect-item="[object Object]">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
 									<div _ngcontent-tyu-c5="" class="chart-controls-container">
 										<div _ngcontent-tyu-c5="" class="chart-controls right"><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/ElectricStatusMap-1"><button _ngcontent-tyu-c5="" class="fullscreen"><span _ngcontent-tyu-c5="" class="ico full-screen"></span></button></a><a _ngcontent-tyu-c5="" href="null"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico info"></span></button></a><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/ElectricStatusMap-1/edit"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico options"></span></button></a>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<div _ngcontent-tyu-c5="" class="right" style="z-index: 999;"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico download"></span></button>
-							<!--     bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
+												<!--bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
 											</div>
 										</div>
 									</div>
 								</app-toolbar-widget>
 								<app-visualization _ngcontent-tyu-c2="" _nghost-tyu-c6="" ng-reflect-item="[object Object]" name="ElectricStatusMap">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch": "true"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "true"
 }-->
 									<app-map _ngcontent-tyu-c6="" _nghost-tyu-c8="" ng-reflect-item="[object Object]">
@@ -1028,23 +1028,23 @@
 											<div tabindex="0" style="position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;"></div>
 										</highcharts-chart>
 									</app-map>
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     -->
+									<!---->
 									<app-visualization-options _ngcontent-tyu-c6="" class="print-hide" ng-reflect-item="[object Object]">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<form novalidate="" class="ng-untouched ng-pristine ng-valid">
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<app-hour-slider _nghost-tyu-c9="" ng-reflect-form-array="[object Object]" ng-reflect-item="[object Object]">
@@ -1053,7 +1053,7 @@
 														<div _ngcontent-tyu-c9="" class="slidecontainer"><input _ngcontent-tyu-c9="" class="slider ng-untouched ng-pristine ng-valid" formcontrolname="hour" type="range" ng-reflect-name="hour" min="1" max="24">
 															<div _ngcontent-tyu-c9="" class="ui-slider-wrapper ui-widget horizontal">
 																<div _ngcontent-tyu-c9="" class="ui-slider-labels">
-												<!--     bindings={
+																	<!--bindings={
   "ng-reflect-ng-for-of": "1,2,3,4,5,6,7,8,9,10,11,12,13,"
 }-->
 																	<div _ngcontent-tyu-c9="" class="ui-slider-label-ticks" ng-reflect-ng-style="[object Object]" style="left: 0%;"><span _ngcontent-tyu-c9="">1</span></div>
@@ -1086,15 +1086,15 @@
 													</div>
 												</div>
 											</app-hour-slider>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<app-animate _nghost-tyu-c10="" ng-reflect-visual="[object Object]">
 												<div _ngcontent-tyu-c10="" class="controls-container visualization-option">
-								<!--     bindings={
+													<!--bindings={
   "ng-reflect-ng-if": "true"
 }--><button _ngcontent-tyu-c10=""><span _ngcontent-tyu-c10="" class="ico icon-hourplay"></span></button>
-								<!--     bindings={}-->
+													<!--bindings={}-->
 												</div>
 											</app-animate>
 										</form>
@@ -1111,39 +1111,39 @@
 							<div class="gridster-item-resizable-handler handle-nw" hidden=""></div>
 						</gridster-item>
 						<gridster-item _ngcontent-tyu-c2="" class="gridster-item" ng-reflect-item="[object Object]" style="display: block; transform: translate3d(0px, 602px, 0px); width: 929px; height: 499px;">
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<div _ngcontent-tyu-c2="" class="dashboard-chart-container gridster-item-content">
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								<app-toolbar-widget _ngcontent-tyu-c2="" class="print-hide" _nghost-tyu-c5="" ng-reflect-item="[object Object]">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
 									<div _ngcontent-tyu-c5="" class="chart-controls-container">
 										<div _ngcontent-tyu-c5="" class="chart-controls right"><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/ElectricityOverview-2"><button _ngcontent-tyu-c5="" class="fullscreen"><span _ngcontent-tyu-c5="" class="ico full-screen"></span></button></a><a _ngcontent-tyu-c5="" href="null"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico info"></span></button></a><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/ElectricityOverview-2/edit"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico options"></span></button></a>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<div _ngcontent-tyu-c5="" class="right" style="z-index: 999;"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico download"></span></button>
-							<!--     bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
+												<!--bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
 											</div>
 										</div>
 									</div>
 								</app-toolbar-widget>
 								<app-visualization _ngcontent-tyu-c2="" _nghost-tyu-c6="" ng-reflect-item="[object Object]" name="ElectricityOverview">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch": "true"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "true"
 }-->
 									<highcharts-chart _ngcontent-tyu-c6="" data-highcharts-chart="1" role="region" aria-label="Interactive chart. U.S. electricity overview (demand, forecast demand, net generation, and total interchange) 9/6/2022 – 9/13/2022, Eastern Time. Use up and down arrows to navigate with most screen readers." ng-reflect--highcharts="[object Object]" ng-reflect-constructor-type="chart" ng-reflect-callback-function="function () { [native code] }" ng-reflect-options="[object Object]">
@@ -1289,32 +1289,32 @@
 										</div>
 										<div tabindex="0" style="position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;"></div>
 									</highcharts-chart>
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     -->
+									<!---->
 									<app-visualization-options _ngcontent-tyu-c6="" class="print-hide" ng-reflect-item="[object Object]">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<form novalidate="" class="ng-untouched ng-pristine ng-valid">
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 										</form>
@@ -1331,39 +1331,39 @@
 							<div class="gridster-item-resizable-handler handle-nw" hidden=""></div>
 						</gridster-item>
 						<gridster-item _ngcontent-tyu-c2="" class="gridster-item" ng-reflect-item="[object Object]" style="display: block; transform: translate3d(0px, 1118px, 0px); width: 929px; height: 499px;">
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<div _ngcontent-tyu-c2="" class="dashboard-chart-container gridster-item-content">
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								<app-toolbar-widget _ngcontent-tyu-c2="" class="print-hide" _nghost-tyu-c5="" ng-reflect-item="[object Object]">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
 									<div _ngcontent-tyu-c5="" class="chart-controls-container">
 										<div _ngcontent-tyu-c5="" class="chart-controls right"><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/ElectricityRegionDemand-3"><button _ngcontent-tyu-c5="" class="fullscreen"><span _ngcontent-tyu-c5="" class="ico full-screen"></span></button></a><a _ngcontent-tyu-c5="" href="null"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico info"></span></button></a><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/ElectricityRegionDemand-3/edit"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico options"></span></button></a>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<div _ngcontent-tyu-c5="" class="right" style="z-index: 999;"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico download"></span></button>
-							<!--     bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
+												<!--bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
 											</div>
 										</div>
 									</div>
 								</app-toolbar-widget>
 								<app-visualization _ngcontent-tyu-c2="" _nghost-tyu-c6="" ng-reflect-item="[object Object]" name="ElectricityRegionDemand">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch": "true"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "true"
 }-->
 									<highcharts-chart _ngcontent-tyu-c6="" data-highcharts-chart="2" role="region" aria-label="Interactive chart. U.S. electricity demand by region 9/6/2022 – 9/13/2022, Eastern Time. Use up and down arrows to navigate with most screen readers." ng-reflect--highcharts="[object Object]" ng-reflect-constructor-type="chart" ng-reflect-callback-function="function () { [native code] }" ng-reflect-options="[object Object]">
@@ -1609,32 +1609,32 @@
 										</div>
 										<div tabindex="0" style="position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;"></div>
 									</highcharts-chart>
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     -->
+									<!---->
 									<app-visualization-options _ngcontent-tyu-c6="" class="print-hide" ng-reflect-item="[object Object]">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<form novalidate="" class="ng-untouched ng-pristine ng-valid">
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 										</form>
@@ -1651,39 +1651,39 @@
 							<div class="gridster-item-resizable-handler handle-nw" hidden=""></div>
 						</gridster-item>
 						<gridster-item _ngcontent-tyu-c2="" class="gridster-item" ng-reflect-item="[object Object]" style="display: block; transform: translate3d(0px, 1634px, 0px); width: 929px; height: 499px;">
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<div _ngcontent-tyu-c2="" class="dashboard-chart-container gridster-item-content">
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								<app-toolbar-widget _ngcontent-tyu-c2="" class="print-hide" _nghost-tyu-c5="" ng-reflect-item="[object Object]">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
 									<div _ngcontent-tyu-c5="" class="chart-controls-container">
 										<div _ngcontent-tyu-c5="" class="chart-controls right"><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/GenerationByEnergySource-4"><button _ngcontent-tyu-c5="" class="fullscreen"><span _ngcontent-tyu-c5="" class="ico full-screen"></span></button></a><a _ngcontent-tyu-c5="" href="null"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico info"></span></button></a><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/GenerationByEnergySource-4/edit"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico options"></span></button></a>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<div _ngcontent-tyu-c5="" class="right" style="z-index: 999;"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico download"></span></button>
-							<!--     bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
+												<!--bindings={}--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
 											</div>
 										</div>
 									</div>
 								</app-toolbar-widget>
 								<app-visualization _ngcontent-tyu-c2="" _nghost-tyu-c6="" ng-reflect-item="[object Object]" name="GenerationByEnergySource">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch": "true"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "true"
 }-->
 									<highcharts-chart _ngcontent-tyu-c6="" data-highcharts-chart="3" role="region" aria-label="Interactive chart. U.S. electricity generation by energy source 9/6/2022 – 9/13/2022, Eastern Time. Use up and down arrows to navigate with most screen readers." ng-reflect--highcharts="[object Object]" ng-reflect-constructor-type="chart" ng-reflect-callback-function="function () { [native code] }" ng-reflect-options="[object Object]">
@@ -1872,32 +1872,32 @@
 										</div>
 										<div tabindex="0" style="position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;"></div>
 									</highcharts-chart>
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     -->
+									<!---->
 									<app-visualization-options _ngcontent-tyu-c6="" class="print-hide" ng-reflect-item="[object Object]">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<form novalidate="" class="ng-untouched ng-pristine ng-valid">
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 										</form>
@@ -1914,27 +1914,27 @@
 							<div class="gridster-item-resizable-handler handle-nw" hidden=""></div>
 						</gridster-item>
 						<gridster-item _ngcontent-tyu-c2="" class="gridster-item" ng-reflect-item="[object Object]" style="display: block; transform: translate3d(0px, 2150px, 0px); width: 929px; height: 499px;">
-		<!--     bindings={
+							<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 							<div _ngcontent-tyu-c2="" class="dashboard-chart-container gridster-item-content">
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-			<!--     bindings={
+								<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 								<app-toolbar-widget _ngcontent-tyu-c2="" class="print-hide" _nghost-tyu-c5="" ng-reflect-item="[object Object]">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
 									<div _ngcontent-tyu-c5="" class="chart-controls-container">
 										<div _ngcontent-tyu-c5="" class="chart-controls right"><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/InterchangeWithNeighbor-5"><button _ngcontent-tyu-c5="" class="fullscreen"><span _ngcontent-tyu-c5="" class="ico full-screen"></span></button></a><a _ngcontent-tyu-c5="" href="null"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico info"></span></button></a><a _ngcontent-tyu-c5="" ng-reflect-router-link="/expanded-view,electric_overvi" href="/electricity/gridmonitor/expanded-view/electric_overview/US48/US48/InterchangeWithNeighbor-5/edit"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico options"></span></button></a>
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 											<div _ngcontent-tyu-c5="" class="right" style="z-index: 999;"><button _ngcontent-tyu-c5=""><span _ngcontent-tyu-c5="" class="ico download"></span></button>
-							<!--     bindings={
+												<!--bindings={
   "ng-reflect-ng-if": "false"
 }--><iframe _ngcontent-tyu-c5="" hidden="" name="my_iframe" src="" title="Hidden"></iframe>
 											</div>
@@ -1942,13 +1942,13 @@
 									</div>
 								</app-toolbar-widget>
 								<app-visualization _ngcontent-tyu-c2="" _nghost-tyu-c6="" ng-reflect-item="[object Object]" name="InterchangeWithNeighbor">
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch": "true"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "true"
 }-->
 									<highcharts-chart _ngcontent-tyu-c6="" data-highcharts-chart="4" role="region" aria-label="Interactive chart. U.S. electricity interchange with neighboring countries 9/6/2022 – 9/13/2022, Eastern Time. Use up and down arrows to navigate with most screen readers." ng-reflect--highcharts="[object Object]" ng-reflect-constructor-type="chart" ng-reflect-callback-function="function () { [native code] }" ng-reflect-options="[object Object]">
@@ -2079,32 +2079,32 @@
 										</div>
 										<div tabindex="0" style="position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;"></div>
 									</highcharts-chart>
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     bindings={
+									<!--bindings={
   "ng-reflect-ng-switch-case": "false"
 }-->
-				<!--     -->
-				<!--     bindings={
+									<!---->
+									<!--bindings={
   "ng-reflect-ng-if": "[object Object]"
 }-->
-				<!--     -->
+									<!---->
 									<app-visualization-options _ngcontent-tyu-c6="" class="print-hide" ng-reflect-item="[object Object]">
-					<!--     bindings={
+										<!--bindings={
   "ng-reflect-ng-if": "true"
 }-->
 										<form novalidate="" class="ng-untouched ng-pristine ng-valid">
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
-						<!--     bindings={
+											<!--bindings={
   "ng-reflect-ng-if": "false"
 }-->
 										</form>

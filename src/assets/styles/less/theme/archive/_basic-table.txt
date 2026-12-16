@@ -475,7 +475,7 @@ table {
                 }
 
                 th {
-                    .normal;
+                    //.normal();
                     text-align: left;
                     border-top: 1px dashed @eia-dash-color;
                     white-space: normal;
@@ -561,7 +561,7 @@ table {
                             line-height: 0;
 
                             span {
-                                //.normal;
+                                ////.normal();
                                 margin-left: 4px;
                                 font-size: @xSmall; // 12 pixels // 12 pixels
                             }

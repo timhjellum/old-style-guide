@@ -19,11 +19,11 @@ class HeaderSearch {
 					primaryNavigation.setAttribute('aria-hidden', 'true')
 				}
 			}
-			console.log('Mobile Aria loaded or resized')
+			//console.log('Mobile Aria loaded or resized')
 			window.addEventListener('resize', getDebounce(runAriaHiddenCheck, 300))
 			window.addEventListener('load', runAriaHiddenCheck)
 			function hideSearchPanel() {
-				console.log("scroll or resize so hide search panel")
+				//console.log("scroll or resize so hide search panel")
 				searchPanel.classList.remove('show-search-panel')
 				searchPanel.classList.add('hide-search-panel')
 				header.classList.remove('show-search-panel')
@@ -90,7 +90,7 @@ class HeaderSearch {
 
 			var toggleSearchPanelButtons = document.getElementsByClassName('search-menu-toggle')
 			const toggleSearchPanelArr = Array.from(toggleSearchPanelButtons);
-			console.log(toggleSearchPanelButtons)
+			//console.log(toggleSearchPanelButtons)
 			toggleSearchPanelArr.forEach(toggleSearchPanelButton => {
 				toggleSearchPanelButton.addEventListener('click', togglesearchPanel)
 			})

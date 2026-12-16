@@ -9,12 +9,8 @@ module.exports = {
 	mode: 'production',
 	entry: './src/build-scripts/imports-navigator.js',
 	output: {
-<<<<<<< HEAD
-		path: path.resolve(__dirname, '../../'),
-=======
 		//path: path.resolve(__dirname, 'Y://reports//'),
 		path: 'T://global//',
->>>>>>> ded9afb40c0e5479dd3a9681cad116aacbed8297
 		filename: 'scripts/global.navigator.min.js',
 	},
 	stats: {

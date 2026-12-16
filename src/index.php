@@ -39,10 +39,10 @@ function path() {
 				<?=$pageTitle?>
 			</h1>
 
-			<p class="instruction">The EIA Style Guide utilizes <a href="http://smacss.com/book/categorizing"><strong>SMACSS</strong></a> categorization CSS rules.</p>
+			<p class="p">The EIA Style Guide utilizes <a href="http://smacss.com/book/categorizing"><strong>SMACSS</strong></a> categorization CSS rules.</p>
 			<h2 class="_h2">Categorizing CSS Rules</h2>
-			<p class="instruction">At the very core of <strong>SMACSS</strong> is categorization. By categorizing CSS rules, we begin to see patterns and can define better practices around each of these patterns.</p>
-			<p class="instruction"><strong>There are five types of categories:</strong></p>
+			<p class="p">At the very core of <strong>SMACSS</strong> is categorization. By categorizing CSS rules, we begin to see patterns and can define better practices around each of these patterns.</p>
+			<p class="p"><strong>There are five types of categories:</strong></p>
 			<ol class="ol">
 				<li class="li base"><a href="base/">Base Home</a></li>
 				<li class="li layouts"><a href="layouts/">Layouts</a></li>
@@ -50,11 +50,11 @@ function path() {
 				<li class="li states"><a href="states/">States</a></li>
 				<li class="li themes"><a href="themes/">Themes</a></li>
 			</ol>
-			<p class="instruction">We often find ourselves mixing styles across each of these categories. If we are more aware of what we are trying to style, we can avoid the complexity that comes from intertwining these rules.</p>
-			<p class="instruction">Each category has certain guidelines that apply to it. This somewhat succinct separation allows us to ask ourselves questions during the development process. How are we going to code things and why are we going to code them that way?</p>
-			<p class="instruction">Much of the purpose of categorizing things is to codify patterns—things that repeat themselves within our design. Repetition results in less code, easier maintenance, and greater consistency in the user experience. These are all wins. Exceptions to the rule can be advantageous but they should be justified.</p><span class="base">
+			<p class="p">We often find ourselves mixing styles across each of these categories. If we are more aware of what we are trying to style, we can avoid the complexity that comes from intertwining these rules.</p>
+			<p class="p">Each category has certain guidelines that apply to it. This somewhat succinct separation allows us to ask ourselves questions during the development process. How are we going to code things and why are we going to code them that way?</p>
+			<p class="p">Much of the purpose of categorizing things is to codify patterns—things that repeat themselves within our design. Repetition results in less code, easier maintenance, and greater consistency in the user experience. These are all wins. Exceptions to the rule can be advantageous but they should be justified.</p><span class="base">
 				<h1 class="h1"><a href="base/home">Base</a></h1>
-				<p class="instruction">Base rules are the defaults. They are almost exclusively single element selectors but it could include attribute selectors, pseudo-class selectors, child selectors or sibling selectors. Essentially, a base style says that wherever this element is on the page, it should look like this.</p>
+				<p class="p">Base rules are the defaults. They are almost exclusively single element selectors but it could include attribute selectors, pseudo-class selectors, child selectors or sibling selectors. Essentially, a base style says that wherever this element is on the page, it should look like this.</p>
 				<ul class="sub-nav">
 					<li class="li base"><a href="base/">Base Home</a></li>
 					<li class="li base"><a href="base/accessibility.php">Accessibility</a></li>
@@ -74,8 +74,8 @@ function path() {
 					<li class="li layouts"><a href="layouts/nested-rows.php">Nested Rows</a></li>
 					<li class="li layouts"><a href="layouts/full-page.php">Full Page Layout</a></li>
 				</ul>
-<!--    
-						<p class="instruction">Layout rules divide the page into sections. Layouts hold one or more modules together.</p>
+				<!--
+						<p class="p">Layout rules divide the page into sections. Layouts hold one or more modules together.</p>
 					<h3>Page Layouts</h3><a class="prototype-link l-full-width-col" href="layouts/default-layouts#l-full-width-col">
 						<div class="prototype-thumb">
 							<div class="prototype-column-container w100">
@@ -123,7 +123,7 @@ function path() {
 			</span>
 			<span class="modules">
 				<h1 class="h1"><a href="modules/">Modules</a></h1>
-				<p class="instruction">Modules are the reusable, modular parts of our design. They are the callouts, the sidebar sections, the product lists and so on.</p>
+				<p class="p">Modules are the reusable, modular parts of our design. They are the callouts, the sidebar sections, the product lists and so on.</p>
 				<ul class="sub-nav">
 					<li class="li modules"><a href="modules/">Modules Home</a></li>
 					<li class="li modules"><a href="modules/accordions.php">Accordions</a></li>
@@ -147,7 +147,7 @@ function path() {
 			</span>
 			<span class="states">
 				<h1 class="h1"><a href="states/">States Home</a></h1>
-				<p class="instruction">State rules are ways to describe how our modules or layouts will look when in a particular state. Is it hidden or expanded? Is it active or inactive? They are about describing how a module or layout looks on screens that are smaller or bigger. They are also about describing how a module might look in different views like the home page or the inside page.</p>
+				<p class="p">State rules are ways to describe how our modules or layouts will look when in a particular state. Is it hidden or expanded? Is it active or inactive? They are about describing how a module or layout looks on screens that are smaller or bigger. They are also about describing how a module might look in different views like the home page or the inside page.</p>
 				<ul class="sub-nav">
 					<li class="li states"><a href="states/">States Home</a></li>
 					<li class="li states"><a href="states/build-anchor.php">Build Anchor</a></li>
@@ -162,12 +162,12 @@ function path() {
 			</span>
 			<span class="themes">
 				<h1 class="h1"><a href="themes/">Themes Home</a></h1>
-				<p class="instruction">Theme rules are similar to state rules in that they describe how modules or layouts might look. Most sites don’t require a layer of theming but it is good to be aware of it.</p>
+				<p class="p">Theme rules are similar to state rules in that they describe how modules or layouts might look. Most sites don’t require a layer of theming but it is good to be aware of it.</p>
 				<ul class="sub-nav">
 					<li class="li themes"><a href="themes/">Themes Home</a></li>
 					<li class="li themes"><a href="themes/article.php">Article Template</a></li>
 					<li class="li themes"><a href="themes/faqs.php">Faqs Template</a></li>
-<!--     
+					<!--
 										<li class="li themes"><a href="themes/themes-primary-lists.php">themes-primary-lists</a></li>
 										<li class="li themes"><a href="themes/themes-secondary-lists.php">themes-secondary-lists</a></li>
 										<li class="li themes"><a href="themes/themes-tables.php">themes-tables</a></li>

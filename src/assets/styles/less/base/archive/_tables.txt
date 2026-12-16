@@ -32,13 +32,13 @@ table {
         }
 
         .right {
-            .normal;
+            //.normal();
             text-transform: none;
         }
 
         p,
         span {
-            .normal;
+            //.normal();
             font-size: @small; // 12 pixels
             text-transform: none;
         }
@@ -69,7 +69,7 @@ table {
 
             span {
                 &.normal {
-                    .normal;
+                    //.normal();
                 }
             }
         }

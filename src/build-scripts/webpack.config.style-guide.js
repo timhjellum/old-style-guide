@@ -8,12 +8,8 @@ module.exports = {
 	mode: 'production',
 	entry: './src/build-scripts/imports-style-guide.js',
 	output: {
-<<<<<<< HEAD
-		path: path.resolve(__dirname, '../../'),
-=======
 		//path: path.resolve(__dirname, 'Y://reports//'),
 		path: 'Y://',
->>>>>>> ded9afb40c0e5479dd3a9681cad116aacbed8297
 		filename: 'scripts.min.js',
 
 
@@ -67,11 +63,7 @@ module.exports = {
 					loader: 'file-loader',
 					options: {
 						name: '[name].[ext]',
-<<<<<<< HEAD
 						//resourcePath: '/global/fonts/'
-=======
-						outputPath: '/fonts'
->>>>>>> ded9afb40c0e5479dd3a9681cad116aacbed8297
 					}
 				}
 			]

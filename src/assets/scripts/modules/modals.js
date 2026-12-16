@@ -6,9 +6,9 @@ export default Modals;
 
 
 
-				/* $ $ $ $ $ $ $ $ $ $ */
-				/* $                 enlarge content                 $ */
-				/* $ $ $ $ $ $ $ $ $ $ 
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+				/* $$$$$                 enlarge content                 $$$$$ */
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ 
 
 
 
@@ -33,9 +33,9 @@ export default Modals;
 			hasEnlargeChart[k].setAttribute("data-type", "inline")
 		}
 
-				/* $ $ $ $ $ $ $ $ $ $ */
-		/* $           FancyApps v4 enlarge content          $ */
-		/* $ $ $ $ $ $ $ $ $ $ */
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $$$$$           FancyApps v4 enlarge content          $$$$$ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 
 		//var hasEnlargeContent = document.querySelectorAll(".enlarge-content")
 
@@ -112,9 +112,9 @@ export default Modals;
 						})
 					}
 				}
-				/* $ $ $ $ $ $ $ $ $ $ */
-				/* $                      iframe                     $ */
-				/* $ $ $ $ $ $ $ $ $ $ 
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+				/* $$$$$                      iframe                     $$$$$ */
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ 
 		
 				const iFrameModal = document.getElementsByClassName("iframe");
 				if (typeof iFrameModal != "undefined" && iFrameModal != null) {
@@ -144,9 +144,9 @@ export default Modals;
 						})
 					}
 				}
-				/* $ $ $ $ $ $ $ $ $ $ */
-				/* $                      iframe                     $ */
-				/* $ $ $ $ $ $ $ $ $ $ 
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+				/* $$$$$                      iframe                     $$$$$ */
+				/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ 
 		
 				const iFramePrintModal = document.getElementsByClassName(".iframe-print");
 				if (typeof iFramePrintModal != "undefined" && iFramePrintModal != null) {
@@ -298,10 +298,10 @@ export default Modals;
 		
 		*/
 
-		/* $ $ $ $ $ $ $ $ $ $ */
-		/* $ add [data-fancybox="gallery"] to enlarge image  $ */
-		/* $           if it doesn't already have it         $ */
-		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $$$$$ add [data-fancybox="gallery"] to enlarge image  $$$$$ */
+		/* $$$$$           if it doesn't already have it         $$$$$ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 		/*
 		var hasDataFancyboxGallery = 0;
 		var hasEnlargeImage = document.querySelectorAll('.enlarge-image')
@@ -315,9 +315,9 @@ export default Modals;
 			}
 		}
 		*/
-		/* $ $ $ $ $ $ $ $ $ $ */
-		/* $                   Legacy Modal                  $ */
-		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $$$$$                   Legacy Modal                  $$$$$ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 
 		/*
 		var hasLightbox = document.querySelectorAll('.lightbox')
@@ -493,9 +493,9 @@ export default Modals;
 			
 			*/
 
-	/* $ $ $ $ $ $ $ $ $ $ */
-		/* $                      iframe                     $ */
-		/* $ $ $ $ $ $ $ $ $ $ */
+	/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $$$$$                      iframe                     $$$$$ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 
 
 		/*
@@ -527,9 +527,9 @@ export default Modals;
 				}
 		*/
 
-		/* $ $ $ $ $ $ $ $ $ $ */
-		/* $                  class="iframe"                 $ */
-		/* $ $ $ $ $ $ $ $ $ $ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+		/* $$$$$                  class="iframe"                 $$$$$ */
+		/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 		/*
 				if (document.querySelector(".iframe") !== null) {
 					const openInIframe = document.getElementsByClassName("iframe");
@@ -857,9 +857,9 @@ closeBtn: '<a title="Close" class="close-menu" href="javascript:;"><span class="
 */
 	//					}
 
-/* $ $ $ $ $ $ $ $ $ $ */
-/* $                  enlarge chart                  $ */
-/* $ $ $ $ $ $ $ $ $ $ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+/* $$$$$                  enlarge chart                  $$$$$ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 /*
 enlargeChart() {
 	$(".enlarge-chart").click(function (event) {
@@ -884,9 +884,9 @@ enlargeChart() {
 	})
 }
 */
-/* $ $ $ $ $ $ $ $ $ $ */
-/* $                 enlarge content                 $ */
-/* $ $ $ $ $ $ $ $ $ $ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+/* $$$$$                 enlarge content                 $$$$$ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 /*
 enlargeContent() {
 
@@ -914,9 +914,9 @@ enlargeContent() {
 	})
 }
 */
-/* $ $ $ $ $ $ $ $ $ $ */
-/* $                 enlarge content                 $ */
-/* $ $ $ $ $ $ $ $ $ $ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+/* $$$$$                 enlarge content                 $$$$$ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 /*
 fullScreen() {
 	$(".full-screen").fancybox({
@@ -935,9 +935,9 @@ fullScreen() {
 	})
 }
 */
-/* $ $ $ $ $ $ $ $ $ $ */
-/* $                      iframe                     $ */
-/* $ $ $ $ $ $ $ $ $ $ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+/* $$$$$                      iframe                     $$$$$ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 /*
 iFrame() {
 	var viewPortHeight = window.innerHeight - 150
@@ -986,9 +986,9 @@ iFrame() {
 	})
 }
 */
-/* $ $ $ $ $ $ $ $ $ $ */
-/* $                      iframe                     $ */
-/* $ $ $ $ $ $ $ $ $ $ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+/* $$$$$                      iframe                     $$$$$ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 /*
 iFramePrint() {
 	var fancyBoxWidth = 816; // 816 = 8.5 inches
@@ -1028,9 +1028,9 @@ iFramePrint() {
 	});
 }
 */
-/* $ $ $ $ $ $ $ $ $ $ */
-/* $                      iframe                     $ */
-/* $ $ $ $ $ $ $ $ $ $ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
+/* $$$$$                      iframe                     $$$$$ */
+/* $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ $$$$$ */
 /*
 	iFrameFullWidth() {
 		//const iFrameWidth = ($('footer').width() - 60);
