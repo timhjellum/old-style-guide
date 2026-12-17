@@ -1,0 +1,216 @@
+@media @{mobile} {
+    .browse-by-tag {
+        .page-title {
+            .sort-by {
+                color: #7e7c6f;
+                float: right;
+                font-size: var(--xsm);
+                font-weight: var(--700);
+                padding: 14px 0 0;
+                text-align: right;
+
+                > span:before {
+                    content: "|";
+                    margin: 0 6px 0 3px;
+                }
+                > span a {
+                    color: @eia-508-link-color;
+                    display: inline-block;
+                    text-decoration: none;
+                    text-transform: uppercase;
+                }
+                > span a:hover {
+                    text-decoration: underline;
+                }
+                > span.active a,
+                > span.active a:active,
+                > span.active a:link,
+                > span.active a:visited {
+                    color: @eia-black-20;
+                    text-decoration: none;
+                }
+                > span.active a:hover {
+                    color: @eia-black-20;
+                    text-decoration: underline;
+                }
+                > span:first-child:before {
+                    content: "";
+                    margin: 0 6px 0 3px;
+                }
+            }
+        }
+    }
+    div #tag-frequency #tag-list li a,
+    div #tag-frequency li a {
+        font-size: var(--lrg);
+    }
+    .smallestTag {
+        font-size: var(--xsm);
+    }
+    .smallTag {
+        font-size: var(--lrg);
+    }
+    .mediumTag {
+        font-size: 20px;
+    }
+    .largeTag {
+        font-size: 30px;
+    }
+    .largestTag {
+        font-size: 36px;
+    }
+    .tagcloud {
+        a {
+            border-bottom: 2px dotted var(--eia-blue);
+            color: @eia-508-link-color;
+            margin: 4px;
+            padding-bottom: 1px;
+            text-decoration: none;
+
+            &:hover {
+                border-bottom: 2px solid @eia-dark-blue;
+                color: @eia-dark-blue;
+                text-decoration: none;
+            }
+        }
+    }
+    .upcoming ul {
+        padding-left: 0;
+    }
+    .consumption-surveys {
+        margin: 0 0 .5em;
+        width: 100%;
+
+        > div {
+            margin-bottom: 1.5em;
+        }
+        h1 {
+            border-bottom: 1px solid #d4d4d4;
+            clear: both;
+            display: flex;
+            font-size: 26px;
+            line-height: 1;
+            margin-bottom: 13px;
+            padding: 1em 0 6px;
+            width: 100%;
+        }
+        img {
+            clear: both;
+            float: none;
+            height: 94px;
+            margin: 0 auto;
+        }
+        i {
+            float: left;
+            height: 66px;
+            margin: 0;
+            width: 75px;
+        }
+        ul {
+            border: 1px solid @eia-white;
+            list-style: none;
+            margin: 0 0 0 75px;
+            padding: 0;
+
+            li {
+                &.head {
+                    margin-top: 4px;
+                    padding: 0 0 2px;
+                    text-align: center;
+                }
+                &.head h2 {
+                    border-bottom: none;
+                }
+                &.head h2,
+                &.head h2 a {
+                    color: @eia-dark-blue;
+                    font-size: .9375rem;
+                    font-weight: var(--700);
+                    line-height: 1.2;
+                    text-align: left;
+                    text-transform: uppercase;
+                }
+                &.head h2 a {
+                    display: inline-block;
+                    text-decoration: none;
+                }
+                &.head h2 a:hover {
+                    text-decoration: underline;
+                }
+                &.sub-head {
+                    font-size: var(--sm);
+                    line-height: 1.5;
+                    text-align: left;
+                }
+                &.sub-head a {
+                    color: var(--eia-508-dark-grey);
+                    display: inline-block;
+                    font-size: var(--sm);
+                    line-height: 1.5;
+                    text-decoration: none;
+                }
+                &.sub-head a:hover {
+                    text-decoration: underline;
+                }
+                &.foot {
+                    margin-top: 8px;
+                    text-align: left;
+                }
+                &.foot a {
+                    color: @eia-508-link-color;
+                    display: inline-block;
+                    font-size: .75rem;
+                    font-weight: var(--700);
+                    line-height: 1.375em;
+                    text-decoration: none;
+                }
+                &.foot a:hover {
+                    text-decoration: underline;
+                }
+                &.foot a:after {
+                    content: "\00a0\203A";
+                }
+            }
+        }
+    }
+}
+@media @{tablet-landscape} {
+    .consumption-surveys {
+        margin-bottom: .5em;
+
+        > div {
+            margin-bottom: 1.5em;
+        }
+        .l-col {
+            &:nth-child(2):before {
+                border-right: 1px solid #d4d4d4;
+                bottom: 10px;
+                content: "";
+                float: right;
+                height: 100%;
+                position: relative;
+                right: -16px;
+                top: 0;
+            }
+            &:nth-child(4):before {
+                border-left: 1px solid #d4d4d4;
+                bottom: 10px;
+                content: "";
+                float: left;
+                height: 100%;
+                left: -16px;
+                position: relative;
+                top: 0;
+            }
+        }
+    }
+}
+@media @{laptop} {
+    .consumption-surveys {
+        margin-bottom: 2em;
+
+        > div {
+            margin-bottom: 0;
+        }
+    }
+}

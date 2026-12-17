@@ -17,7 +17,7 @@
 }
 
 .outlooks-header-h1() {
-	border-bottom: 1px dashed @eia-dash-color; // was #d4d4d4
+	border-bottom: 1px dashed var(--eia-dash-color);
 	color: @eia-508-dark-grey;
 	font-weight: 700;
 	margin-bottom: 1em;
@@ -33,7 +33,6 @@
 		width: 8px
 	}
 }
-
 
 .outlooks-header-h2() {
 	border: none;
@@ -68,10 +67,6 @@
 	}
 }
 
-.outlooks-header-h4() {
-
-}
-
 figcaption {
 	font-weight: 700;
 }
@@ -102,10 +97,7 @@ figcaption {
 			}
 		}
 
-
-
 		.release-event {
-
 			&.l-three-col-even,
 			&.l-two-col-left {
 				h1 {
@@ -119,7 +111,6 @@ figcaption {
 				}
 			}
 		}
-
 
 		table {
 			&[class*="basic"] {
@@ -137,7 +128,6 @@ figcaption {
 					}
 				}
 			}
-
 		}
 
 		h2 {
@@ -145,7 +135,6 @@ figcaption {
 				margin-top: 1em;
 			}
 		}
-
 
 		h4 {
 		font-style: italic;
@@ -204,7 +193,7 @@ figcaption {
 					padding: 0.25em 0 0 0;
 					margin-left: 20px;
 					&.head {
-						border-bottom: 1px dashed @eia-dash-color; // was #d4d4d4
+						border-bottom: 1px dashed var(--eia-dash-color);
 
 						font-size: 1.1875rem;
 
@@ -266,7 +255,6 @@ figcaption {
 		}
 	}
 }
-
 
 @media (min-width: 480px) {
 	.outlooks {

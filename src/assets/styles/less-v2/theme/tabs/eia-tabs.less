@@ -1,0 +1,71 @@
+@media @{mobile} {
+    .eia-tabs {
+        overflow-x: clip;
+        padding-bottom: 2em;
+        width: 100%;
+        [type=radio] {
+            display: none;
+        }
+        >ul {
+            border-bottom: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-bottom-color-inactive);
+            display: flex;
+            list-style: none;
+            padding: 0;
+            width: 100%;
+            li {
+                label {
+                    background: var(--eia-tab-background-color-inactive);
+                    border: var(--eia-tab-border-width) solid var(--eia-tab-border-color-inactive);
+                    border-bottom: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-bottom-color-inactive);
+                    color: var(--eia-tab-color-inactive);
+                    cursor: pointer;
+                    display: block;
+                    font-weight: 600;
+                    margin-bottom: var(--eia-tab-border-bottom-margin);
+                    padding: 6px 1em;
+                    transition: all .3s;
+                }
+                &:hover {
+                    label {
+                        color: var(--eia-tab-color-inactive-hover);
+                    }
+                }
+            }
+        }
+        [type=radio] {
+            &:checked~ul>li:hover label {
+                color: var(--eia-tab-color-active-hover);
+            }
+            &:first-of-type:checked~ul>li:first-of-type label,
+            &:nth-of-type(2):checked~ul>li:nth-of-type(2) label,
+            &:nth-of-type(3):checked~ul>li:nth-of-type(3) label {
+                background: var(--eia-tab-background-color-active);
+                border: var(--eia-tab-border-width) solid var(--eia-tab-border-color-active);
+                border-bottom: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-bottom-color-active);
+                color: var(--eia-tab-color-active);
+            }
+            &:first-of-type:checked~.tab-content:first-of-type,
+            &:nth-of-type(2):checked~.tab-content:nth-of-type(2),
+            &:nth-of-type(3):checked~.tab-content:nth-of-type(3) {
+                display: block;
+            }
+        }
+        .tab-content {
+            display: none;
+        }
+    }
+}
+.carousel__button {
+    &.is-next,
+    &.is-prev {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    &.is-prev {
+        left: 10px;
+    }
+    &.is-next {
+        right: 10px;
+    }
+}

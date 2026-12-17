@@ -1,7 +1,5 @@
 @media (min-width: 1px) {
     .l-row {
-        //		overflow: hidden;; <--- cannot be hidden
-        //		display: table; <--- cannot be a table
         width: 100%;
 
         &.l-report-header,
@@ -19,69 +17,42 @@
         &.l-four-col-even,
         &.l-five-col-even,
         &.l-six-col-even {
-            -ms-box-orient: horizontal;
-            display: -webkit-box;
-            display: -moz-box;
-            display: -ms-flexbox;
-            display: -moz-flex;
-            display: -webkit-flex;
-            display: flex;
-            -webkit-flex-flow: row wrap;
             justify-content: space-between;
-            display: inline-flex;
+            display: flex;
             flex-flow: row wrap;
 
             &>.l-col {
                 position: relative;
                 min-height: 1px;
-                //margin: 0;
                 float: left;
                 width: 100%;
             }
 
             .l-main-col,
-            // for new-england dashboard
+
             .l-narrow-col,
-            // for new-england dashboard
+
             .l-one-third-col,
-            // for nat-gas dashboard
+
             .l-two-col {
-                // for nat-gas dashboard
-                position: relative; // for nat-gas dashboard
-                min-height: 1px; // for nat-gas dashboard
-                margin: 0; // for nat-gas dashboard
-                float: left; // for nat-gas dashboard
-                width: 100%; // for nat-gas dashboard
+                position: relative;
+                min-height: 1px;
+                margin: 0;
+                float: left;
+                width: 100%;
             }
         }
     }
-
 }
 
 @media (min-width: 480px) {
-
-    // smartphones, Android phones, landscape iPhone
     .l-row {
-
-        //	---------
-        //	|	|	|
-        //	---------
-        //	|	|	|
-        //	---------
-        //	|	|	|
-        //	---------
         &.l-six-col-even,
         &.l-four-col-even {
             &>.l-col {
                 width: 48%;
             }
         }
-
-        //	---------
-        //	|		|
-        //	---------
-        //	|	|	|
-        //	---------
         &.l-three-col {
             &>.l-col {
                 width: 100%;
@@ -93,28 +64,7 @@
             }
         }
     }
-
-    /*
-    .fancybox__iframe {
-        .l-row {
-
-            // 25% | 75%
-            &.l-two-col-left-narrow {
-                &>.l-col {
-                    &:first-child {
-                        width: 23%;
-                    }
-
-                    &:last-child {
-                        width: 73%;
-                    }
-                }
-            }
-        }
-    }
-	*/
 }
-
 
 @media (min-width: 801px) {
     .l-row {
@@ -131,7 +81,6 @@
         }
 
         &.l-two-col-even {
-
             .l-two-col,
             &>.l-col {
                 width: 48%;
@@ -184,8 +133,6 @@
                 }
             }
         }
-
-        // 25% | 75%
         &.l-two-col-left-narrow {
             &>.l-col {
                 &:first-child {
@@ -197,12 +144,9 @@
                 }
             }
         }
-
-        // 75% | 25%
         &.l-two-col-right-narrow {
-
             .l-main-col,
-            // for new-england dashboard
+
             &>.l-col {
                 width: 73%;
 
@@ -212,14 +156,9 @@
             }
 
             .l-narrow-col {
-                // for new-england dashboard
-                width: 23%; // for new-england dashboard
+                width: 23%;
             }
-
-            // for new-england dashboard
         }
-
-        // 58.333% | 41.666%
         &.l-two-col-left-wide {
             &>.l-col {
                 width: 56.333%;
@@ -230,10 +169,6 @@
                 }
             }
         }
-
-        //	-----------------------------
-        //	| --- 66.666% --- |	33.333% |
-        //	-----------------------------
         &.l-two-col-right {
             &>.l-col {
                 width: 64.666%;
@@ -243,8 +178,6 @@
                 }
             }
         }
-
-        // 41.666% | 58.333%
         &.l-two-col-right-wide {
             &>.l-col {
                 width: 39.666%;

@@ -1,0 +1,117 @@
+/*
+ * EIA bundles - one webpack config for every bundle.
+ *
+ * Build everything:   npx webpack --config src/build-scripts/webpack.bundles.js
+ * Build some:         npx webpack --config src/build-scripts/webpack.bundles.js --env only=global,aeo
+ *
+ * Output goes next to package.json: scripts/, styles/ and fonts/.
+ * To add a bundle: add an entry file in entries/ and a line in BUNDLES below.
+ */
+const path = require('path')
+const MiniCssExtractPlugin = require('mini-css-extract-plugin')
+const CssMinimizerPlugin = require('css-minimizer-webpack-plugin')
+const TerserPlugin = require('terser-webpack-plugin')
+
+const ROOT = path.resolve(__dirname, '../../')
+const ENTRIES = './src/build-scripts/entries/'
+
+// name: [js file, css file, options]
+//   sourceMap: false -> no .map file (as before for these bundles)
+//   globalFonts: true -> fonts referenced as /global/fonts/... in the CSS
+const BUNDLES = {
+	'global':          ['scripts/global.min.js',                 'styles/global.min.css',                 { globalFonts: true }],
+	'aeo':             ['scripts/global.aeo.min.js',             'styles/global.aeo.min.css'],
+	'aeo-page-nav':    ['../outlooks/aeo/scripts/global.aeo-page-nav.min.js', '../outlooks/aeo/styles/global.ieo-nav.min.css'],
+	'beta':            ['scripts/global.beta.min.js',            'styles/global.beta.min.css'],
+	'homepage':        ['scripts/global.homepage.min.js',        'styles/global.homepage.min.css'],
+	'ieo':             ['scripts/global.ieo.min.js',             'styles/global.ieo.min.css'],
+	'ieo-page-nav':    ['../outlooks/ieo/scripts/global.ieo-page-nav.min.js', '../outlooks/ieo/styles/global.ieo-page-nav.min.css'],
+	'international':   ['scripts/global.international.min.js',   'styles/global.international.min.css'],
+	'l-ng':            ['scripts/global.l-ng.min.js',            'styles/global.l-ng.min.css'],
+	'legacy':          ['scripts/eia-scripts.min.js',            'styles/eia-styles.min.css',             { sourceMap: false }],
+	'mecs':            ['scripts/global.mecs.min.js',            'styles/global.mecs.min.css'],
+	'navigator':       ['scripts/global.navigator.min.js',       'styles/global.navigator.min.css',       { sourceMap: false }],
+	'opendata':        ['scripts/global.opendata.min.js',        'styles/global.opendata.min.css',        { globalFonts: true }],
+	'outlooks':        ['scripts/global.outlooks.min.js',        'styles/global.outlooks.min.css'],
+	'page-nav':        ['scripts/global.page-nav.min.js',        'styles/global.page-nav.min.css'],
+	'page-nav-nested': ['scripts/global.page-nav-nested.min.js', 'styles/global.page-nav-nested.min.css'],
+	'page-nav-offset': ['scripts/global.page-nav-offset.min.js', 'styles/global.page-nav-offset.min.css'],
+	'print':           ['scripts/global.print.min.js',           'styles/global.print.min.css',           { globalFonts: true }],
+	'reports':         ['scripts/reports.min.js',                'styles/reports.min.css',                { sourceMap: false }],
+	'sas':             ['scripts/global.sas.min.js',             'styles/global.sas.min.css'],
+	'style-guide':     ['scripts/style-guide.min.js',            'styles/style-guide.min.css',            { sourceMap: false }],
+	'table':           ['scripts/global.table.js',               'styles/global.table.css'],
+	'videos':          ['scripts/global.videos.min.js',          'styles/global.videos.min.css'],
+}
+
+function bundleConfig(name, [js, css, opts = {}]) {
+	const fontOptions = { name: '[name].[ext]', outputPath: 'fonts/' }
+	if (opts.globalFonts) fontOptions.publicPath = '/global/fonts/'
+
+	return {
+		name,
+		mode: 'production',
+		devtool: opts.sourceMap === false ? false : 'source-map',
+		entry: ENTRIES + name + '.js',
+		output: Object.assign(
+			{ path: ROOT, filename: js },
+			opts.globalFonts ? { publicPath: '/global/fonts/' } : {}
+		),
+		externals: {
+			jquery: 'jQuery',
+			jqueryui: 'jqueryui'
+		},
+		module: {
+			rules: [
+				{
+					test: /\.js$/,
+					exclude: /node_modules/,
+					use: { loader: 'babel-loader', options: { presets: ['@babel/preset-env'] } }
+				},
+				{
+					// the theme .css files contain LESS
+					test: /\.css$/,
+					use: [MiniCssExtractPlugin.loader, 'css-loader', 'less-loader']
+				},
+				{
+					test: /\.less$/,
+					use: [
+						MiniCssExtractPlugin.loader,
+						'css-loader',
+						'less-loader'
+					]
+				},
+				{
+					test: /\.(ttf|otf|woff2?|eot)$/,
+					use: [{ loader: 'file-loader', options: fontOptions }]
+				}
+			]
+		},
+		optimization: {
+			minimize: true,
+			minimizer: [
+				new TerserPlugin({
+					terserOptions: {
+						parse: { ecma: 8 },
+						compress: { ecma: 5, warnings: false, comparisons: false, inline: 2 },
+						output: { ecma: 5, comments: false, ascii_only: true }
+					}
+				}),
+				new CssMinimizerPlugin()
+			]
+		},
+		plugins: [new MiniCssExtractPlugin({ filename: css })],
+		stats: { colors: true, errorDetails: true }
+	}
+}
+
+module.exports = (env = {}) => {
+	const only = env.only ? String(env.only).split(',').map(s => s.trim()) : null
+	if (only) {
+		const unknown = only.filter(n => !BUNDLES[n])
+		if (unknown.length) throw new Error('Unknown bundle(s): ' + unknown.join(', ') + '\nKnown: ' + Object.keys(BUNDLES).join(', '))
+	}
+	return Object.entries(BUNDLES)
+		.filter(([name]) => !only || only.includes(name))
+		.map(([name, spec]) => bundleConfig(name, spec))
+}

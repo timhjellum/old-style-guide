@@ -1,4 +1,4 @@
-@import '../../base/_vars';
-@import '../../base/_mixins';
+@import '../../base/vars';
+@import '../../base/mixins';
 @import './outlooks';
 @import './page-footer';

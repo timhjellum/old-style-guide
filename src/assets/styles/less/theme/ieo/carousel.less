@@ -12,14 +12,14 @@
         .carousel {
             &.energy-outlook {
                 width: 100%;
-                border-bottom: 4px solid @eia-blue; // @eia-blue;
+                border-bottom: 4px solid @eia-blue;
 
                 .carousel__dots {
-                    position: absolute !important; // !important is for codepen only
-                    right: 10px !important; // !important is for codepen only
-                    top: -40px !important; // !important is for codepen only
-                    left: initial; // codepen only
-                    bottom: initial; // codepen only
+                    position: absolute !important;
+                    right: 10px !important;
+                    top: -40px !important;
+                    left: initial;
+                    bottom: initial;
 
                     .carousel__dot {
                         display: block;
@@ -37,20 +37,20 @@
                             top: 50%;
                             left: 50%;
                             transform: translate(-50%, -50%);
-                            background-color: @eia-dash-color;
-                            opacity: 1; //.25;
+                            background-color: var(--eia-dash-color);
+                            opacity: 1;
                             transition: opacity 0.15s ease-in-out;
                         }
 
                         &.is-selected {
                             &:after {
-                                background-color: @eia-blue; // @eia-blue;
+                                background-color: @eia-blue;
                             }
                         }
 
                         &:hover {
                             &:after {
-                                background-color: @eia-blue; // @eia-blue;
+                                background-color: @eia-blue;
                             }
                         }
                     }
@@ -66,7 +66,6 @@
             }
         }
 
-
         .energy-outlook-carousel-foot {
             width: 100%;
             clear: both;
@@ -79,12 +78,6 @@
         }
     }
 }
-
-@media (min-width: 480px) {}
-
-@media (min-width: 600px) {}
-
-@media (min-width: 801px) {}
 
 @media (min-width: 1025px) {
     .outlooks {
@@ -117,7 +110,7 @@
                     .carousel__button {
                         font-size: 80px !important;
                         color: @eia-blue;
-                        font-weight: var(--700); // 700
+                        font-weight: var(--700);
                         height: 500px;
                         width: 30px;
                         padding: 0;

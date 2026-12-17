@@ -10,86 +10,30 @@
     :not(.accordion) {
         h3 {
             font-size: 160%;
-            font-weight: var(--700); // 700
+            font-weight: var(--700);
             line-height: 1.25;
-            //text-transform: uppercase;
             margin: 1em 0 0 0;
         }
     }
 
     h4 {
-        .primary-h4;
+        .primary-h4();
 
         span {
             float: right;
 
             &.alert {
                 color: @eia-red;
-                font-weight: var(--700); // 700
-                font-size: var(--xsm); // 12 pixels
-                //text-transform: uppercase;
+                font-weight: var(--700);
+                font-size: var(--xsm);
             }
         }
     }
 
     h5 {
-        .primary-h5;
+        .primary-h5();
     }
-
-    /*
-	moving to shared
-	p {
-        &.foot {
-            line-height: 1.4;
-            font-size: var(--xsm); // 12 pixels
-            vertical-align: top;
-            width: 100%;
-            margin-top: 10px;
-
-            a {
-                font-weight: var(--700); // 700
-
-                &:after {
-                    content: "\00a0\203A";
-                }
-
-                &.ico {
-                    vertical-align: top;
-                    margin-top: 10px;
-
-                    &:before {
-                        margin-right: 6px;
-                    }
-                }
-            }
-        }
-    }
-	*/
-    /* move to bullets
-	.primary-alt,
-  .primary {
-      ul {
-          &.bullet {
-              margin-left: 0;
-          }
-      }
-	}
-*/
-
-    /* analysis
-ul {
-&.presentations {
-li {
-&.date {
-font-style: italic;
 }
-}
-}
-}
-*/
-}
-
-
 
 .primary {
     h2 {
@@ -114,7 +58,6 @@ font-style: italic;
             border-bottom: none;
         }
     }
-
 }
 
 .primary {
@@ -124,7 +67,7 @@ font-style: italic;
         }
 
         >ul {
-            border-bottom: 1px dashed @eia-dash-color;
+            border-bottom: 1px dashed var(--eia-dash-color);
             margin: 0;
             padding: 14px 0;
 
@@ -141,8 +84,7 @@ font-style: italic;
         }
 
         .expand-collapse-container {
-            //color: @eia-508-dark-grey;
-            font-weight: var(--700); // 700
+            font-weight: var(--700);
 
             .ico {
                 cursor: default;

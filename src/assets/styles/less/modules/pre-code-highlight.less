@@ -56,7 +56,6 @@
 
 .hljs {
     color: #477326;
-    //color: #416a23;
     padding: 0.5em;
 }
 
@@ -65,15 +64,12 @@
 }
 
 .hljs-strong {
-    font-weight: var(--700); // 700
+    font-weight: var(--700);
 }
 
 mark {
     background-color: @eia-light-yellow-25;
 }
-
-
-
 
 @media (min-width: 1px) {
     .api-call-container {
@@ -82,41 +78,25 @@ mark {
         margin-bottom: 0.5em;
 
         &>h3 {
-            font-size: var(--med); // 14 pixels
+            font-size: var(--med);
             line-height: 19px;
             color: @eia-green;
             text-transform: uppercase;
-            font-weight: var(--700); // 700
+            font-weight: var(--700);
             margin: 0;
         }
 
         &>code {
             overflow-x: scroll;
             word-wrap: break-word;
-            /*
-			&>.geoset {
-                padding-bottom: 0px;
-            }
-			*/
         }
-
-        /*
-		.relations {
-            word-wrap: break-word;
-
-            &>ul {
-                margin-bottom: 0.75em;
-            }
-        }
-		*/
     }
 
     .api-call-sub {
         h3 {
             color: @eia-green;
             text-transform: uppercase;
-            font-weight: var(--700); // 700
-            //.font;
+            font-weight: var(--700);
             margin-top: 6px;
         }
 
@@ -126,36 +106,25 @@ mark {
 
         pre {
             code {
-                //display: block;
-                //margin: 0;
-                //padding: 10px 0 10px 15px;
                 font-family: monospace, monospace;
-                font-size: var(--med); // 14 pixels
+                font-size: var(--med);
                 line-height: 19px;
-                //background-color: #eee; // move this open-data if you need to change it.
             }
         }
     }
 }
 
-
-
 .code-container {
     display: inline-block;
     width: 100%;
-    margin: 0;
     padding: 0;
-    //float: left;
-    //clear: both;
-    margin: 0 0 2em 0; // must be 2 em for opendata - move this open-data if you need to change it.
+    margin: 0 0 2em 0;
 
     &.l-two-col-left-narrow {
         &>.l-col {
             &:first-child {
                 text-align: right;
             }
-
-            &:last-child {}
         }
     }
 
@@ -165,76 +134,27 @@ mark {
         margin: 0;
         padding: 0;
         border-left: 3px solid @eia-green;
-        background-color: #eee; // move this open-data if you need to change it.
-        //min-height: 44px;
+        background-color: #eee;
         overflow: auto;
         overflow-y: visible;
         overflow-x: auto;
-
-        //&.wrap {}
 
         code {
             display: block;
             margin: 0;
             padding: 10px 0 10px 15px;
             font-family: monospace, monospace;
-            background-color: #eee; // move this open-data if you need to change it.
+            background-color: #eee;
         }
     }
 
     h3 {
-
-        font-size: var(--med); // 14 pixels
+        font-size: var(--med);
         line-height: 19px;
         color: @eia-green;
         text-transform: uppercase;
-        font-weight: var(--700); // 700
-        ;
-        //float: left;
-        //width: 70px;
-        //margin: 10px 0;
-        //min-width: 70px;
-        //flex: 0 0 auto;
-        //align-self: center;
-
-        //margin-top: 18px;
-        //padding-top: 6px;
-        //clear: left;
-
+        font-weight: var(--700);
     }
-
-    /*
-        p {
-            word-wrap: break-word;
-            border-left: 3px solid @eia-green;
-            padding: 6px 0 6px 12px;
-            margin: 0 0 0 12px;
-
-            pre {
-                //float: left;
-                //width: 100%;
-                //margin: 0;
-                //padding: 0;
-                border-left: none;
-                //background-color: #eee; // move this open-data if you need to change it.
-                //min-height: 44px;
-                overflow: auto;
-                overflow-y: visible;
-                overflow-x: auto;
-
-                //&.wrap {}
-
-                //code {
-                //display: block;
-                //margin: 0;
-                //padding: 10px 0 10px 15px;
-                //font-size: var(--med); // 14 pixels
-                //line-height: 19px;
-                //background-color: #eee; // move this open-data if you need to change it.
-                //}
-            }
-        }
-		*/
 }
 
 @media (min-width: 600px) {
@@ -245,43 +165,22 @@ mark {
             margin: 0;
             padding: 0;
             border-left: 3px solid @eia-green;
-            background-color: #eee; // move this open-data if you need to change it.
+            background-color: #eee;
 
             &.wrap {
                 overflow: visible;
                 overflow-y: visible;
                 overflow-x: visible;
                 white-space: pre-wrap;
-                /* css-3 */
-                white-space: -moz-pre-wrap;
-                /* Mozilla, since 1999 */
-                white-space: -pre-wrap;
-                /* Opera 4-6 */
-                white-space: -o-pre-wrap;
-                /* Opera 7 */
                 word-wrap: break-word;
-                /* Internet Explorer 5.5+ */
             }
         }
     }
-
-    //}
-
-
-
-
-    //@media (min-width: 1025px) {
     .api-call-container {
         flex-direction: row;
 
         &>h3 {
-            //color: @eia-green;
-            //text-transform: uppercase;
-            font-weight: var(--700); // 700
-            ;
-            //margin-top: 6px;
-            //float: left;
-            //width: 60px;
+            font-weight: var(--700);
             flex: 0 0 60px;
             flex-grow: 0;
             padding-top: 15px;
@@ -289,26 +188,11 @@ mark {
         }
 
         &>code {
-            //font-size: 9.5pt;
-            //float: left;
             flex-grow: 1;
             padding: 6px 0 6px 12px;
             margin: 8px 0 0 12px;
-            //width: 560px;
             border-left: 3px solid @eia-green;
             min-height: 30px;
-
-
-            /*
-.api_call_container>p:first-of-type,
-.api_call_container>b:first-of-type {
-    margin-top: 0px;
-}
-
-            &>.geoset {
-                padding-bottom: 0px;
-            }
-			*/
         }
 
         .relations {
@@ -318,7 +202,6 @@ mark {
             border-left: 3px solid @eia-green;
             padding-left: 12px;
             padding-top: 6px;
-
 
             &>ul {
                 margin-bottom: 0.75em;

@@ -1,0 +1,45 @@
+ul {
+    li {
+        a {
+            &.active {
+                color: @eia-508-link-color;
+                font-weight: var(--700);
+                text-decoration: none;
+            }
+            span.date {
+                color: var(--eia-508-dark-grey);
+                display: table-cell;
+                font-style: normal;
+                padding-right: 12px;
+                text-decoration: none;
+            }
+            &:hover em,
+            &:hover span.date {
+                text-decoration-color: underline solid @eia-white;
+                text-decoration-line: underline;
+            }
+            span.link-label {
+                display: table-cell;
+                margin-right: 12px;
+            }
+            &.link-label em,
+            &.link-label span {
+                color: var(--eia-508-dark-grey);
+            }
+            &.link-label:hover em,
+            &.link-label:hover span {
+                text-decoration-color: @eia-white;
+                text-decoration-line: underline;
+            }
+            &:hover .ico {
+                text-decoration: underline;
+            }
+            &:hover span.date {
+                text-decoration: none;
+            }
+        }
+    }
+    &.f-more:after {
+        content: "\00a0\203A";
+    }
+}

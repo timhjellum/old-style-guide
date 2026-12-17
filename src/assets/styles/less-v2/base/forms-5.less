@@ -1,0 +1,428 @@
+.secondary-alt {
+    .form-container {
+        display: table;
+        margin-bottom: .5em;
+        width: 100%;
+
+        input[type=email],
+        input[type=number],
+        input[type=text] {
+            padding: 5px 8px;
+            width: 100%;
+        }
+        textarea {
+            padding: 8px;
+            width: 100%;
+        }
+    }
+}
+@media @{mobile} {
+    .l-two-col-right-narrow .secondary .dropdown-menu,
+    .l-two-col-right-narrow .secondary-alt .dropdown-menu {
+        width: calc(100% - 12px);
+    }
+    .eia-button {
+        margin: .75em 0 .5em;
+
+        &.primary {
+            background: var(--eia-blue);
+            border: none;
+            border-radius: 1px;
+            color: @eia-white;
+            cursor: pointer;
+            display: inline-block;
+            font-size: var(--med);
+            font-weight: var(--600);
+            line-height: 1;
+            margin: 0;
+            padding: .9em 1.7em .7em;
+            position: relative;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        &.primary:hover {
+            background: @eia-green;
+            color: @eia-white;
+            text-decoration: none;
+        }
+        &.primary.primary {
+            background: var(--eia-blue);
+        }
+        &.primary.primary:hover,
+        &.primary.secondary {
+            background: @eia-green;
+        }
+        &.primary.secondary:hover {
+            background: var(--eia-blue);
+        }
+        &.arrow:after,
+        &.primary.arrow:after {
+            content: "\00a0\203A";
+        }
+    }
+}
+@media @{tablet-landscape} {
+    .l-two-col-right-narrow .secondary .dropdown-menu,
+    .l-two-col-right-narrow .secondary fieldset,
+    .l-two-col-right-narrow .secondary-alt .dropdown-menu,
+    .l-two-col-right-narrow .secondary-alt fieldset {
+        width: 203px;
+    }
+}
+.form-area {
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+
+    h2 {
+        border-bottom: 1px solid @eia-black-40;
+        font-size: 1.125rem;
+        line-height: 1.3;
+        margin: 0 0 7px;
+        padding: 0;
+    }
+    h3,
+    h4 {
+        font-family: Jost,sans-serif;
+        font-style: normal;
+        font-weight: 500;
+    }
+    .date-picker-label {
+        padding-top: 15px;
+    }
+    legend {
+        border: 0;
+        border-bottom: 1px solid #d6d6d6;
+        color: var(--eia-508-dark-grey);
+        display: block;
+        font-size: 24px;
+        line-height: inherit;
+        margin-bottom: 22px;
+        padding: 0;
+        width: 100%;
+    }
+    label {
+        display: inline-block;
+        font-family: Jost,sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        margin-bottom: 5px;
+        max-width: 100%;
+    }
+    input {
+        &[type=search] {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+        &[type=checkbox],
+        &[type=radio] {
+            line-height: normal;
+            margin: 4px 0 0;
+            margin-top: 1px\9;
+        }
+        &[type=file] {
+            display: block;
+        }
+        &[type=range] {
+            display: block;
+            width: 100%;
+        }
+    }
+    select[multiple],
+    select[size] {
+        height: auto;
+    }
+    input[type=checkbox]:focus,
+    input[type=file]:focus,
+    input[type=radio]:focus {
+        outline: thin dotted;
+        outline: 5px auto -webkit-focus-ring-color;
+        outline-offset: -2px;
+    }
+    output {
+        padding-top: 7px;
+    }
+    .form-control,
+    output {
+        color: @eia-black-60;
+        display: block;
+        font-size: 1rem;
+        line-height: 1.42857;
+    }
+    .form-control {
+        background-color: @eia-white;
+        background-image: none;
+        border: 1px solid @eia-black-20;
+        border-radius: 4px;
+        -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+        box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+        font-family: Jost,sans-serif;
+        font-style: normal;
+        font-weight: var(--400);
+        height: 36px;
+        padding: 6px 12px;
+        -webkit-transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+        -o-transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+        -webkit-transition: border-color .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+        transition: border-color .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+        transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+        transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+        width: 100%;
+
+        &:focus {
+            border-color: #66afe9;
+            -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6);
+            box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6);
+            outline: 0;
+        }
+        &:-moz-placeholder {
+            color: @eia-black-40;
+            opacity: 1;
+        }
+    }
+    .form-control-ms-input-placeholder {
+        color: @eia-black-40;
+    }
+    .form-control {
+        &:-webkit-input-placeholder {
+            color: @eia-black-40;
+        }
+        &:-ms-expand {
+            background-color: transparent;
+            border: 0;
+        }
+        &[disabled],
+        &[readonly] {
+            background-color: #eee;
+            opacity: 1;
+        }
+        &[disabled] {
+            cursor: not-allowed;
+        }
+    }
+    textarea.form-control {
+        height: auto;
+    }
+    input[type=search] {
+        -webkit-appearance: none;
+    }
+    .form-group {
+        margin-bottom: 15px;
+    }
+    .checkbox,
+    .radio {
+        display: block;
+        margin-bottom: 10px;
+        margin-top: 10px;
+        position: relative;
+    }
+    .checkbox label,
+    .radio label {
+        cursor: pointer;
+        font-weight: 400;
+        margin-bottom: 0;
+        min-height: 22px;
+        padding-left: 20px;
+    }
+    .checkbox input[type=checkbox],
+    .checkbox-inline input[type=checkbox],
+    .radio input[type=radio],
+    .radio-inline input[type=radio] {
+        margin-left: -20px;
+        margin-top: 4px\9;
+        position: absolute;
+    }
+    .checkbox+.checkbox,
+    .radio+.radio {
+        margin-top: -5px;
+    }
+    .checkbox-inline,
+    .radio-inline {
+        cursor: pointer;
+        display: inline-block;
+        font-weight: 400;
+        margin-bottom: 0;
+        padding-left: 20px;
+        position: relative;
+        vertical-align: middle;
+    }
+    .checkbox-inline+.checkbox-inline,
+    .radio-inline+.radio-inline {
+        margin-left: 10px;
+        margin-top: 0;
+    }
+    .checkbox-inline.disabled,
+    .checkbox.disabled label,
+    .radio-inline.disabled,
+    .radio.disabled label,
+    fieldset[disabled] .checkbox label,
+    fieldset[disabled] .checkbox-inline,
+    fieldset[disabled] .radio label,
+    fieldset[disabled] .radio-inline,
+    fieldset[disabled] input[type=checkbox],
+    fieldset[disabled] input[type=radio],
+    input[type=checkbox].disabled,
+    input[type=checkbox][disabled],
+    input[type=radio].disabled,
+    input[type=radio][disabled] {
+        cursor: not-allowed;
+    }
+    .form-control-static {
+        margin-bottom: 0;
+        min-height: 38px;
+        padding-bottom: 7px;
+        padding-top: 7px;
+    }
+    .form-control-static.input-lg,
+    .form-control-static.input-sm,
+    .input-group-lg>.form-control-static.form-control,
+    .input-group-lg>.form-control-static.input-group-addon,
+    .input-group-lg>.input-group-btn>.form-control-static.btn,
+    .input-group-sm>.form-control-static.form-control,
+    .input-group-sm>.form-control-static.input-group-addon,
+    .input-group-sm>.input-group-btn>.form-control-static.btn {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .input-group-sm>.form-control,
+    .input-group-sm>.input-group-addon,
+    .input-group-sm>.input-group-btn>.btn,
+    .input-sm {
+        border-radius: 3px;
+        font-size: .75rem;
+        height: 30px;
+        line-height: 1.5;
+        padding: 5px 10px;
+    }
+    .input-group-sm>.input-group-btn>select.btn,
+    .input-group-sm>select.form-control,
+    .input-group-sm>select.input-group-addon,
+    select.input-sm {
+        height: 30px;
+        line-height: 30px;
+    }
+    .input-group-sm>.input-group-btn>select.btn[multiple],
+    .input-group-sm>.input-group-btn>textarea.btn,
+    .input-group-sm>select.form-control[multiple],
+    .input-group-sm>select.input-group-addon[multiple],
+    .input-group-sm>textarea.form-control,
+    .input-group-sm>textarea.input-group-addon {
+        height: auto;
+    }
+    .form-group-sm {
+        .form-control {
+            border-radius: 3px;
+            font-size: .75rem;
+            height: 30px;
+            line-height: 1.5;
+            padding: 5px 10px;
+        }
+        select.form-control {
+            height: 30px;
+            line-height: 30px;
+        }
+        select[multiple].form-control,
+        textarea.form-control {
+            height: auto;
+        }
+        .form-control-static {
+            font-size: .75rem;
+            height: 30px;
+            line-height: 1.5;
+            min-height: 34px;
+            padding: 6px 10px;
+        }
+    }
+    .input-group-lg>.form-control,
+    .input-group-lg>.input-group-addon,
+    .input-group-lg>.input-group-btn>.btn,
+    .input-lg {
+        border-radius: 6px;
+        font-size: 18px;
+        height: 46px;
+        line-height: 1.33333;
+        padding: 10px 16px;
+    }
+    .input-group-lg>.input-group-btn>select.btn,
+    .input-group-lg>select.form-control,
+    .input-group-lg>select.input-group-addon,
+    select.input-lg {
+        height: 46px;
+        line-height: 46px;
+    }
+    .input-group-lg>.input-group-btn>select.btn[multiple],
+    .input-group-lg>.input-group-btn>textarea.btn,
+    .input-group-lg>select.form-control[multiple],
+    .input-group-lg>select.input-group-addon[multiple],
+    .input-group-lg>textarea.form-control,
+    .input-group-lg>textarea.input-group-addon,
+    select[multiple].input-lg,
+    textarea.input-lg {
+        height: auto;
+    }
+    .form-group-lg {
+        .form-control {
+            border-radius: 6px;
+            font-size: 18px;
+            height: 46px;
+            line-height: 1.33333;
+            padding: 10px 16px;
+        }
+        select.form-control {
+            height: 46px;
+            line-height: 46px;
+        }
+        select[multiple].form-control,
+        textarea.form-control {
+            height: auto;
+        }
+        .form-control-static {
+            font-size: 18px;
+            height: 46px;
+            line-height: 1.4;
+            min-height: 40px;
+            padding: 11px 16px;
+        }
+    }
+    .has-feedback {
+        position: relative;
+
+        .form-control {
+            padding-right: 45px;
+        }
+    }
+    .form-control-feedback {
+        display: block;
+        height: 36px;
+        line-height: 36px;
+        pointer-events: none;
+        position: absolute;
+        right: 0;
+        text-align: center;
+        top: 0;
+        width: 36px;
+        z-index: 2;
+    }
+    .form-group-lg .form-control+.form-control-feedback,
+    .input-group-lg+.form-control-feedback,
+    .input-group-lg>.form-control+.form-control-feedback,
+    .input-group-lg>.input-group-addon+.form-control-feedback,
+    .input-group-lg>.input-group-btn>.btn+.form-control-feedback,
+    .input-lg+.form-control-feedback {
+        height: 46px;
+        line-height: 46px;
+        width: 46px;
+    }
+    .form-group-sm .form-control+.form-control-feedback,
+    .input-group-sm+.form-control-feedback,
+    .input-group-sm>.form-control+.form-control-feedback,
+    .input-group-sm>.input-group-addon+.form-control-feedback,
+    .input-group-sm>.input-group-btn>.btn+.form-control-feedback,
+    .input-sm+.form-control-feedback {
+        height: 30px;
+        line-height: 30px;
+        width: 30px;
+    }
+}

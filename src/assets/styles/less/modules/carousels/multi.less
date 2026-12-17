@@ -22,7 +22,6 @@
 
             .see-all {
                 float: right;
-                //.font;
                 display: table;
                 font-size: var(--xsm);
                 padding: 0;
@@ -49,7 +48,7 @@
         &.multi {
             width: 100%;
             margin: 2px 0 1.625em 0;
-            border-top: 1px solid @eia-divider-color;
+            border-top: 1px solid var(--eia-divider-color);
             border-bottom: 1px solid #0e1316;
             padding: 12px 0 16px 0;
             clear: both;
@@ -79,8 +78,6 @@
 
                     a {
                         color: @eia-dark-blue;
-                        font-weight: var(--700);
-                        text-decoration: none;
                         font-size: var(--med);
                         font-weight: var(--700);
                         text-decoration: none;
@@ -154,8 +151,6 @@
                         font-size: var(--med);
                         font-weight: var(--700);
                         text-decoration: none;
-                        display: -webkit-box;
-                        -webkit-box-orient: vertical;
                         -webkit-line-clamp: 4;
 
                         &:hover {
@@ -180,7 +175,6 @@
                     }
 
                     a {
-                        text-decoration: none;
                         border-bottom: 0 solid transparent;
                         border-image: none;
                         color: var(--eia-blue);
@@ -323,7 +317,7 @@
                         border-radius: 50%;
                         content: "";
                         cursor: pointer;
-                        background-color: var(--eia-grey-1); // #d8d8d8;
+                        background-color: var(--eia-grey-1);
                         display: inline-block;
                         height: 15px;
                         left: 50%;

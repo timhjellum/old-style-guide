@@ -1,11 +1,9 @@
 @media (min-width: 1px) {
     ul {
         &.accent {
-            //list-style: none;
             padding: 0;
             margin: 0;
             border: 4px solid white;
-            //background-color: var(--eia-blue-module-background);
             background-color: @eia-508-notice-blue-bg-color;
             outline: #e3e5e6 solid 1px;
 
@@ -21,15 +19,9 @@
                 width: 100%;
 
                 a {
-
-                    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-                    /* ***** ***** ***** *** data highlights *** ***** ***** ***** */
-                    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
                     .eia-508-link(@color: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @borderImage: none);
                     .eia-508-link-hover(@color: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @textDecoration: underline);
                     .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @textDecoration: none);
-
 
                     &:after {
                         content: "\00a0\203A";

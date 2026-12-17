@@ -1,0 +1,37 @@
+li {
+    &.head,
+    &.list-item,
+    &.list-spacer,
+    &.sub-head {
+        list-style: none !important;
+    }
+    &.head,
+    &.sub-head {
+        margin-left: 0;
+    }
+    &.list-spacer {
+        padding-bottom: .5em;
+        padding-top: .5em;
+    }
+    &.list-spacer,
+    &.list-spacer>ul {
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+}
+.secondary {
+    ul {
+        li {
+            &.sub-head {
+                font-size: 1em;
+                margin-bottom: 4px;
+            }
+            &.ico {
+                display: flex;
+            }
+            a {
+                line-height: 1.2;
+            }
+        }
+    }
+}

@@ -17,10 +17,9 @@
         padding: 0;
         margin: 0;
         width: 100%;
-        border-bottom-width: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-color); // var(--eia-blue);
+        border-bottom-width: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-color);
 
         li {
-            margin-bottom: 1px;
             position: relative;
             display: inline-block;
             padding: 10px;
@@ -39,7 +38,7 @@
 
             &.tab-nav-active {
                 background-color: @eia-white;
-                border: var(--eia-tab-border-width) solid var(--eia-tab-border-color); // var(--eia-blue);
+                border: var(--eia-tab-border-width) solid var(--eia-tab-border-color);
                 border-bottom-color: var(--eia-tab-border-color-active);
 
                 a {
@@ -65,7 +64,7 @@
                 display: flex;
 
                 &.tab-nav {
-                    border-bottom: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-color); // var(--eia-blue);
+                    border-bottom: var(--eia-tab-border-bottom-width) solid var(--eia-tab-border-color);
                 }
             }
         }
@@ -74,7 +73,6 @@
 
 @media (min-width: 1px) {
     .fake-tabs {
-
         &+h1,
         &+h2,
         &+h3 {
@@ -90,14 +88,12 @@
 
                 &.tab-nav {
                     a {
-                        //text-transform: uppercase;
                         font-size: 0.938rem;
                     }
                 }
 
                 &.tab-nav-active {
                     a {
-                        //text-transform: uppercase;
                         cursor: default;
                     }
                 }
@@ -129,7 +125,6 @@
             border-bottom: 1px solid var(--eia-blue);
 
             li {
-                margin-bottom: 1px;
                 position: relative;
                 display: inline-block;
                 padding: 10px;
@@ -144,7 +139,6 @@
                     border-left: 1px solid transparent;
 
                     a {
-                        //text-transform: uppercase;
                         font-size: 0.9375rem;
                     }
                 }

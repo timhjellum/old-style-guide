@@ -1,0 +1,44 @@
+.auto-numbered-grid {
+    counter-reset: section;
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    padding-top: 1em;
+    width: 100%;
+
+    &.l-one-row>div:nth-child(odd) {
+        padding: 0 0 1em;
+    }
+    &.l-one-row>div:nth-child(2n) {
+        padding: 0 0 1em .5em;
+    }
+    &.l-two-row>div:nth-child(4n),
+    &.l-two-row>div:nth-child(4n+3) {
+        padding: 0 0 1em;
+    }
+    &.l-two-row>div:nth-child(2n) {
+        padding-left: .5em;
+    }
+    &.l-seperator.l-one-row>div:nth-child(2n),
+    &.l-seperator.l-one-row>div:nth-child(odd),
+    &.l-seperator.l-two-row>div:nth-child(4n),
+    &.l-seperator.l-two-row>div:nth-child(4n+3) {
+        border-bottom: 1px dashed #d6d6d6;
+        margin: 0 0 1em;
+    }
+    &.l-seperator>div:nth-last-child(-n+2) {
+        border-bottom: none !important;
+    }
+    .number {
+        white-space: nowrap;
+
+        &:before {
+            counter-increment: section;
+        }
+    }
+}
+[data-type=table] .number:before {
+    content: "Table " counter(section) ".";
+}
+[data-type=figure] .number:before {
+    content: "Figure " counter(section) ".";
+}

@@ -28,19 +28,11 @@
             margin: 0 0 0 6px;
         }
     }
-
-    /* ************ ************ ************ */
-
-    /* ************ ************ ************ */
     .accordion {
         &:first-child {
             border-top: 22px solid #fff;
         }
     }
-
-    /* ************ ************ ************ */
-
-    /* ************ ************ ************ */
     .tabs {
         &:first-child {
             border-top: 22px solid #fff;
@@ -60,16 +52,14 @@
                 margin-top: 14px;
                 margin-bottom: 8px;
                 line-height: 1.3em;
-                font-size: var(--med); // 14 pixels
+                font-size: var(--med);
                 font-weight: 600;
-
             }
 
             &.description {
                 margin-top: 8px;
                 margin-bottom: 8px;
-                font-size: var(--med); // 14 pixels
-
+                font-size: var(--med);
             }
 
             &.image {
@@ -94,7 +84,7 @@
                         top: 3px;
 
                         a {
-                            border-left: 1px solid @eia-divider-color;
+                            border-left: 1px solid var(--eia-divider-color);
                             margin-left: 5px;
                             padding-left: 5px;
                             float: right;
@@ -135,23 +125,17 @@
 
             &>ul {
                 &>li {
-                    //margin-left: 0; // breaks on secondary-alt
                 }
             }
 
             &.head {
                 margin-bottom: 0.78rem;
-                //width: 100%;
-                //display: block;
 
                 h2 {
-
-
-
                     font-size: 1.4rem;
                     line-height: 1.3em;
                     padding: 0;
-                    margin: .25em 0 0 0; // 4px 0 0 0
+                    margin: .25em 0 0 0;
 
                     .ico {
                         float: left;
@@ -163,15 +147,12 @@
                             }
 
                             &:before {
-
-                            //    .controls-icon(40px, 43px);
                                 margin-bottom: 0;
                             }
                         }
                     }
                 }
             }
-
         }
     }
 }

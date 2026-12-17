@@ -74,15 +74,12 @@
     --eia-grey-9: #191919;
     --eia-black: #000000;
 
+    --eia-508-red-color: #892b36;
 
+    --eia-508-yellow-color: #876901;
+    --eia-508-yellow-bg-color: #fff4cc;
 
-    --eia-508-red-color: #892b36; //use shade(@eia-red, 16%). This yields #892b36
-
-
-    --eia-508-yellow-color: #876901; //shade 47% for the text/link color (yields #876901)
-    --eia-508-yellow-bg-color: #fff4cc; //tint 80% for the background (yields #fff4cc)
-
-    --eia-508-green-color: #467126; //use shade(@eia-green, 25%). This yields #467126
+    --eia-508-green-color: #467126;
     --eia-508-call-out-bg-color: #ededed;
     --eia-508-dark-grey: var(--eia-grey-8);
     --transparent: transparent;
@@ -93,23 +90,12 @@
     --eia-link-color: #007eb5;
     --eia-dark-link-color: #003c57;
     --eia-white: #fff;
-    //--eia-yellow: #ffd84e;
-    //--eia-green: #5d9732; // base color
     --report-green: #5e9c30;
-
-    //--eia-red: #a33340; // base color
-    //--eia-yellow: #ffc702; // base color
-    //--eia-brown: #bd732a; // tan
-    //--eia-orange: #ff6f1f; // base color
-    //--eia-purple: #513c7a; // base color
-    // +++++
-    //--eia-white: rgb(255, 255, 255); // base color white
-    //--eia-black: rgb(0, 0, 0); // base color black
     --eia-muted-blue: #66a0b9;
     --eia-muted-green: #92a753;
     --eia-muted-brown: #a27d33;
-    --eia-yellow-mono: #d0d0d0; // top swoosh
-    --eia-blue-mono: #6e6e6e; // top swoosh
+    --eia-yellow-mono: #d0d0d0;
+    --eia-blue-mono: #6e6e6e;
     --eia-dash-color: #d6d6d6;
     --eia-divider-color: #d6d6d6;
     --eia-table-highlight-color: #f7f7f7;
@@ -142,8 +128,6 @@
     --eia-blue-module-background: #dff2fb;
     --alert-background: #e8cccf;
     --eia-date-light: #928b81;
-
-    // drop
     --select-bg-color-inactive: var(--eia-white);
     --select-bg-color-hover: var(--eia-white);
     --select-bg-color-focus: var(--eia-white);
@@ -154,26 +138,18 @@
 
     --select-color-inactive: #999;
     --select-color-hover: var(--eia-black);
-
-    // drop: active state
     --select-drop-active-color: var(--eia-white);
     --select-drop-active-color-hover: var(--eia-white);
     --select-drop-active-bg-color: var(--eia-link-color);
     --select-drop-active-bg-color-hover: var(--eia-blue);
-
-    // tabs: active state
     --select-tabs-active-color: var(--eia-black);
     --select-tabs-active-color-hover: var(--eia-black);
     --select-tabs-active-bg-color: var(--eia-white);
     --select-tabs-active-bg-color-hover: var(--eia-white);
-
-    // drop: links
     --select-drop-color: var(--eia-grey-8);
     --select-drop-color-hover: var(--eia-blue);
-    --select-drop-bg-color-hover: rgba(var(--eia-blue), .1); //#f7f7f7;
+    --select-drop-bg-color-hover: rgba(var(--eia-blue), .1);
     --select-drop-bg-color: var(--eia-white);
-
-    // drop: arrow
     --arrow-color-inactive: #666;
     --arrow-color-hover: var(--eia-blue);
     --arrow-color: var(--eia-link-color);
@@ -207,9 +183,8 @@
     --eia-tab-border-bottom-margin: -1px;
     --eia-tab-border-color: var(--eia-blue);
 
-
-
-
+--eia-dash-color: #d6d6d6;
+--eia-divider-color: #d6d6d6;
 
     --default-page-width: 990px;
     --header-height: 94;
@@ -217,36 +192,7 @@
     --header-mobile-height: 40;
     --search-panel-height: 40;
     --header-full-wdth-height: 50;
-
-
-
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 *,
 *:before,
@@ -261,7 +207,6 @@ html {
     padding: 0;
     width: 100%;
     height: 100%;
-    //box-sizing: border-box;
 
     a {
         color: var(--eia-508-link-color);
@@ -285,36 +230,9 @@ body {
     white-space: preserve nowrap;
 }
 
-
-
-
 ::marker {
     font-size: var(--xsm);
 }
-
-
-/* moved to base
-p,
-ul,
-ol,
-pre,
-table,
-blockquote {
-    margin-top: 0.5em;
-    margin-bottom: 1.38888889em;
-    //font-size: var(--med);
-}
-
-ul ul,
-ol ol,
-ul ol,
-ol ul {
-    margin-top: 0em;
-    margin-bottom: 0em;
-}
-*/
-
-
 
 body {
     width: 100%;
@@ -329,21 +247,10 @@ body {
     display: none;
 }
 
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** *****   anchors   ***** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
 a[name] {
     vertical-align: top;
 }
-
-
-
-// these are iconic links only
 .downloadable-files {
-
     a[href*=".com"],
     a[href^="http:"],
     a[href^="https:"] {
@@ -362,21 +269,12 @@ a[href^="tel:"] {
         text-decoration: none;
     }
 }
-
-
-
-//
 @media (max-width: 599px) {
     a[href^="tel:"] {
         color: var(--eia-508-link-color);
         text-decoration: none;
     }
 }
-
-
-
-
-
 
 .svg-container {
     overflow: hidden;
@@ -385,26 +283,18 @@ a[href^="tel:"] {
         margin-bottom: 0;
     }
 }
-
-// 26px finalized
 h2 {
     em {
         &.sub-head {
-            font-size: var(--xsm); // 12 pixels
+            font-size: var(--xsm);
         }
     }
 }
-
-//0.75rem; } // finalized
-
-
-// finalized
 p {
-
     margin: 0 0 1em;
 
     &.foot {
-        font-weight: var(--700); // 700
+        font-weight: var(--700);
         margin-top: 1em;
     }
 }
@@ -418,15 +308,13 @@ li {
     line-height: 1.4;
 }
 
-
-
 figure {
     margin: 1em 40px;
 }
 
 pre {
     font-family: monospace, monospace;
-    font-size: var(--base-font-size); // 1em;
+    font-size: var(--base-font-size);
 }
 
 a {
@@ -440,7 +328,6 @@ abbr[title] {
     text-decoration: underline dotted;
 }
 
-
 details,
 menu {
     display: block;
@@ -450,38 +337,10 @@ summary {
     display: list-item;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .next,
 .previous {
-    font-size: var(--xsm); // 12 pixels
-    font-weight: var(--700); // 700
+    font-size: var(--xsm);
+    font-weight: var(--700);
 }
 
 .previous {
@@ -496,25 +355,14 @@ summary {
     }
 }
 
-
-
 .sticky-top {
     position: sticky;
     top: 80px;
 }
 
-
 .bottom {
     align-items: flex-start;
 }
-
-
-
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** **** global reset ***** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
 
 .vertical-align-bottom {
     vertical-align: bottom;
@@ -540,12 +388,10 @@ summary {
 .print-modal {
     .fancybox__content {
         width: 960px;
-        //height: 300px;
     }
 }
 
 .fancybox-overlay {
-
     .ui-widget,
     .ui-state-default,
     .ui-widget-content .ui-state-default,
@@ -559,8 +405,6 @@ summary {
     }
 }
 
-
-
 .filtered-term {
     display: block;
     border-bottom: 1px solid shade(white, 16.8%);
@@ -568,38 +412,15 @@ summary {
     clear: both;
     line-height: 1.5;
     margin-bottom: 13px;
-    font-size: 1.875rem; // 30 pixels
+    font-size: 1.875rem;
     color: var(--eia-508-dark-grey);
 }
-
-
-
-/*
-i {
-	font-style: normal;
-}
-*/
-//strong {
-//    font-weight: var(--700); // 700
-//}
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** ***** base styles ***** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
 .print-version,
 .hide {
     display: none;
 }
-
-/**
-* 1. Add the correct box sizing in Firefox.
-* 2. Show the overflow in Edge and IE.
-*/
 hr {
-    //	box-sizing: content-box; /* 1 */
-    //	height: 0; /* 1 */
     overflow: visible;
-    /* 2 */
     background: shade(white, 17%);
     color: shade(white, 17%);
     clear: both;
@@ -615,16 +436,6 @@ hr {
     }
 }
 
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** *** force line-break ** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
-// this forces break
-// <span class="line-break">Data Tools, Apps,</span> <span class="line-break">and Maps</span>
-// Line will break after the Apps,
-
 span {
     &.line-break {
         display: inline-block;
@@ -639,37 +450,22 @@ span {
     &:after {
         content: ' - Updated';
         display: inline;
-        font-weight: var(--700); // 700
+        font-weight: var(--700);
     }
 }
 
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** **** responsiveness *** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
-
-
 .responsive-container {
-    //	margin:0;
-    //	display: inline-block;
-    //color: var(--eia-508-dark-grey); // was #858585;
-    //font-size: var(--xsm); // 12 pixels
-
     .date {
         display: inline-block;
-        color: var(--eia-508-dark-grey); // was #858585;
+        color: var(--eia-508-dark-grey);
     }
 
     .label {
         display: inline-block;
-        font-weight: var(--700); // 700
-        color: var(--eia-508-dark-grey); // was #858585;
+        font-weight: var(--700);
+        color: var(--eia-508-dark-grey);
     }
 }
-
-/* this should go to base */
-/* this should go to base */
-/* this should go to base */
 .formats {
     font-style: italic;
 
@@ -704,7 +500,7 @@ div:not(:is(.l-body-wrapper, .source)) {
 
 .release-date {
     font-style: italic;
-    color: var(--eia-508-dark-grey); // was #999;
+    color: var(--eia-508-dark-grey);
 }
 
 .pipe {
@@ -717,21 +513,9 @@ div:not(:is(.l-body-wrapper, .source)) {
     color: var(--eia-dash-color);
 }
 
-
-/* Scripting
-========================================================================== */
-
-/**
-* Add the correct display in IE 9-.
-*/
-
 canvas {
     display: inline-block;
 }
-
-/**
-* Add the correct display in IE.
-*/
 
 template {
     display: none;

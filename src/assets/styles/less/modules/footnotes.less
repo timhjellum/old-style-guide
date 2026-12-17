@@ -1,7 +1,7 @@
 h4 {
     &.footnotes {
-        font-weight: var(--700); // 700
-        font-size: var(--lrg); // 15 pixels
+        font-weight: var(--700);
+        font-size: var(--lrg);
         line-height: 1.25;
         margin: 20px 0 0 0;
         padding: 10px 0 0 0;
@@ -9,24 +9,23 @@ h4 {
     }
 }
 
-
 td,
 ul,
 ol,
 p {
     &.footnotes {
-        font-size: var(--xsm); // 12 pixels
+        font-size: var(--xsm);
     }
 }
 
 .footnotes {
-    font-size: var(--xsm); // 12 pixels
+    font-size: var(--xsm);
     list-style: none;
 
     ul,
     ol,
     p {
-        font-size: var(--xsm); // 12 pixels
+        font-size: var(--xsm);
     }
 }
 
@@ -37,27 +36,6 @@ ul {
         padding: 0 0 0 0;
     }
 }
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** *** ordered list footnotes with superscript *** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/*
-sub,
-sup {
-	font-size: smaller;
-  line-height: 0;
-  position: relative;
-  vertical-align: baseline;
-}
-
-sub {
-  bottom: -0.25em;
-}
-
-sup {
-  top: -0.5em;
-}
-*/
 ol {
     &.sup {
         padding: 0 0 0 0;
@@ -69,7 +47,6 @@ ol {
             position: relative;
             display: block;
             padding: 0 0 6px 9px;
-
 
             &:before {
                 content: counter(item) "";

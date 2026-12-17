@@ -1,0 +1,30 @@
+[class^=article],
+[class^=primary]:not([class^=primary-nav]),
+[class^=secondary] {
+    margin-bottom: 2em;
+    width: 100%;
+}
+[class^=article] li p,
+[class^=primary]:not([class^=primary-nav]) li p,
+[class^=secondary] li p {
+    margin: 0;
+    padding: 0 !important;
+}
+[class^=article].no-sub-navigation,
+[class^=primary]:not([class^=primary-nav]).no-sub-navigation,
+[class^=secondary].no-sub-navigation {
+    margin-top: 2em;
+}
+[class^=article]>ul li {
+    list-style: disc;
+    margin: 3px 0 0 17px;
+}
+[class^=primary]:not([class^=primary-nav])>ul>li,
+[class^=secondary]>ul>li {
+    list-style: none;
+}
+[class^=primary]:not([class^=primary-nav])>ul>li li,
+[class^=secondary]>ul>li li {
+    list-style: disc;
+    margin: 3px 0 0 17px;
+}

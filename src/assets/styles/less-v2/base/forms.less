@@ -1,0 +1,131 @@
+button,
+input,
+select,
+textarea {
+    margin: 0;
+}
+button,
+fieldset,
+input,
+legend,
+select,
+textarea {
+    font-family: Jost,sans-serif;
+    font-weight: var(--400);
+    line-height: 1.1;
+}
+.image-download {
+    font-size: var(--med);
+}
+select {
+    font-size: var(--xsm);
+}
+.form-container {
+    ul {
+        font-size: var(--med);
+    }
+    .required,
+    .required-notification {
+        font-size: var(--sm);
+    }
+    fieldset {
+        border: 1px solid @eia-blue;
+        display: table;
+        float: left;
+        margin: 0 0 .5em;
+        padding: 0 4px 3px;
+        text-align: left;
+        width: 100%;
+
+        legend {
+            box-sizing: border-box;
+            color: @eia-508-link-color;
+            display: table;
+            font-size: var(--xsm);
+            font-weight: var(--700);
+            line-height: 1em;
+            margin: 0 0 0 4px;
+            max-width: 100%;
+            padding: 0 4px;
+            white-space: normal;
+        }
+        select {
+            border: none;
+        }
+        &.green {
+            border: 1px solid @eia-green;
+        }
+        &.green legend {
+            color: @eia-green;
+        }
+    }
+}
+ul.checkbox-container li.custom-checkbox,
+ul.checkbox-container li.custom-checkbox span {
+    font-size: var(--med);
+}
+.button-container button,
+.button-container input[type=button] {
+    font-size: var(--xsm);
+}
+@media @{mobile} {
+    .l-two-col-right-narrow .secondary .dropdown-menu,
+    .l-two-col-right-narrow .secondary-alt .dropdown-menu {
+        width: calc(100% - 12px);
+    }
+    .eia-button {
+        margin: .75em 0 .5em;
+
+        &.primary {
+            background: var(--eia-blue);
+            border: none;
+            border-radius: 1px;
+            color: @eia-white;
+            cursor: pointer;
+            display: inline-block;
+            font-size: var(--med);
+            font-weight: var(--600);
+            line-height: 1;
+            margin: 0;
+            padding: .9em 1.7em .7em;
+            position: relative;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        &.primary:hover {
+            background: @eia-green;
+            color: @eia-white;
+            text-decoration: none;
+        }
+        &.primary.primary {
+            background: var(--eia-blue);
+        }
+        &.primary.primary:hover,
+        &.primary.secondary {
+            background: @eia-green;
+        }
+        &.primary.secondary:hover {
+            background: var(--eia-blue);
+        }
+        &.arrow:after,
+        &.primary.arrow:after {
+            content: "\00a0\203A";
+        }
+    }
+}
+.form-area {
+    h2 {
+        font-family: Jost,sans-serif;
+        font-style: normal;
+        font-weight: 500;
+    }
+    .form-group-sm .form-control,
+    .form-group-sm .form-control-static,
+    .input-group-sm>.form-control,
+    .input-group-sm>.input-group-addon,
+    .input-group-sm>.input-group-btn>.btn,
+    .input-sm {
+        font-size: var(--xsm);
+    }
+}

@@ -1,0 +1,48 @@
+.survey {
+    .fixed-width {
+        width: 180px;
+
+        &.label {
+            display: inline-block;
+            font-style: italic;
+        }
+    }
+    .accordion-content {
+        .number {
+            color: @eia-black;
+            text-align: left;
+
+            &.terminated {
+                color: @eia-black-40;
+            }
+        }
+        li {
+            &.head .alert {
+                font-weight: var(--300);
+            }
+            &.sub-head {
+                margin: 12px 0 5px;
+            }
+            ul.highlight li {
+                padding-left: 20px;
+            }
+        }
+    }
+}
+.beta .article,
+.beta .secondary:first-child {
+    margin-top: 1em;
+}
+span {
+    &.ico_down,
+    &.ico_up {
+        font-size: 0;
+        line-height: 0;
+        text-indent: -9999px;
+    }
+    &.ico_down:before,
+    &.ico_up:before {
+        float: left;
+        margin-right: 3px;
+    }
+}

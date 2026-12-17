@@ -1,0 +1,43 @@
+.form-area {
+    input {
+        &[type=checkbox]:invalid,
+        &[type=email]:invalid,
+        &[type=number]:invalid,
+        &[type=password]:invalid,
+        &[type=radio]:invalid,
+        &[type=text]:invalid {
+            border: 1px solid @eia-red;
+        }
+        &[type=checkbox]:invalid:required,
+        &[type=email]:invalid:required,
+        &[type=number]:invalid:required,
+        &[type=password]:invalid:required,
+        &[type=radio]:invalid:required,
+        &[type=text]:invalid:required {
+            border: 1px solid #bbb;
+            color: var(--eia-508-dark-grey);
+            font-size: var(--med);
+            margin: 0;
+        }
+        &[type=checkbox]:valid,
+        &[type=email]:valid,
+        &[type=number]:valid,
+        &[type=password]:valid,
+        &[type=radio]:valid,
+        &[type=text]:valid {
+            border: 1px solid #bbb;
+            color: #555;
+            font-size: var(--med);
+            margin: 0;
+        }
+        &.date-selector {
+            float: left;
+        }
+        &.date-selector.day,
+        &.date-selector.month,
+        &.date-selector.quarter,
+        &.date-selector.year {
+            width: 25%;
+        }
+    }
+}

@@ -1,6 +1,5 @@
 .tabs {
     &.petroleum-weekly {
-
         li {
             .ico {
                 &.grid-line {
@@ -12,13 +11,11 @@
             }
 
             &.ui-state-active {
-
                 .ico {
                     &.grid-line {
                         &:before {
                             .controls-icon(28px, 28px);
                             .icon-grid-line(@fill-color: @eia-blue);
-
                         }
                     }
                 }
@@ -30,7 +27,6 @@
                         &:before {
                             .controls-icon(28px, 28px);
                             .icon-grid-line(@fill-color: @eia-blue);
-
                         }
                     }
                 }
@@ -40,7 +36,6 @@
 }
 
 .ico {
-
     &.crude-oil,
     &.prices,
     &.propane,
@@ -65,7 +60,7 @@
     &.crude-oil {
         &.active {
             &:before {
-                .icon-petroleum;
+                .icon-petroleum();
             }
         }
     }
@@ -73,7 +68,7 @@
     &.prices {
         &.active {
             &:before {
-                .icon-markets-finance;
+                .icon-markets-finance();
             }
         }
     }
@@ -81,7 +76,7 @@
     &.propane {
         &.active {
             &:before {
-                .icon-propane;
+                .icon-propane();
             }
         }
     }
@@ -89,7 +84,7 @@
     &.gasoline {
         &.active {
             &:before {
-                .icon-gasoline;
+                .icon-gasoline();
             }
         }
     }
@@ -97,7 +92,7 @@
     &.distillate {
         &.active {
             &:before {
-                .icon-distillate;
+                .icon-distillate();
             }
         }
     }

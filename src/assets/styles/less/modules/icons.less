@@ -21,7 +21,6 @@ span {
 			&.printer,
 			&.download {
 				font-size: 0;
-				//text-indent: -9999px;
 				line-height: 0;
 			}
 		}
@@ -29,17 +28,15 @@ span {
 }
 
 .plus-yellow {
-	//.font;
-	font-weight: var(--700); // 700
+	font-weight: var(--700);
 	color: @eia-yellow;
 	font-size: 18px;
 }
 
 .plus-greyish-blue {
-	//.font;
-	font-weight: var(--700); // 700
+	font-weight: var(--700);
 	color: @eia-greyish-blue;
-	font-size: var(--xsm); // 12 pixels
+	font-size: var(--xsm);
 }
 
 .up-arrow,
@@ -63,8 +60,7 @@ ul {
 				display: inline-block;
 				width: 100%;
 				a[href] {
-					//display: table; this doesn't work of there's a (map) afterwards
-					display: block; // dont set: https://wwwdev.eia.gov/adaptive/tools/a-z/index.php?id=N
+					display: block;
 					padding-left: 0;
 				}
 				&.telephone {

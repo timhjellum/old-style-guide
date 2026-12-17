@@ -1,0 +1,187 @@
+@media @{mobile} {
+    .tabs {
+        .tab-content {
+            font-size: .75rem;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+
+            > h1,
+            > h2,
+            > h3,
+            > h4,
+            > h5,
+            > h6,
+            > ol,
+            > p,
+            > ul {
+                padding: 14px 0;
+            }
+            > ol {
+                margin: 5px 0 0 36px;
+            }
+            > ol li {
+                margin-bottom: 5px;
+            }
+            > ul:last-child {
+                margin-bottom: 26px;
+            }
+            > ul.bullet {
+                margin: 5px 0 0 36px;
+            }
+            > ul.bullet li {
+                list-style: disc;
+                margin-bottom: 5px;
+            }
+            > ul li {
+                list-style: none;
+                margin: 0 0 5px;
+            }
+            > ul li ul {
+                margin: 20px;
+                padding: 14px 0;
+            }
+            > ul li ul.bullet {
+                margin-left: 22px;
+                margin-top: 5px;
+            }
+            > ul li ul.bullet li {
+                list-style: disc;
+                margin-bottom: 5px;
+            }
+            > ul li ul li {
+                list-style: disc;
+            }
+        }
+    }
+    .article {
+        [class^=tab] {
+            .tab-content {
+                > * {
+                    padding: 1em 0;
+                }
+                > ol {
+                    margin: 5px 0 0 36px;
+                }
+                > ol li {
+                    margin-bottom: 5px;
+                }
+                > ul:last-child {
+                    margin-bottom: 26px;
+                }
+                > ul.bullet {
+                    margin: 5px 0 0 36px;
+                }
+                > ul.bullet li {
+                    list-style: disc;
+                    margin-bottom: 5px;
+                }
+                > ul li ul {
+                    margin: 20px;
+                    padding: 14px 0;
+                }
+                > ul li ul.bullet {
+                    margin-left: 22px;
+                    margin-top: 5px;
+                }
+                > ul li ul.bullet li {
+                    list-style: disc;
+                    margin-bottom: 5px;
+                }
+                > ul li ul li {
+                    list-style: disc;
+                }
+            }
+        }
+    }
+}
+.tab-content {
+    ul:has(+.list-header) {
+        border-bottom-color: transparent;
+    }
+    .list-header:has(+ul) {
+        border-bottom: 2px solid #189bd7;
+    }
+}
+.tab-content {
+    font-size: var(--base-font-size);
+    margin: 0 20px;
+    width: calc(100% - 40px);
+
+    .teriary-navigation {
+        border-bottom: none !important;
+
+        + .teriary-navigation {
+            margin-top: 0;
+            padding-top: 0;
+        }
+    }
+    h1 {
+        font-size: 1.5rem;
+        margin: .5em 0;
+    }
+    h2 {
+        font-size: 1.25rem;
+    }
+    h3:hover {
+        background-color: transparent;
+    }
+    h2 {
+        border-bottom-color: transparent;
+        padding-top: .5em;
+    }
+    > ol {
+        margin: 5px 0 0 22px;
+    }
+    > ol li {
+        margin-bottom: 5px;
+    }
+    > ul {
+        border-bottom: 1px dashed #d6d6d6;
+        margin: 0;
+        padding: 1em 0 1.5em;
+    }
+    > ul:has(+.list-header) {
+        border-bottom-color: transparent;
+    }
+    > ul:last-child {
+        border-bottom: none;
+        margin-bottom: 1.5em;
+    }
+    > ul>li {
+        list-style: none;
+    }
+    > ul>li li {
+        list-style: disc;
+        margin: 3px 0 0 17px;
+    }
+    > ul ul {
+        margin: 0;
+        padding: .5em 0 0;
+    }
+    > ul ul ul {
+        padding: .5em 0 0;
+    }
+    > ul ul.bullet {
+        margin-left: 22px;
+        margin-top: 5px;
+    }
+    > ul ul.bullet li {
+        list-style: disc;
+        margin-bottom: 5px;
+    }
+    > ul ul li.head h3 {
+        border-top: none;
+    }
+    > ol {
+        padding: 14px 0;
+    }
+    .numbered {
+        > li {
+            padding-left: 80px;
+        }
+        > li .number {
+            width: 80px;
+        }
+    }
+}

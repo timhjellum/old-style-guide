@@ -1,0 +1,164 @@
+p {
+    &.foot a {
+        font-weight: var(--700);
+    }
+    &.foot a:after {
+        content: "\00a0\203A";
+    }
+    &.foot a.ico {
+        margin-top: 10px;
+        vertical-align: top;
+    }
+    &.foot a.ico:before {
+        margin-right: 6px;
+    }
+}
+.secondary-alt.align-with-tabs,
+.secondary.align-with-tabs {
+    margin-top: 30px;
+}
+.secondary hr,
+.secondary-alt hr {
+    background: none;
+    border-top: 1px dashed #d6d6d6;
+    clear: both;
+    margin: 1.45em 0;
+    padding: 0;
+    width: 100%;
+}
+.secondary hr.secondary,
+.secondary-alt hr.secondary {
+    background: var(--eia-blue);
+    color: var(--eia-blue);
+}
+.sub-section+p {
+    margin: 1em 0 0;
+}
+.sub-section {
+    border-top: 1px solid @eia-dark-grey;
+    margin: 1em 0 0;
+    padding: 1em 0 0;
+}
+.sub-section-minor {
+    border-top: 1px dashed @eia-black-20;
+    margin: 1em 0 0;
+    padding: 1em 0 0;
+}
+@media @{mobile} {
+    .mobile-navigation {
+        display: block;
+
+        .secondary {
+            border-top: none;
+
+            li {
+                &.ico {
+                    min-height: 44px;
+                }
+                &.ico a[href],
+                &.ico.telephone a[href] {
+                    font-size: var(--lrg);
+                    padding-left: 60px;
+                }
+                &.ico.csv,
+                &.ico.doc,
+                &.ico.efile,
+                &.ico.html,
+                &.ico.image,
+                &.ico.interactive,
+                &.ico.json,
+                &.ico.pdf,
+                &.ico.pedro,
+                &.ico.ppt,
+                &.ico.printer,
+                &.ico.xls {
+                    position: relative;
+                }
+                &.ico.csv:before,
+                &.ico.doc:before,
+                &.ico.efile:before,
+                &.ico.html:before,
+                &.ico.image:before,
+                &.ico.interactive:before,
+                &.ico.json:before,
+                &.ico.pdf:before,
+                &.ico.pedro:before,
+                &.ico.ppt:before,
+                &.ico.printer:before,
+                &.ico.xls:before {
+                    background-size: 100%;
+                    height: 40px;
+                    position: absolute;
+                    width: 40px;
+                }
+            }
+            &.navigation>ul>li {
+                background-color: @eia-white;
+                border: 1px solid var(--eia-blue);
+                border-bottom: none;
+                padding: 5px;
+            }
+            &.navigation>ul>li.head {
+                background-color: @eia-white;
+                margin-bottom: 0;
+            }
+            &.navigation>ul>li.active {
+                background-color: var(--eia-blue);
+            }
+            &.navigation>ul>li.active a.active {
+                color: @eia-white;
+                font-size: var(--lrg);
+                font-weight: var(--700);
+                text-decoration: none;
+            }
+            &.navigation>ul>li.active a.active:hover {
+                color: @eia-white;
+                font-weight: var(--700);
+                text-decoration: none;
+            }
+            &.navigation>ul>li:last-child {
+                border-bottom: 1px solid var(--eia-blue);
+            }
+        }
+    }
+    .screen-navigation {
+        display: none;
+    }
+}
+@media @{tablet-landscape} {
+    .mobile-navigation {
+        display: none;
+    }
+    .screen-navigation {
+        display: block;
+
+        .secondary {
+            &.navigation>ul>li {
+                margin: 3px 0;
+            }
+            &.navigation>ul>li a {
+                color: @eia-508-link-color;
+                text-decoration: none;
+            }
+            &.navigation>ul>li a:hover {
+                color: @eia-508-link-color;
+                text-decoration: underline;
+            }
+            &.navigation>ul>li.active {
+                background-color: @eia-508-link-color;
+                padding: 5px;
+            }
+            &.navigation>ul>li.active a.active {
+                color: @eia-white;
+                font-weight: var(--700);
+                text-decoration: none;
+            }
+            &.navigation>ul>li.active a.active:hover {
+                color: @eia-white;
+                cursor: default;
+                font-weight: var(--700);
+                text-decoration: none;
+            }
+        }
+    }
+}

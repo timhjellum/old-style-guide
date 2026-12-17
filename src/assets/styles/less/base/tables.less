@@ -10,13 +10,10 @@
         border-image: none;
         color: white;
         text-decoration: none;
-        //margin: 2em auto 0 auto;
         padding: 10px 14px 10px 10px;
         background-color: var(--eia-508-link-color);
-        //font-size: 1.2em;
         text-transform: uppercase;
-        //float: right;
-        font-weight: var(--700); // 700
+        font-weight: var(--700);
 
         &:before {
             .icon-up-arrow(@fill-color: #fff);
@@ -37,7 +34,6 @@
         .top {
             background-color: #fff;
             color: #007eb5;
-            //float: left;
             font-size: .75rem;
             padding: 0;
             text-decoration: none;
@@ -61,9 +57,6 @@
     }
 }
 
-
-
-
 table {
     font-variant-numeric: tabular-nums;
     border-spacing: 0;
@@ -77,11 +70,11 @@ table {
     }
 
     caption {
-        font-size: var(--lrg); // 15 pixels
+        font-size: var(--lrg);
         text-align: left;
         caption-side: top;
         color: var(--eia-508-dark-grey);
-        font-weight: var(--700); // 700
+        font-weight: var(--700);
 
         a {
             color: @eia-508-link-color;
@@ -94,38 +87,34 @@ table {
 
         em {
             text-transform: none;
-            font-weight: var(--400); // 400
+            font-weight: var(--400);
         }
 
         .right {
-            //.normal();
             text-transform: none;
         }
 
         p,
         span {
-            //.normal();
-            font-size: var(--sm); // 12 pixels
+            font-size: var(--sm);
             text-transform: none;
         }
     }
 
     tr {
-
         th,
         td {
-            font-size: var(--xsm); // 12 pixels
+            font-size: var(--xsm);
             color: @eia-black;
             vertical-align: top;
-
         }
     }
 
     thead {
         th {
-            font-size: var(--xsm); // 12 pixels
+            font-size: var(--xsm);
             text-align: right;
-            font-weight: var(--700); // 700
+            font-weight: var(--700);
 
             vertical-align: bottom;
 
@@ -135,34 +124,26 @@ table {
 
             span {
                 &.normal {
-                    //.normal();
                 }
             }
         }
     }
 
-
-
-
-
     tfoot {
         td {
-            font-size: var(--xsm); // 12 pixels
+            font-size: var(--xsm);
             vertical-align: top;
-
 
             &.footnotes {
                 background-color: white;
                 border-bottom: none;
-
-
             }
         }
 
         tr {
             &:first-child {
                 td {
-                    border-top: 1px solid @eia-divider-color;
+                    border-top: 1px solid var(--eia-divider-color);
                 }
             }
         }

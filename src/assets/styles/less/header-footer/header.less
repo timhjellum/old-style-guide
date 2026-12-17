@@ -1,7 +1,6 @@
 @media (min-width: 1px) {
     a[name] {
         scroll-margin-top: 50px;
-        /* 56px (shrink height 50 + 10px = 60px) */
     }
 
     header {
@@ -26,7 +25,7 @@
 
             &.hide-search-panel {
                 transition: all 0.3s ease-in-out;
-                height: calc(var(--header-mobile-height) * 1px); // 40
+                height: calc(var(--header-mobile-height) * 1px);
             }
 
             .print {
@@ -39,18 +38,15 @@
             display: flex;
             justify-content: space-between;
 
-            
             .logo {
                 padding: 0 8px;
                 transition: all 0.3s ease-in-out;
 
                 &:before {
-                    
                     transition: all 0.3s ease-in-out;
                 }
             }
 
-            
             h1 {
                 border: none;
                 display: none;
@@ -88,62 +84,47 @@
                     }
                 }
             }
-
-            
         }
 
-        /* ************ ************ ************ */
-        /* ************ *** BETA *** ************ */
-        /* ************ ************ ************ */
-        
         .beta {
-            
-
             .primary-navigation {
                 .logo {
                     &:before {
-                        
-                        
                         float: left;
                     }
                 }
 
                 .beta {
                     &:after {
-                        
                         float: left;
                         margin: 11px 0 0 0;
                     }
                 }
-
             }
         }
     }
 
-
-
     @media (min-width: 1025px) {
         a[name] {
             scroll-margin-top: 60px;
-            /* 56px (shrink height 50 + 10px = 60px) */
         }
 
         header {
-            height: calc(var(--header-height) * 1px); // 94
+            height: calc(var(--header-height) * 1px);
 
             &.show-search-panel {
-                height: calc((var(--header-height) + var(--search-panel-height)) * 1px); // 94 + 40 = 134px;
+                height: calc((var(--header-height) + var(--search-panel-height)) * 1px);
             }
 
             &.hide-search-panel {
-                height: calc(var(--header-height) * 1px); // 94
+                height: calc(var(--header-height) * 1px);
             }
         }
 
         .primary-navigation {
             width: var(--default-page-width);
-            padding: 0 17px; // 990 - 32 = 956
-            height: calc(var(--header-height) * 1px); // 94
+            padding: 0 17px;
+            height: calc(var(--header-height) * 1px);
             margin: 0 auto;
 
             .nav-mobile {
@@ -194,7 +175,7 @@
 
                         &:before {
                             content: '\002B';
-                            
+
                             font-weight: 700;
                             color: var(--eia-yellow);;
                             font-size: 18px;
@@ -222,19 +203,14 @@
                 }
             }
 
-            
             .logo {
                 padding: 0 13px;
 
                 &:before {
-                    
-                    
                     transition: all 0.3s ease-in-out;
                 }
             }
         }
-
-        
 
         .shrink {
             height: calc(var(--header-shrunk-height) * 1px);
@@ -242,19 +218,14 @@
             .primary-navigation {
                 height: calc(var(--header-shrunk-height) * 1px);
 
-                
                 .logo {
                     padding: 0 0 0 16px;
                     margin: 5px 250px 5px 0;
 
                     &:before {
-                        
-                        
                         transition: all 0.3s ease-in-out;
                     }
                 }
-
-                
 
                 >ul {
                     margin: 12px 0;
@@ -267,16 +238,14 @@
 
             &.show-search-panel {
                 transition: all 0.3s ease-in-out;
-                height: calc((var(--header-shrunk-height) + var(--search-panel-height)) * 1px); // 50 + 40 = 90;
+                height: calc((var(--header-shrunk-height) + var(--search-panel-height)) * 1px);
             }
 
             &.hide-search-panel {
                 transition: all 0.3s ease-in-out;
-                height: calc(var(--header-shrunk-height) * 1px); // 90
+                height: calc(var(--header-shrunk-height) * 1px);
             }
         }
-
-        
 
         .l-full-page {
             header {
@@ -284,12 +253,12 @@
 
                 &.show-search-panel {
                     transition: all 0.3s ease-in-out;
-                    height: calc((var(--header-full-width-height) + var(--search-panel-height)) * 1px); // 50 + 40 = 90;
+                    height: calc((var(--header-full-width-height) + var(--search-panel-height)) * 1px);
                 }
 
                 &.hide-search-panel {
                     transition: all 0.3s ease-in-out;
-                    height: calc(var(--header-shrunk-height) * 1px); // 90
+                    height: calc(var(--header-shrunk-height) * 1px);
                 }
             }
 
@@ -302,37 +271,22 @@
                     margin: 5px 50px 5px 0;
 
                     &:before {
-                        
-                        
                         transition: all 0.3s ease-in-out;
                     }
                 }
 
-                
-
                 >ul {
                     margin: 12px 0;
                 }
-
-                
             }
         }
-
-        
-
-        /* ************ ************ ************ */
-        /* ************ *** BETA *** ************ */
-        /* ************ ************ ************ */
         .beta {
-
-            
             .primary-navigation {
                 .logo {
                     padding: 0;
                     margin: 0 31px 0 16px;
 
                     &:before {
-                        
                         padding: 0;
                         margin: 0;
                         transition: all 0.3s ease-in-out;
@@ -341,14 +295,11 @@
 
                 .beta {
                     &:after {
-                        
                         margin-top: 26px;
                         padding: 0;
                         transition: all 0.3s ease-in-out;
                     }
                 }
-
-                
             }
 
             .shrink {
@@ -357,21 +308,17 @@
                         margin: 0 146px 0 16px;
 
                         &:before {
-                            
                             transition: all 0.3s ease-in-out;
                         }
                     }
 
                     .beta {
                         &:after {
-                            
                             transition: all 0.3s ease-in-out;
                             margin: 16px 0 0 0;
                         }
                     }
                 }
             }
-
-            
         }
     }

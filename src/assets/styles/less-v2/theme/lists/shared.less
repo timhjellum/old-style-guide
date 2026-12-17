@@ -1,0 +1,95 @@
+ul {
+    padding-left: 0;
+}
+ul {
+    &,
+    p {
+        margin: 0;
+    }
+    p {
+        padding: 0;
+    }
+    li {
+        list-style: none;
+
+        li {
+            margin: 3px 0 0 17px;
+        }
+    }
+    ol {
+        margin-top: 5px;
+        padding: 0;
+
+        li {
+            list-style: decimal;
+        }
+    }
+    ol li ul li,
+    ul li {
+        list-style: disc;
+    }
+    ul {
+        li {
+            margin-left: 22px;
+
+            ol li {
+                list-style: decimal;
+            }
+            ul li {
+                list-style: circle;
+            }
+        }
+    }
+    &.labeled-list .label {
+        display: inline-block;
+        width: 90px;
+    }
+    &.labeled-list .label+.ico {
+        margin-right: 12px;
+    }
+    a {
+        color: @eia-508-link-color;
+        text-decoration: none;
+
+        &:hover {
+            color: @eia-508-link-color;
+            text-decoration: underline;
+        }
+    }
+}
+li {
+    &.head,
+    &.sub-head {
+        font-weight: var(--700);
+        margin-top: 12px;
+    }
+    &.head:first-child,
+    &.sub-head:first-child {
+        margin-top: 0;
+    }
+    &.head h3,
+    &.sub-head h3 {
+        border-top: none;
+    }
+    &.foot {
+        margin-top: 10px;
+    }
+    &.foot a {
+        font-weight: var(--700);
+    }
+    &.foot a:after {
+        content: "\00a0\203A";
+    }
+    &.hide-bullet {
+        list-style: none;
+    }
+    &.indent {
+        margin-left: 35px;
+    }
+    &.indent.indent {
+        margin-left: 70px;
+    }
+    &.indent.indent.indent {
+        margin-left: 100px;
+    }
+}

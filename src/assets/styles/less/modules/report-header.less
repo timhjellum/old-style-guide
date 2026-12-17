@@ -17,22 +17,17 @@
         font-size: var(--xsm);
         line-height: 1.4;
         color: #7d7d7d;
-        //&:last-child {
         margin-bottom: 1em;
-
-        //border: 1px solid silver;
-        //}
         +.release-dates {
             margin-top: -1em;
         }
 
-        font-weight: var(--600); // 700
+        font-weight: var(--600);
 
         a {
             color: @eia-508-link-color;
 
             &:hover {
-                //				text-decoration: underline;
                 color: @eia-508-link-color;
             }
         }
@@ -50,7 +45,6 @@
             display: inline-block;
 
             &:after {
-                //content: "\00a0\00a0|\00a0\00a0 ";
                 content: " | ";
             }
 
@@ -61,15 +55,12 @@
             }
         }
     }
-
-    //}
     &.l-report-header-opendata,
     &.l-report-header-petroleum-weekly,
     &.l-report-header {
         h1 {
-            //.header-font;
             line-height: 1;
-            font-size: 1.625rem; // 20pt 26px
+            font-size: 1.625rem;
             font-weight: var(--700);
             margin: 0 0 2px 0;
             padding: 0 0 0 0;
@@ -98,9 +89,6 @@
             }
         }
     }
-
-    //.l-row {
-    // 70% | 30%
     &.l-report-header {
         margin-bottom: 1.5em;
         border-bottom: solid 1px #ededee;
@@ -116,7 +104,6 @@
         }
 
         .publish-metadata {
-            //.font;
             width: 100%;
             clear: both;
             font-size: var(--xsm);
@@ -178,16 +165,12 @@
                 .see-all {
                     display: inline;
                 }
-
             }
         }
     }
 }
 
-
 .primary {
-
-    // see https://wwwdev.eia.gov/style-guide/modules/report-headers.html
     .l-row {
         &:after {
             content: none;
@@ -208,17 +191,7 @@
     }
 }
 
-/*
-.month-list {
-	.month {
-
-	}
-}
-*/
-
 @media (min-width: 600px) {
-
-    // mobile panorama
     .l-row {
         &.l-report-header {
             .l-col {
@@ -236,8 +209,6 @@
 
 @media (min-width: 1025px) {
     .l-row {
-
-        // 70% | 30%
         &.l-report-header {
             &>.l-col {
                 width: 28%;
@@ -273,8 +244,6 @@
                     }
                 }
             }
-
-            // 75% | 25%
             &.l-two-col-right-narrow {
                 &>.l-col {
                     width: 73%;

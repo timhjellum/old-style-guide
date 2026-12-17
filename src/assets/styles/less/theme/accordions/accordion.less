@@ -2,40 +2,27 @@
     margin-left: 6px;
 }
 
-
 .expand-collapse-content {
     padding: 8px 0 16px 0;
 }
 
 @media (min-width: 1px) {
     .article {
-
-        ///// startaccordion-shared-mobile();
         .accordion {
-            //width: 100%;
-            //clear: both;
-            //margin-bottom: 2em;
-
             h3 {
                 .accordion-h3();
 
                 .right {
                     float: right;
-                    //.font;
-                    .bold;
+                    .bold();
                     font-size: 0.75rem;
                 }
             }
         }
-
-
-
-
-        ///////////////// start .highlight;
         &.highlight {
-            border-top: 1px dashed @eia-divider-color;
+            border-top: 1px dashed var(--eia-divider-color);
             background-color: #f5fbfd;
-            border-bottom: 1px dashed @eia-divider-color;
+            border-bottom: 1px dashed var(--eia-divider-color);
             margin: 0;
             padding: 0;
             width: 100%;
@@ -80,9 +67,6 @@
             }
         }
     }
-
-
-    //////////////////////start.accordion-shared-mobile();
     .accordion {
         width: 100%;
         clear: both;
@@ -93,18 +77,14 @@
 
             .right {
                 float: right;
-                .bold;
+                .bold();
                 font-size: 0.75rem;
             }
         }
-
-
-
-        //////////////////.highlight;
         &.highlight {
-            border-top: 1px dashed @eia-divider-color;
+            border-top: 1px dashed var(--eia-divider-color);
             background-color: #f5fbfd;
-            border-bottom: 1px dashed @eia-divider-color;
+            border-bottom: 1px dashed var(--eia-divider-color);
             margin: 0;
             padding: 0;
             width: 100%;
@@ -149,8 +129,6 @@
             }
         }
 
-
-
         h3 {
             .accordion-h3();
 
@@ -169,15 +147,12 @@
 
                     &.expand {
                         &:before {
-// .controls-icon(12px, 12px);
-//.icon-remove();
                             transform: rotate(45deg);
                         }
                     }
 
                     &.collapse {
                         &:before {
-// .controls-icon(12px, 12px);
                             float: left;
                             margin: 2px 3px 0 0;
                         }
@@ -222,5 +197,3 @@
         }
     }
 }
-
-@media (min-width: 600px) {}

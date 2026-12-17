@@ -14,8 +14,6 @@
         padding: 6pt 0 6px;
     }
 
-
-
     h2+h3 {
         padding: 0 0 6px;
     }
@@ -68,7 +66,6 @@
             li {
                 margin: 0 0 5px 0;
                 list-style: none;
-
             }
         }
 
@@ -101,7 +98,7 @@
                     margin-bottom: 8px;
                     line-height: 1.3em;
 
-                    .bold;
+                    .bold();
                 }
 
                 ul {
@@ -126,7 +123,7 @@
 
     .accordion-content {
         &>ul {
-            border-bottom: 1px dashed @eia-dash-color;
+            border-bottom: 1px dashed var(--eia-dash-color);
             padding: 14px 0;
             margin: 0 0 0 0;
 
@@ -167,7 +164,6 @@
         }
     }
 
-
     h1 {
         border-bottom: 1px solid var(--eia-grey-8);
         padding: 12pt 0 6px 0;
@@ -187,13 +183,13 @@
     }
 
     h1+.accordion {
-        padding: 12pt 0 0 0; // too much padding on Beta
+        padding: 12pt 0 0 0;
     }
 
     h1 {
         +.accordion {
             &.all-open {
-                padding: 0; // too much padding on Beta
+                padding: 0;
             }
         }
     }
@@ -204,7 +200,7 @@
         }
 
         &.image-caption {
-            border-bottom: 1px solid @eia-divider-color;
+            border-bottom: 1px solid var(--eia-divider-color);
             padding-bottom: 0;
             margin: -12pt 0 18pt;
         }
@@ -225,7 +221,7 @@
     h1,
     h2 {
         +div {
-            margin: 0; // 12pt 0 0;
+            margin: 0;
         }
     }
 

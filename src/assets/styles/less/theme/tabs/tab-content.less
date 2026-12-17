@@ -122,8 +122,6 @@
     }
 }
 
-
-
 .tab-content ul:has(+ .list-header) {
     border-bottom-color: transparent;
 }
@@ -131,10 +129,6 @@
 .tab-content .list-header:has(+ ul) {
     border-bottom: 2px solid #189bd7;
 }
-
-
-
-
 
 .tab-content {
     margin: 0 20px;
@@ -166,7 +160,6 @@
     }
 
     h2 {
-
         border-bottom-color: transparent;
         padding-top: 0.5em;
     }
@@ -175,11 +168,8 @@
         padding: 14px 0;
         margin: 5px 0 0 22px;
 
-
-
         li {
             margin-bottom: 5px;
-
         }
     }
 
@@ -189,13 +179,8 @@
         }
 
         padding: 1em 0 1.5em;
-        //margin: 0;
-        //}
-
-        //&>ul {
         margin: 0;
-        //padding: 15px 0;
-        border-bottom: 1px dashed @eia-dash-color;
+        border-bottom: 1px dashed var(--eia-dash-color);
 
         &:last-child {
             border-bottom: none;
@@ -203,8 +188,7 @@
         }
 
         >li {
-
-            list-style: none; // disc;
+            list-style: none;
 
             li {
                 margin: 3px 0 0 17px;
@@ -213,25 +197,18 @@
         }
 
         ul {
-
             margin: 0;
             padding: .5em 0 0 0;
 
             ul {
-
-
                 padding: .5em 0 0 0;
             }
-
-
-
 
             &.bullet {
                 margin-left: 22px;
                 margin-top: 5px;
 
                 li {
-
                     margin-bottom: 5px;
                     list-style: disc;
                 }
@@ -249,11 +226,6 @@
 
     &>ol {
         padding: 14px 0;
-
-
-
-
-
     }
 
     .numbered {
@@ -265,71 +237,4 @@
             }
         }
     }
-
-    /*
-        font-size: 0.75rem;
-        padding: 0;
-        margin: 0;
-        width: 100%;
-
-        >* {
-            padding: 1em 0;
-        }
-
-        
-        
-        
-
-        &>ol {
-            
-            
-            
-            
-            
-            margin: 5px 0 0 36px;
-
-            li {
-                margin-bottom: 5px;
-            }
-        }
-
-        &>ul {
-            &:last-child {
-                margin-bottom: 26px;
-            }
-
-            
-            
-
-            
-            
-            
-            
-            
-
-            li {
-                margin: 3px 0 0 17px;
-                list-style: disc;
-                /*
-				ul {
-                    margin: 20px;
-                    padding: 14px 0;
-
-                    &.bullet {
-                        margin-left: 22px;
-                        margin-top: 5px;
-
-                        li {
-                            margin-bottom: 5px;
-                            list-style: disc;
-                        }
-                    }
-
-                    li {
-                        list-style: disc;
-                    }
-                }
-            }
-        }
-		*/
 }

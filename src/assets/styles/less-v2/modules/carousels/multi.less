@@ -1,0 +1,294 @@
+@media @{mobile} {
+    .carousel-multi-header {
+        display: table;
+        margin: 0;
+        padding: 1em 12px 10px;
+        width: 100%;
+
+        .left {
+            float: left;
+            margin: 0;
+
+            h2 {
+                border-bottom: none;
+                clear: both;
+                display: flex;
+                font-size: 26px;
+                line-height: 1;
+                margin-bottom: 0;
+                padding: 0;
+                width: 100%;
+            }
+        }
+        .right {
+            float: right;
+
+            .see-all {
+                color: @eia-508-link-color;
+                display: table;
+                float: right;
+                font-size: var(--xsm);
+                margin: 7px 0 0;
+                padding: 0;
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+                &:before {
+                    display: none;
+                }
+                &:after {
+                    content: "\00a0\203A";
+                }
+            }
+        }
+    }
+    .carousel {
+        &.multi {
+            border-bottom: 1px solid #0e1316;
+            border-top: 1px solid #d6d6d6;
+            clear: both;
+            margin: 2px 0 1.625em;
+            padding: 12px 0 16px;
+            text-align: left;
+            width: 100%;
+        }
+        &.multi .carousel__viewport {
+            max-height: 100%;
+            max-width: 100%;
+        }
+        &.multi .carousel__dots {
+            display: none;
+        }
+        &.multi .carousel__slide {
+            background: #f2f2f2;
+            padding: 7px 5px 10px;
+            width: 90%;
+        }
+        &.multi .carousel__slide h3 {
+            font-weight: var(--700);
+            height: 67px;
+            line-height: 1.1em;
+            margin: .5em 0 0;
+            overflow: hidden;
+            padding: 0 5%;
+        }
+        &.multi .carousel__slide h3 a {
+            color: @eia-dark-blue;
+            font-size: var(--med);
+            font-weight: var(--700);
+            text-decoration: none;
+        }
+        &.multi .carousel__slide h3 a:hover {
+            text-decoration: underline;
+        }
+        &.multi .carousel__slide p {
+            display: none;
+        }
+        &.multi .carousel__slide .thumbnail {
+            background-repeat: no-repeat;
+            background-size: 100%;
+            border-bottom: 1px solid var(--eia-green);
+            border-top: 3px solid var(--eia-green);
+            display: block;
+            padding-top: 50%;
+            width: 100%;
+        }
+        .carousel__nav {
+            display: none;
+        }
+    }
+}
+@media @{mobile-landscape} {
+    .carousel-multi-header {
+        padding: 0 12px 10px;
+    }
+    .carousel.multi .carousel__slide {
+        width: 50%;
+    }
+}
+@media @{tablet} {
+    .carousel.multi .carousel__slide {
+        width: 32%;
+    }
+}
+@media @{tablet-landscape} {
+    .carousel {
+        &.multi .carousel__slide {
+            margin: 0;
+            padding: 7px 7px 10px;
+            width: 23%;
+        }
+        &.multi .carousel__slide h3 {
+            height: 67px;
+            line-height: 16.5px;
+            margin: 5px 0 2px;
+        }
+        &.multi .carousel__slide h3 a {
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 4;
+            display: -webkit-box;
+            font-size: var(--med);
+            font-weight: var(--700);
+            text-decoration: none;
+        }
+        &.multi .carousel__slide h3 a:hover {
+            text-decoration: underline;
+        }
+        &.multi .carousel__slide p {
+            display: block;
+            font-size: 10.6667px;
+            font-weight: var(--400);
+            height: 30px;
+            line-height: 1.4em;
+            margin: 8px 0 0;
+            overflow: hidden;
+            padding: 0 5%;
+            width: 140px;
+        }
+        &.multi .carousel__slide p .tag-list {
+            width: 140px;
+        }
+        &.multi .carousel__slide p a {
+            border-bottom: 0 solid transparent;
+            border-image: none;
+            color: var(--eia-blue);
+            padding-bottom: 0;
+            text-decoration: none;
+        }
+        &.multi .carousel__slide p a.capsule:after {
+            color: var(--eia-508-dark-grey);
+            content: "\002C\00A0";
+        }
+        &.multi .carousel__slide p a.capsule:after:hover {
+            text-decoration: underline;
+        }
+        &.multi .carousel__slide p a.capsule:last-child:after {
+            content: "";
+        }
+        &.multi .carousel__slide p a:hover {
+            text-decoration: underline;
+        }
+        &.multi .carousel__slide .thumbnail {
+            border-bottom: 1px solid var(--eia-green);
+            border-top: 3px solid var(--eia-green);
+        }
+    }
+}
+@media @{laptop} {
+    .carousel-multi-header {
+        margin: 0 22px;
+        padding: 0;
+        width: 936px;
+
+        .left {
+            float: left;
+            margin: 0;
+        }
+        .right {
+            margin: 6px 20px 0 0;
+        }
+    }
+    .carousel {
+        &.multi {
+            margin: 2px 12px 1.625em;
+            width: 936px;
+        }
+        &.multi .carousel__viewport {
+            margin: 0 46px;
+            width: 844px;
+        }
+        &.multi .carousel__slide {
+            border: solid #f2f2f2;
+            border-width: 7px 7px 10px;
+            height: 201px;
+            margin: 0 0 0 11px;
+            overflow: hidden;
+            padding: 0;
+            width: 158px;
+        }
+        &.multi .carousel__nav {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            transition: all .6s;
+            z-index: 9999;
+        }
+        &.multi .carousel__nav .carousel__button {
+            align-items: center;
+            background-color: transparent;
+            border-radius: 0 0 0 0;
+            box-shadow: none;
+            color: var(--eia-green);
+            cursor: pointer;
+            display: flex;
+            font-size: 80px !important;
+            font-weight: var(--700);
+            height: 202px;
+            justify-content: center;
+            margin: 12px 0 0;
+            padding: 0 0 20px;
+            pointer-events: all;
+            transition: opacity .15s ease;
+            width: 30px;
+        }
+        &.multi .carousel__nav .carousel__button.is-next {
+            border: 0;
+            font-size: 80px !important;
+            position: absolute;
+            right: 0;
+            top: 0;
+            transform: none;
+        }
+        &.multi .carousel__nav .carousel__button.is-next:hover {
+            background-color: rgba(93,151,50,.25);
+        }
+        &.multi .carousel__nav .carousel__button.is-prev {
+            border: 0;
+            font-size: 80px !important;
+            left: 0;
+            position: absolute;
+            top: 0;
+            transform: none;
+        }
+        &.multi .carousel__nav .carousel__button.is-prev:hover {
+            background-color: rgba(93,151,50,.25);
+        }
+        &.multi .carousel__dots {
+            display: flex;
+            height: 30px;
+            justify-content: right;
+            margin-right: 70px;
+            top: -28px;
+            width: 100%;
+        }
+        &.multi .carousel__dots .carousel__dot {
+            display: inline-block;
+        }
+        &.multi .carousel__dots .carousel__dot:after {
+            background-color: var(--eia-grey-1);
+            border-radius: 50%;
+            content: "";
+            cursor: pointer;
+            display: inline-block;
+            height: 15px;
+            left: 50%;
+            margin: 0 .5em 0 0;
+            opacity: 1;
+            padding: 0;
+            width: 15px;
+        }
+        &.multi .carousel__dots .carousel__dot.is-selected:after,
+        &.multi .carousel__dots .carousel__dot:hover:after {
+            background-color: var(--eia-blue);
+        }
+    }
+}
+p.foot {
+    font-size: var(--xsm);
+    line-height: 1.4;
+    margin-top: 10px;
+    vertical-align: top;
+    width: 100%;
+}

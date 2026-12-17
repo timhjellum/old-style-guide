@@ -1,8 +1,6 @@
 .modals() {
-
     :root {
         --myColor: hotpink;
-
     }
 
     @property --myColor {
@@ -33,13 +31,10 @@
     }
 
     .fancybox__container {
-
         &.is-animated {
             &[aria-hidden=false] {
                 .fancybox {
-
                     &__backdrop,
-
 
                     &__dots,
                     &__button.is-close {
@@ -50,10 +45,8 @@
 
             &.is-closing {
                 .fancybox {
-
                     &__backdrop,
                     &__caption,
-
 
                     &__button.is-close {
                         animation: .15s ease both fancybox-fadeOut
@@ -124,9 +117,6 @@
         }
     }
 
-
-
-
     .has-image {
         .fancybox__content {
             background: transparent;
@@ -185,7 +175,6 @@
         transform-origin: 0 0;
         transition: none;
         user-select: none;
-
     }
 
     .fade-out () {
@@ -224,9 +213,7 @@
 
         &.is-animated {
             &[aria-hidden=false] {
-
                 .fancybox__backdrop,
-
 
                 .carousel__dots {
                     animation: .15s ease backwards fadeIn;
@@ -240,9 +227,7 @@
             }
 
             &.is-closing {
-
                 .fancybox__backdrop,
-
 
                 .carousel__dots {
                     animation: .15s ease both fadeOut;
@@ -257,8 +242,6 @@
         }
     }
 
-
-
     .is-closing {
         .has-image {
             .fancybox__content {
@@ -266,11 +249,6 @@
             }
         }
     }
-
-
-
-
-
 
     .fancybox__carousel {
         margin: 0;
@@ -283,7 +261,6 @@
     }
 
     .fancybox__viewport {
-
         width: 100%;
         height: 100%;
         overflow: visible;
@@ -295,17 +272,13 @@
     .fancybox__track {
         margin: 0;
         padding: 0;
-        display: flex; // 
+        display: flex;
         height: 100%
     }
 
     .carousel__track {
         display: flex
     }
-
-
-
-
 
     .fancybox__content {
         margin: 0;
@@ -330,9 +303,8 @@
         bottom: 0;
         left: 0;
         z-index: -1;
-        background: rgba(24, 24, 27, 0.92);
         animation: 0.15s ease backwards fadeIn;
-        overflow: hidden; // do not edit
+        overflow: hidden;
         background: rgba(0, 0, 0, 0.7);
     }
 
@@ -349,8 +321,6 @@
 
     .carousel {
         &.is-draggable {
-
-
             cursor: default;
         }
     }
@@ -359,7 +329,6 @@
     .carousel__slide {
         position: relative
     }
-
 
     .carousel__slide {
         background-repeat: no-repeat;
@@ -393,14 +362,9 @@
         user-select: none
     }
 
-
-
-
     .fancybox__toolbar {
         display: none !important;
     }
-
-
 
     @media (min-width: 1px) {
         &.archive {
@@ -414,15 +378,6 @@
             }
         }
 
-
-
-
-
-
-
-
-
-
         .fancybox__content {
             .f-button {
                 &.is-close-btn {
@@ -431,8 +386,6 @@
                         line-height: 0;
                         margin: 0;
                     }
-
-                    text-indent: -9999px;
                     line-height: 0;
                     .icon-cancel();
 
@@ -448,26 +401,13 @@
 
             .carousel__button {
                 &.is-close {
-                    text-indent: -9999px;
                     line-height: 0;
 
-
-
                     &>span {
-
                         text-indent: -9999px;
                         line-height: 0;
                         margin: 0;
                     }
-
-
-
-
-
-
-
-
-
 
                     cursor: pointer;
                     font-size: 0;
@@ -493,19 +433,15 @@
             outline: 0;
             overflow: auto;
 
-
-
-
             &:before {
-                content: ""; // from cdn css
-                flex: 0 0 0; // from cdn css
+                content: "";
+                flex: 0 0 0;
 
                 margin: auto;
             }
         }
 
         .carousel__slide {
-
             width: 600px;
         }
     }
@@ -536,10 +472,7 @@
 }
 
 .modals-laptop() {
-
-
     @media (min-width: 1025px) {
-
         .fancybox__content {
             .carousel__button {
                 &.is-close {
@@ -563,7 +496,6 @@
         .fancybox__slide {
             &.is-selected {
                 &.has-image {
-
                     margin-left: auto;
                     margin-right: auto;
                 }

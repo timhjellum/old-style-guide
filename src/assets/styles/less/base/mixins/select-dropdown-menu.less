@@ -9,26 +9,18 @@
 
   --select-color-inactive: var(--eia-blue);
   --select-color-hover: var(--eia-blue);
-
-  // drop: active state
   --select-drop-active-color: var(--eia-white);
   --select-drop-active-color-hover: var(--eia-white);
   --select-drop-active-bg-color: var(--eia-blue);
   --select-drop-active-bg-color-hover: var(--eia-blue);
-
-  // tabs: active state
   --select-tabs-active-color: var(--eia-black);
   --select-tabs-active-color-hover: var(--eia-black);
   --select-tabs-active-bg-color: var(--eia-white);
   --select-tabs-active-bg-color-hover: var(--eia-white);
-
-  // drop: links
   --select-drop-color: var(--eia-blue);
   --select-drop-color-hover: var(--eia-blue);
-  --select-drop-bg-color-hover: rgba(var(--eia-blue), 0.1); //#f7f7f7;
+  --select-drop-bg-color-hover: rgba(var(--eia-blue), 0.1);
   --select-drop-bg-color: var(--eia-white);
-
-  // drop: arrow
   --arrow-color-inactive: var(--eia-blue);
   --arrow-color-hover: var(--eia-blue);
   --arrow-color: @eia-link-color;
@@ -46,7 +38,7 @@
     left: 28px;
     border: 0;
     background-color: white;
-    color: var(--select-drop-color); //: #007eb5;
+    color: var(--select-drop-color);
     font-size: 0.75rem;
     font-weight: 700;
     line-height: 1em;
@@ -65,7 +57,6 @@
     padding: 0;
     cursor: pointer;
     position: relative;
-    //z-index: 3001;
 
     li {
       list-style: none;
@@ -206,7 +197,6 @@
         text-decoration: none;
 
         &:hover {
-          text-decoration: none;
           color: var(--select-drop-color-hover);
           text-decoration: none !important;
         }

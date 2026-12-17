@@ -1,0 +1,129 @@
+#AZ-content {
+    .l-padding-medium-bottom {
+        > li.head {
+            margin-left: 0;
+        }
+        > li.head h2 {
+            font-size: 1.5rem;
+        }
+    }
+    ul {
+        margin-bottom: .5em;
+
+        .list-item>ul {
+            margin-bottom: 1em;
+        }
+        ul {
+            .list-item>ul {
+                margin-bottom: .5em;
+            }
+            .sub-head {
+                font-weight: 500;
+                padding-top: .5em;
+            }
+            ul .sub-head {
+                font-weight: 400 !important;
+                padding-top: .25em;
+            }
+            &.head {
+                margin-left: 0;
+            }
+            ul {
+                margin-left: 8px;
+
+                &.head {
+                    margin-left: 0;
+                }
+                ul {
+                    margin-left: 20px;
+                }
+                ul.head {
+                    margin-left: 0;
+                }
+            }
+        }
+    }
+    li:has(ul) {
+        list-style: none;
+    }
+    .list-item {
+        list-style: none;
+        margin-left: 0;
+
+        .sub-head {
+            margin-left: 0;
+        }
+    }
+    .secondary ul.bullet {
+        margin-left: 17px !important;
+    }
+    .sub-head-foot {
+        margin: 0;
+        padding: 0;
+    }
+    ul {
+        > li {
+            list-style: disc;
+            margin-bottom: .5em;
+            margin-left: 12px;
+        }
+        li.head,
+        > li.list-item {
+            list-style: none;
+            margin-left: 0;
+        }
+        > li.list-item ul li {
+            margin-left: 32px;
+        }
+        > li.list-item ul li.sub-head {
+            margin-left: 12px;
+        }
+    }
+}
+.filtered-term {
+    padding: 0;
+}
+@media @{mobile} {
+    .az-list {
+        background-color: #e6f5fb;
+        clear: both;
+        font-size: 1.625rem;
+        margin: 0 0 1em;
+        padding: 12px 0;
+        text-align: center;
+
+        a {
+            font-size: 1.625rem;
+            line-height: 1.8;
+            margin: 0 -5px 0 0;
+            padding: 4px 8px;
+
+            &.active,
+            &:hover {
+                background-color: @eia-blue;
+                color: @eia-white;
+                cursor: pointer;
+                text-decoration: none;
+            }
+        }
+    }
+    .aeo-list {
+        border-top: 1px solid #d3d3d3;
+        list-style: none;
+        width: 100%;
+
+        li {
+            border-bottom: 1px dashed #ddd;
+            padding: 3px 5px;
+
+            .document-container {
+                float: right;
+
+                .pipe,
+                a {
+                    display: inline-block;
+                }
+            }
+        }
+    }
+}

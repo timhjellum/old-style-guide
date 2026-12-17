@@ -1,26 +1,3 @@
-/*
-1. Change blue link color from @eia-blue (#0096d7) to shade(@eia-blue, 16%). This yields #007eb5.
-2. For blue links in the footer or on the same gray background as in the footer (e.g., there's a paragraph with a gray background on the top of the MER page), use 20% for the shade value (yields #0071a1).
-3. For blue links in accent class (light blue background), use 25% for the shade value (yields #0071a1)
-4. For blue links in notice class (blue background, #cceaf7), use 45% for the shade value (yields #005376)
-5. For red beta banner and alert class (light red background), use shade(@eia-red, 16%). This yields #892b36.
-6. For green links in success class (light green background), use shade(@eia-green, 25%). This yields #467126.
-7. For yellow links in light yellow background, use tint 80% for the background (yields #fff4cc) and shade 47% for the text/link color (yields #876901). We need to determine if this should be the notice class or a different class.
-*/
-//@color: shade(@eia-yellow);
-
-
-
-
-//@eia-508-grey-link-color: #007eb5;
-//@eia-508-grey-bg-color: #000000; 
-
-//@eia-508-light-grey-link-color: #767676; // was #999
-//@eia-508-light-grey-hover-underline-color: #767676; // was #999
-//@eia-508-light-grey-focus-bg-color: #767676; // was #999
-
-
-
 .eia-508-link(@color: @eia-508-link-color; @paddingBottom: 0; @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, @eia-508-link-color 0, @eia-508-link-color 3px) 2 stretch; @textDecoration: none) {
     color: @color;
     padding-bottom: @paddingBottom;
@@ -67,17 +44,9 @@ span {
     }
 }
 
-
-
 :focus-visible {
     outline: #0096d7 auto 2px;
 }
-
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** ****    article    **** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
 
 .article,
 .article-alt {
@@ -96,19 +65,6 @@ span {
             .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
         }
     }
-
-    /*
-	.tabs {
-        &>div {
-            a {
-                .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-                .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-                .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
-            }
-        }
-
-    }
-	*/
 }
 
 .accordion {
@@ -120,11 +76,6 @@ span {
     }
 }
 
-
-
-
-
-
 a {
     &.accessible {
         .eia-508-link();
@@ -133,12 +84,7 @@ a {
     }
 }
 
-
-
-
 .hidden {
-    clip: rect(1px 1px 1px 1px);
-    /* IE 6/7 */
     clip: rect(1px, 1px, 1px, 1px);
     height: 1px;
     overflow: hidden;
@@ -148,8 +94,6 @@ a {
 }
 
 .eia-accessibility {
-    clip: rect(1px 1px 1px 1px);
-    /* IE 6/7 */
     clip: rect(1px, 1px, 1px, 1px);
     height: 1px;
     overflow: hidden;
@@ -157,42 +101,6 @@ a {
     white-space: nowrap;
     width: 1px;
 }
-
-/*
-.emulated-link-button {
-	cursor: pointer;
-	text-decoration: underline;
-	color: blue;
-}
-a {
-	&.eia-508-link {
-		color: #0000ee;
-		text-decoration: underline;
-		&:link {
-			color: #0000ee;
-			text-decoration: underline;
-		}
-		&:active {
-			color: red;
-			text-decoration-color: red;
-			text-decoration-style: dotted;
-		}
-		&:visited {
-			color: #551a8b;
-			text-decoration: underline;
-		}
-		&:hover {
-			color: #0000ee;
-			 text-decoration: none; // !important;
-		}
-		&:focus {
-			color: red;
-			text-decoration-color: red;
-			text-decoration-style: dotted;
-		}
-	}
-}
-*/
 #skip {
     a {
         position: absolute;
@@ -210,18 +118,7 @@ a {
     }
 }
 
-
-
-
-
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** ****  exceptions   **** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
 a {
-
     &.close-chart,
     &.close-overlay,
     &.close-menu,
@@ -259,70 +156,23 @@ a {
     }
 }
 
-/*
-a[href*=".xls"],
-a[href*=".xlsx"],
-a[href*=".doc"],
-a[href*=".docx"],
-a[href*=".pdf"],
-a[href*=".img"],
-a[href*=".docx"],
-a[href*=".txt"],
-a[href*=".ppt"],
-a[href*=".pptx"] {
-        .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-        .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-        .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
-}
-*
-/
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** ****     images    **** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
 .svg-container,
 .image-container {
     a {
-        border-bottom: none;
-        border-image: none;
         border: 2px solid transparent;
 
         &:hover {
-            border-image: none;
             border: 2px solid transparent;
         }
 
         &:focus {
-            //color: white;
-            //border-image: none;
-            //border-bottom: 3px solid #ffd84e;
-            //background: #0078ac;
-            //outline: none;
-            //text-decoration: none; // !important;
             border-color: @eia-508-link-color;
             border-style: dashed;
             border-width: 5px;
-            //color: white;
-            //border-image: none;
-            //border-top: 2px dashed @eia-508-link-blue;
-            //border-right: 2px dashed @eia-508-link-blue;
-            //border-bottom: 2px dashed @eia-508-link-blue;
-            //border-left: 2px dashed @eia-508-link-blue;
             background: @eia-white;
-            //outline: none;
-            //text-decoration: none; // !important;
         }
     }
 }
-
-
-
-
-
-
-
-
-
 
 .fake-tabs {
     &>ul {
@@ -366,15 +216,10 @@ a[href*=".pptx"] {
     }
 }
 
-
 .tabs {
     &>ul {
         li {
-
             &>a {
-                //.eia-508-link(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none);
-                //.eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none; @textDecoration: underline);
-                //.eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: none; @background: @eia-508-focus-bg-color; @borderImage: none; @outline: 5px solid transparent; @outlineOffset: -5px);
                 .eia-508-link(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none);
                 .eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none; @textDecoration: underline);
                 .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: none; @background: transparent; @borderImage: none);
@@ -384,14 +229,13 @@ a[href*=".pptx"] {
                 outline: none;
 
                 &>a {
-
                     .eia-508-link(@borderBottom: none; @borderImage: none);
                     .eia-508-link-hover(@borderBottom: none; @borderImage: none);
                     .eia-508-link-focus(@color: @eia-508-link-color; @borderBottom: none; @background: transparent; @borderImage: none);
 
                     &.ui-state-focus {
                         a {
-                            color: @eia-link-color; // #007eb5;
+                            color: @eia-link-color;
                         }
                     }
                 }
@@ -401,49 +245,15 @@ a[href*=".pptx"] {
                 outline: none;
 
                 a {
-                    border-bottom: 2px solid @eia-508-hover-underline-color; // #007eb5;
+                    border-bottom: 2px solid @eia-508-hover-underline-color;
                     border-image: none;
-                    color: @eia-link-color; // #007eb5;
+                    color: @eia-link-color;
                     text-decoration: none
                 }
             }
-
-            // }
-
-
-            //}
         }
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .sub-tabs {
     .sub-tab-nav {
@@ -485,101 +295,7 @@ a[href*=".pptx"] {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-/*
-.secondary-alt {
-    p {
-        a {
-            color: #4e7f2a;
-            padding-bottom: 0;
-            border-bottom: 3px solid white;
-            border-image: repeating-linear-gradient(to right, transparent, transparent 3px, #4e7f2a 3px, #4e7f2a 10px) 3 stretch;
-
-            &:hover {
-                border-image: none;
-                border-bottom: 2px solid #4e7f2a;
-                color: #4e7f2a;
-                 text-decoration: none; // !important; // !important;
-            }
-
-            &:focus {
-                color: white;
-                border-image: none;
-                border-bottom: 2px solid #ffd84e;
-                background: #4e7f2a;
-                outline: none;
-                 text-decoration: none; // !important; // !important;
-            }
-        }
-    }
-}
-*/
-
-
-
-
-
 @media (min-width: 1px) {
-
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /* ***** ***** ***** * homepage exceptions * ***** ***** ***** */
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /*
-	.homepage {
-        .today-in-energy {
-
-            p,
-            h3 {
-                a {
-                    .eia-508-link(@borderBottom: 0 solid @transparent);
-                    .eia-508-link-hover();
-                    .eia-508-link-focus();
-                }
-            }
-        }
-
-        .secondary {
-            &.features {
-                &>div {
-                    ul {
-                        li {
-                            &.head {
-
-                                // start features specific
-                                // start features specific
-                                // start features specific
-                                h3 {
-                                    &>a {
-                                        .eia-508-link(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                                        .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 2px solid @eia-dark-link-color);
-                                        .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-dark-link-color);
-                                    }
-                                }
-
-                                // end features specific
-                                // end features specific
-                                // end features specific
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
-*/
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /* ***** ***** ***** ** header exceptions ** ***** ***** ***** */
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
     header {
         .navigation {
             .search-panel {
@@ -592,10 +308,6 @@ a[href*=".pptx"] {
             }
         }
     }
-
-    /* ************ ************ ************ */
-    /* ************ *** MENU *** ************ */
-    /* ************ ************ ************ */
     .nav-menu {
         .ui-tabs-panel {
             h3 {
@@ -627,38 +339,6 @@ a[href*=".pptx"] {
             }
         }
     }
-
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /* ***** ***** ***** *** beta exceptions **** **** ***** ***** */
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /*
-	.l-body-wrapper {
-        &.beta {
-            header {
-                .navigation {
-                    a {
-                        &.logo {}
-
-                        &.beta {}
-                    }
-                }
-            }
-        }
-    }
-	*/
-
-
-
-
-
-
-
-
-
-
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /* ***** ***** ***** ** footer exceptions ** ***** ***** ***** */
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
     .footer {
         .address-bar {
             .above-address-links {
@@ -666,7 +346,6 @@ a[href*=".pptx"] {
                     .eia-508-link(@color: #717171; @borderBottom: 0 solid @transparent; @borderImage: none);
                     .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
                     .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 0 solid @transparent; @background: @eia-dark-link-color; @textDecoration: none);
-
                 }
             }
         }
@@ -704,13 +383,7 @@ a[href*=".pptx"] {
     }
 }
 
-//@media (min-width: 600px) {}
-
 @media (min-width: 1025px) {
-
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-    /* ***** ***** ***** ** header exceptions ** ***** ***** ***** */
-    /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
     header {
         .navigation {
             .nav-primary {
@@ -722,8 +395,6 @@ a[href*=".pptx"] {
                     }
                 }
             }
-
-            // delete after v6 nav update
             .nav-secondary {
                 .nav-secondary-item {
                     a {
@@ -736,7 +407,6 @@ a[href*=".pptx"] {
                 }
             }
 
-
             a {
                 &.logo {
                     &:focus {
@@ -744,8 +414,6 @@ a[href*=".pptx"] {
                         outline-offset: -10px;
                         border-image: none;
                         border-bottom: 0;
-                        //background-color: rgba(255, 255, 255, .15);
-                        //background-color: rgba(0, 42, 61, 0.65);
                     }
                 }
             }
@@ -765,26 +433,6 @@ a[href*=".pptx"] {
     }
 }
 
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** *** data highlights *** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/*
-	.data-highlights {
-        .accent {
-            h3 {
-                &>a {
-                    .eia-508-link(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 2px solid @eia-dark-link-color);
-                    .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-dark-link-color);
-                }
-            }
-        }
-    }
-	*/
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** *** beta exceptions **** **** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-
 @media (min-width: 1px) {
     .sub-navigation {
         .left-nav {
@@ -802,24 +450,13 @@ a[href*=".pptx"] {
         }
     }
 }
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** *** sub-navigation  *** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
 @media (min-width: 1025px) {
     .sub-navigation {
-        //.left {
-
         .left-nav {
             &>li {
-
-                //a,
-                //&:hover {
                 .eia-508-link(@color: @eia-508-link-color; @borderBottom: 0 solid @transparent; @borderImage: none);
                 .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent);
                 .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 0 solid @transparent; @background: @eia-dark-link-color; @outline: 5px solid @eia-dark-link-color; @outlineOffset: -5px);
-                //}
 
                 &.active {
                     a {
@@ -858,8 +495,3 @@ a[href*=".pptx"] {
         }
     }
 }
-
-
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
-/* ***** ***** ***** *** sub-navigation  *** ***** ***** ***** */
-/* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */

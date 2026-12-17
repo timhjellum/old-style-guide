@@ -2,8 +2,6 @@
     .outlooks {
         font-size: var(--base-font-size);
 
-
-
         p {
             padding-left: 0;
             padding-right: 0;
@@ -24,12 +22,11 @@
                 }
             }
 
-            border-top: 4px solid var(--eia-blue); // var(--eia-blue);
+            border-top: 4px solid var(--eia-blue);
 
             &.l-border-remove {
                 border-top: none !important;
             }
-
         }
 
         .l-row {
@@ -45,18 +42,9 @@
                     margin-bottom: .5em;
                 }
             }
-
-            //.article {
-            //    h1 {
-            //        border-bottom: 1px solid #d6d6d6;
-            //    }
-            //}
-
-            //&.l-full-width-col {
             .article {
                 h1 {
-                    border-bottom: 1px solid @eia-dash-color;
-                    padding-top: 6px;
+                    border-bottom: 1px solid var(--eia-dash-color);
                     margin-bottom: 1em;
                     padding-top: 12px;
                     font-style: 600;
@@ -65,9 +53,6 @@
                         display: none;
                     }
                 }
-
-                //}
-
 
                 ul {
                     li.hide-bullet {
@@ -81,16 +66,13 @@
             }
         }
 
-
         h2 {
-
             .outlooks-header-h2();
             .outlooks-header-alt();
         }
 
         &.narrative {
             section {
-
                 h1 {
                     .outlooks-header-h1();
 
@@ -100,7 +82,6 @@
                 }
 
                 h2 {
-
                     .outlooks-header-h2();
                     .outlooks-header-alt();
                 }
@@ -127,8 +108,6 @@
                 padding-right: 0;
             }
         }
-
-
 
         &.narrative {
             section {

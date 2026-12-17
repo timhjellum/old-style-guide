@@ -1,0 +1,280 @@
+.mat-button .mat-button-focus-overlay,
+.mat-icon-button .mat-button-focus-overlay {
+    opacity: 0;
+}
+.mat-button:hover .mat-button-focus-overlay,
+.mat-stroked-button:hover .mat-button-focus-overlay {
+    opacity: .04;
+}
+@media (hover: none) {
+    .mat-button:hover .mat-button-focus-overlay,
+    .mat-stroked-button:hover .mat-button-focus-overlay {
+        opacity: 0;
+    }
+}
+.mat-button,
+.mat-flat-button,
+.mat-icon-button,
+.mat-stroked-button {
+    -webkit-tap-highlight-color: transparent;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: inline-block;
+    line-height: 36px;
+    margin: 0;
+    min-width: 64px;
+    outline: none;
+    overflow: visible;
+    padding: 0 16px;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    vertical-align: baseline;
+}
+.mat-button[disabled],
+.mat-flat-button[disabled],
+.mat-icon-button[disabled],
+.mat-stroked-button[disabled] {
+    cursor: default;
+}
+.mat-button.cdk-keyboard-focused .mat-button-focus-overlay,
+.mat-button.cdk-program-focused .mat-button-focus-overlay,
+.mat-flat-button.cdk-keyboard-focused .mat-button-focus-overlay,
+.mat-flat-button.cdk-program-focused .mat-button-focus-overlay,
+.mat-icon-button.cdk-keyboard-focused .mat-button-focus-overlay,
+.mat-icon-button.cdk-program-focused .mat-button-focus-overlay,
+.mat-stroked-button.cdk-keyboard-focused .mat-button-focus-overlay,
+.mat-stroked-button.cdk-program-focused .mat-button-focus-overlay {
+    opacity: .12;
+}
+.mat-button::-moz-focus-inner,
+.mat-flat-button::-moz-focus-inner,
+.mat-icon-button::-moz-focus-inner,
+.mat-stroked-button::-moz-focus-inner {
+    border: 0;
+}
+.mat-raised-button {
+    -webkit-tap-highlight-color: transparent;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: inline-block;
+    line-height: 36px;
+    margin: 0;
+    min-width: 64px;
+    outline: none;
+    overflow: visible;
+    padding: 0 16px;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    transform: translateZ(0);
+    transition: background .4s cubic-bezier(.25,.8,.25,1),box-shadow .28s cubic-bezier(.4,0,.2,1);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    vertical-align: baseline;
+
+    &[disabled] {
+        cursor: default;
+    }
+    &.cdk-keyboard-focused .mat-button-focus-overlay,
+    &.cdk-program-focused .mat-button-focus-overlay {
+        opacity: .12;
+    }
+    &::-moz-focus-inner {
+        border: 0;
+    }
+}
+._mat-animation-noopable.mat-raised-button {
+    animation: none;
+    transition: none;
+}
+.mat-stroked-button {
+    border: 1px solid;
+    line-height: 34px;
+    padding: 0 15px;
+
+    .mat-button-focus-overlay,
+    .mat-button-ripple.mat-ripple {
+        bottom: var(--eia-tab-border-bottom-margin);
+        left: -1px;
+        right: -1px;
+        top: -1px;
+    }
+}
+.mat-fab {
+    -webkit-tap-highlight-color: transparent;
+    border: none;
+    border-radius: 4px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: inline-block;
+    flex-shrink: 0;
+    height: 56px;
+    line-height: 36px;
+    margin: 0;
+    min-width: 64px;
+    min-width: 0;
+    outline: none;
+    overflow: visible;
+    padding: 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    transform: translateZ(0);
+    transition: background .4s cubic-bezier(.25,.8,.25,1),box-shadow .28s cubic-bezier(.4,0,.2,1);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    vertical-align: baseline;
+    width: 56px;
+
+    &[disabled] {
+        cursor: default;
+    }
+    &.cdk-keyboard-focused .mat-button-focus-overlay,
+    &.cdk-program-focused .mat-button-focus-overlay {
+        opacity: .12;
+    }
+    &::-moz-focus-inner {
+        border: 0;
+    }
+}
+._mat-animation-noopable.mat-fab {
+    animation: none;
+    transition: none;
+}
+.mat-fab .mat-button-wrapper {
+    display: inline-block;
+    line-height: 24px;
+    padding: 16px 0;
+}
+.mat-mini-fab {
+    -webkit-tap-highlight-color: transparent;
+    border: none;
+    border-radius: 4px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: inline-block;
+    flex-shrink: 0;
+    height: 40px;
+    line-height: 36px;
+    margin: 0;
+    min-width: 64px;
+    min-width: 0;
+    outline: none;
+    overflow: visible;
+    padding: 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    transform: translateZ(0);
+    transition: background .4s cubic-bezier(.25,.8,.25,1),box-shadow .28s cubic-bezier(.4,0,.2,1);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    vertical-align: baseline;
+    white-space: nowrap;
+    width: 40px;
+
+    &[disabled] {
+        cursor: default;
+    }
+    &.cdk-keyboard-focused .mat-button-focus-overlay,
+    &.cdk-program-focused .mat-button-focus-overlay {
+        opacity: .12;
+    }
+    &::-moz-focus-inner {
+        border: 0;
+    }
+}
+._mat-animation-noopable.mat-mini-fab {
+    animation: none;
+    transition: none;
+}
+.mat-mini-fab .mat-button-wrapper {
+    display: inline-block;
+    line-height: 24px;
+    padding: 8px 0;
+}
+.mat-icon-button {
+    border-radius: 50%;
+    flex-shrink: 0;
+    height: 40px;
+    line-height: 40px;
+    min-width: 0;
+    padding: 0;
+    width: 40px;
+
+    .mat-icon,
+    i {
+        line-height: 24px;
+    }
+}
+.mat-button-focus-overlay,
+.mat-button-ripple.mat-ripple {
+    border-radius: inherit;
+    bottom: 0;
+    left: 0;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.mat-button-ripple.mat-ripple:not(:empty) {
+    transform: translateZ(0);
+}
+.mat-button-focus-overlay {
+    opacity: 0;
+    transition: opacity .2s cubic-bezier(.35,0,.25,1),background-color .2s cubic-bezier(.35,0,.25,1);
+}
+._mat-animation-noopable .mat-button-focus-overlay {
+    transition: none;
+}
+.cdk-high-contrast-active .mat-button-focus-overlay {
+    background-color: @eia-white;
+}
+.cdk-high-contrast-black-on-white .mat-button-focus-overlay {
+    background-color: @eia-black;
+}
+.mat-button-ripple-round {
+    border-radius: 50%;
+    z-index: 1;
+}
+.mat-button .mat-button-wrapper>*,
+.mat-fab .mat-button-wrapper>*,
+.mat-flat-button .mat-button-wrapper>*,
+.mat-icon-button .mat-button-wrapper>*,
+.mat-mini-fab .mat-button-wrapper>*,
+.mat-raised-button .mat-button-wrapper>*,
+.mat-stroked-button .mat-button-wrapper>* {
+    vertical-align: middle;
+}
+.mat-form-field:not(.mat-form-field-appearance-legacy) .mat-form-field-prefix .mat-icon-button,
+.mat-form-field:not(.mat-form-field-appearance-legacy) .mat-form-field-suffix .mat-icon-button {
+    display: block;
+    font-size: inherit;
+    height: 2.5em;
+    width: 2.5em;
+}
+.cdk-high-contrast-active .mat-button,
+.cdk-high-contrast-active .mat-fab,
+.cdk-high-contrast-active .mat-flat-button,
+.cdk-high-contrast-active .mat-icon-button,
+.cdk-high-contrast-active .mat-mini-fab,
+.cdk-high-contrast-active .mat-raised-button {
+    outline: 1px solid;
+}

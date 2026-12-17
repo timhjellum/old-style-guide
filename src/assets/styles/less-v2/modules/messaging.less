@@ -1,0 +1,225 @@
+p {
+    &.note {
+        color: var(--eia-508-dark-grey);
+        font-size: var(--xsm);
+        padding: 12px 0;
+    }
+    &.note.right {
+        text-align: right;
+    }
+}
+p.alert,
+span.alert {
+    color: @eia-508-red-color;
+}
+div {
+    &.alert,
+    &.call-out,
+    &.error,
+    &.info,
+    &.notice,
+    &.success {
+        clear: both;
+        display: block;
+        font-size: var(--lrg);
+        line-height: 1.3;
+        margin: 0 0 1em;
+        width: 100%;
+    }
+    &.alert>p,
+    &.call-out>p,
+    &.error>p,
+    &.info>p,
+    &.notice>p,
+    &.success>p {
+        margin: 0;
+        padding: 1.5em;
+    }
+    &.alert>p+P,
+    &.call-out>p+P,
+    &.error>p+P,
+    &.info>p+P,
+    &.notice>p+P,
+    &.success>p+P {
+        padding-top: 0;
+    }
+    &.alert strong,
+    &.call-out strong,
+    &.error strong,
+    &.info strong,
+    &.notice strong,
+    &.success strong {
+        font-weight: var(--600);
+    }
+}
+.info {
+    &,
+    &:before {
+        position: relative;
+    }
+    &:before {
+        left: 0;
+        top: 0;
+    }
+}
+@media @{mobile} {
+    .alert-wide,
+    .call-out-wide,
+    .error-wide,
+    .note-wide,
+    .notice-wide,
+    .success-wide {
+        margin: 0;
+        position: relative;
+        width: 100%;
+    }
+    .alert-wide .alert-content,
+    .alert-wide .call-out-content,
+    .alert-wide .error-content,
+    .alert-wide .note-content,
+    .alert-wide .notice-content,
+    .alert-wide .success-content,
+    .call-out-wide .alert-content,
+    .call-out-wide .call-out-content,
+    .call-out-wide .error-content,
+    .call-out-wide .note-content,
+    .call-out-wide .notice-content,
+    .call-out-wide .success-content,
+    .error-wide .alert-content,
+    .error-wide .call-out-content,
+    .error-wide .error-content,
+    .error-wide .note-content,
+    .error-wide .notice-content,
+    .error-wide .success-content,
+    .note-wide .alert-content,
+    .note-wide .call-out-content,
+    .note-wide .error-content,
+    .note-wide .note-content,
+    .note-wide .notice-content,
+    .note-wide .success-content,
+    .notice-wide .alert-content,
+    .notice-wide .call-out-content,
+    .notice-wide .error-content,
+    .notice-wide .note-content,
+    .notice-wide .notice-content,
+    .notice-wide .success-content,
+    .success-wide .alert-content,
+    .success-wide .call-out-content,
+    .success-wide .error-content,
+    .success-wide .note-content,
+    .success-wide .notice-content,
+    .success-wide .success-content {
+        margin: 0;
+        padding: 1.5em;
+        width: 100%;
+    }
+    .alert-wide .alert-content p,
+    .alert-wide .call-out-content p,
+    .alert-wide .error-content p,
+    .alert-wide .note-content p,
+    .alert-wide .notice-content p,
+    .alert-wide .success-content p,
+    .call-out-wide .alert-content p,
+    .call-out-wide .call-out-content p,
+    .call-out-wide .error-content p,
+    .call-out-wide .note-content p,
+    .call-out-wide .notice-content p,
+    .call-out-wide .success-content p,
+    .error-wide .alert-content p,
+    .error-wide .call-out-content p,
+    .error-wide .error-content p,
+    .error-wide .note-content p,
+    .error-wide .notice-content p,
+    .error-wide .success-content p,
+    .note-wide .alert-content p,
+    .note-wide .call-out-content p,
+    .note-wide .error-content p,
+    .note-wide .note-content p,
+    .note-wide .notice-content p,
+    .note-wide .success-content p,
+    .notice-wide .alert-content p,
+    .notice-wide .call-out-content p,
+    .notice-wide .error-content p,
+    .notice-wide .note-content p,
+    .notice-wide .notice-content p,
+    .notice-wide .success-content p,
+    .success-wide .alert-content p,
+    .success-wide .call-out-content p,
+    .success-wide .error-content p,
+    .success-wide .note-content p,
+    .success-wide .notice-content p,
+    .success-wide .success-content p {
+        font-size: 1rem;
+        margin: 0;
+        padding: 0;
+    }
+}
+@media @{laptop} {
+    .alert-wide,
+    .call-out-wide,
+    .error-wide,
+    .note-wide,
+    .notice-wide,
+    .success-wide {
+        left: calc(-50vw + 50%);
+        width: calc(100vw - 9px);
+    }
+    .alert-wide .alert-content,
+    .alert-wide .call-out-content,
+    .alert-wide .error-content,
+    .alert-wide .note-content,
+    .alert-wide .notice-content,
+    .alert-wide .success-content,
+    .call-out-wide .alert-content,
+    .call-out-wide .call-out-content,
+    .call-out-wide .error-content,
+    .call-out-wide .note-content,
+    .call-out-wide .notice-content,
+    .call-out-wide .success-content,
+    .error-wide .alert-content,
+    .error-wide .call-out-content,
+    .error-wide .error-content,
+    .error-wide .note-content,
+    .error-wide .notice-content,
+    .error-wide .success-content,
+    .note-wide .alert-content,
+    .note-wide .call-out-content,
+    .note-wide .error-content,
+    .note-wide .note-content,
+    .note-wide .notice-content,
+    .note-wide .success-content,
+    .notice-wide .alert-content,
+    .notice-wide .call-out-content,
+    .notice-wide .error-content,
+    .notice-wide .note-content,
+    .notice-wide .notice-content,
+    .notice-wide .success-content,
+    .success-wide .alert-content,
+    .success-wide .call-out-content,
+    .success-wide .error-content,
+    .success-wide .note-content,
+    .success-wide .notice-content,
+    .success-wide .success-content {
+        margin: 0 auto;
+        width: 955px;
+    }
+}
+.alert-wide {
+    background: @eia-508-red-bg-color;
+    border-bottom: 3px solid @eia-508-red-color;
+    border-top: 3px solid @eia-508-red-color;
+
+    * {
+        color: @eia-508-red-color;
+    }
+    a {
+        border-bottom: 2px dotted @eia-508-red-color;
+        border-image: none;
+    }
+    a,
+    a:hover {
+        color: @eia-508-red-color;
+        padding-bottom: 0;
+        text-decoration: none;
+    }
+}

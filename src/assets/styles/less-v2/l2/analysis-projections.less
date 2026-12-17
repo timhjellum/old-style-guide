@@ -1,0 +1,197 @@
+@media @{mobile} {
+    .overview {
+        div[class*=basic] {
+            margin-bottom: 0;
+        }
+        #overviewSideNavOptions {
+            color: @eia-black-40;
+            display: block;
+            font-size: var(--lrg);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+
+            .rpt_category {
+                cursor: pointer;
+                margin: 0;
+                padding: 0;
+
+                &.active,
+                &.hover {
+                    border-bottom: 2px solid var(--eia-blue);
+                    color: @eia-508-link-color;
+                }
+            }
+            .v_divider {
+                color: #d6d6d6;
+                font-size: var(--med);
+                line-height: 1;
+            }
+        }
+        .analysis-projections {
+            margin-bottom: 2em;
+
+            h1 {
+                border-bottom: 1px solid #d4d4d4;
+                clear: both;
+                display: flex;
+                font-size: 26px;
+                line-height: 1;
+                margin-bottom: 13px;
+                padding: 1em 0 6px;
+                width: 100%;
+            }
+            .analysis-projections-selector {
+                color: @eia-black-40;
+                display: block;
+                font-size: var(--lrg);
+                margin-bottom: 5px;
+                text-transform: uppercase;
+
+                .rpt_category {
+                    cursor: pointer;
+                    margin: 0;
+                    padding: 0;
+
+                    &.active,
+                    &.hover {
+                        border-bottom: 2px solid var(--eia-blue);
+                        color: @eia-508-link-color;
+                    }
+                }
+                .v_divider {
+                    color: #d6d6d6;
+                    font-size: var(--med);
+                    line-height: 1;
+                }
+            }
+            ul {
+                margin: 0 0 2em;
+                padding: 0;
+
+                li {
+                    clear: both;
+                    color: var(--eia-508-dark-grey);
+                    list-style: none;
+                    margin: 1em 0 0;
+                    padding: 0;
+
+                    i {
+                        float: left;
+                        height: 35px;
+                        margin: 0 0 12px;
+                        padding: 0;
+                        width: 35px;
+                    }
+                    > div {
+                        font-size: .875rem;
+                        line-height: 1.25;
+                        margin: 0 0 0 51px;
+                        padding: 0;
+                    }
+                    > div h2 {
+                        border-bottom: none;
+                        font-weight: var(--700);
+                        line-height: 1px;
+                        margin: 0;
+                        padding: 0;
+                        text-align: left;
+                    }
+                    > div h2 a {
+                        color: @eia-dark-blue;
+                        font-size: .984375rem;
+                        font-weight: var(--700);
+                        line-height: 1.2;
+                        margin: 0 0 10px;
+                        text-decoration: none;
+                    }
+                    > div h2 a:hover {
+                        text-decoration: underline;
+                    }
+                    > div span.tag-list a {
+                        color: @eia-508-link-color;
+                    }
+                    > div span.tag-list a.capsule {
+                        display: inline-block;
+                        margin: 0 3px 0 0;
+                        text-decoration: none;
+                    }
+                    > div span.tag-list a.capsule:hover {
+                        text-decoration: underline;
+                    }
+                    > div span.tag-list a.capsule:after {
+                        color: var(--eia-508-dark-grey);
+                        content: ",";
+                    }
+                    > div span.tag-list a.capsule:last-child:after {
+                        content: "";
+                    }
+                    > div span.tag-list a.show-more-tags {
+                        background-color: @eia-blue-module-background;
+                        font-weight: var(--700);
+                        margin: 0 0 0 6px;
+                        padding: 0 4px;
+                        text-decoration: none;
+                    }
+                    > div span.tag-list .more-tags,
+                    > div span.tag-list.show-more a.show-more-tags {
+                        display: none;
+                    }
+                    > div span.tag-list.show-more .more-tags {
+                        display: inline;
+                    }
+                    &.foot {
+                        font-weight: var(--700);
+                        margin: 1em 0;
+                        padding: 0;
+                    }
+                    &.foot a {
+                        color: @eia-508-link-color;
+                        display: block;
+                        font-size: .8125rem;
+                        text-decoration: none;
+                    }
+                    &.foot a:hover {
+                        text-decoration: underline;
+                    }
+                    &.foot a:after {
+                        content: "\00a0\203A";
+                    }
+                }
+            }
+        }
+    }
+}
+@media @{tablet} {
+    .overview .analysis-projections {
+        margin-bottom: 2em;
+    }
+}
+@media @{tablet-landscape} {
+    .overview {
+        .analysis-projections {
+            ul {
+                li {
+                    margin: 9px 0 0;
+
+                    > div {
+                        font-size: .875rem;
+                        margin: 0 0 0 55px;
+                    }
+                    > div h2 a {
+                        font-size: .9375rem;
+                        margin: 0 0 2px;
+                    }
+                    &.foot a {
+                        font-size: .875rem;
+                        margin: 8px 0 0;
+                    }
+                }
+            }
+        }
+    }
+}
+@media @{laptop} {
+    .overview .analysis-projections {
+        margin-bottom: 1em;
+    }
+}

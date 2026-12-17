@@ -27,6 +27,11 @@ class RunAfterCompile {
 //use: ['css-loader?url=false', {loader: 'less-loader'}]
 //}
 
+let cssConfig = {
+	test: /\.css$/i,
+	use: ['css-loader', { loader: 'less-loader' }]
+}
+
 let pages = fse.readdirSync('./app').filter(function (file) {
 	return file.endsWith('.html')
 }).map(function (page) {
@@ -45,10 +50,7 @@ let config = {
 				test: /\.less$/,
 				loader: "less-loader" // compiles Less to CSS
 			},
-			{
-				test: /\.css$/i,
-				use: ["css-loader", { loader: "less-loader" }]
-			},
+			cssConfig,
 		]
 	}
 }

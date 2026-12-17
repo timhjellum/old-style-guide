@@ -2,11 +2,7 @@
     width: 17em;
     padding: 0.2em 0.2em 0;
     background-color: white;
-    //.font;
-    //z-index: 2;
-    //position: absolute;
     border: 1px solid #d3d3d3;
-    //border-top: 2px solid @eia-blue;
     box-shadow: 6px 6px 10px -2px rgba(0, 0, 0, 0.4);
 
     .ui-datepicker-header {
@@ -57,11 +53,8 @@
         margin: 0 2.3em;
         line-height: 1.8em;
         text-align: center;
-        margin: 0 2.3em;
-        line-height: 1.8em;
-        text-align: center;
         color: @eia-white;
-        .bold;
+        .bold();
 
         select {
             float: left;
@@ -135,8 +128,6 @@
     }
 
     .ui-corner-all {
-        //-moz-border-radius: 4px;
-        //-webkit-border-radius: 4px;
         -moz-border-radius: 0;
         -webkit-border-radius: 0;
     }
@@ -146,7 +137,7 @@
 
         a {
             color: @eia-white;
-            .bold;
+            .bold();
         }
     }
 
@@ -213,7 +204,6 @@
     .ui-datepicker-next {
         .ui-icon {
             &:before {
-                //.controls-icon(20px, 20px);
                 .arrow-button(@fill-color: @eia-white);
             }
         }
@@ -231,7 +221,6 @@
 
                 -ms-transform: rotate(180deg);
                 transform: rotate(180deg);
-                //filter: progid: DXImageTransform.Microsoft.Matrix(M11=-1, M12=0, M21=0, M22=-1, DX=0, DY=0, SizingMethod='auto expand');
             }
         }
     }

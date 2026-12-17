@@ -1,11 +1,8 @@
 @import './less/base/imports';
 
-
 html {
     scrollbar-gutter: stable;
 }
-
-
 
 ul.icon-list li.ico.faq:before,
 ul.icon-list li.ico.radio:before {
@@ -20,7 +17,6 @@ ul.icon-list li.ico.faq:before {
     width: 40px;
     height: 40px;
     margin: 0 12px 0 0;
-
 }
 
 .secondary ul li.ico {
@@ -31,23 +27,16 @@ ul.icon-list li.ico.faq:before {
 .ico.printer:before {
     margin-bottom: -5px;
     margin-right: .6em;
-
 }
-
-
-
 
 li a,
 p a {
     line-height: 1.2;
 }
 
-
-
 .secondary ul li a {
     line-height: 1.2;
 }
-
 
 @media (min-width: 801px) {
     .screen-navigation .secondary.navigation>ul>li {
@@ -68,79 +57,10 @@ p a {
         width: 14.666%
     }
 }
-
-/*
-@media (min-width:1025px) {
-    margin-bottom: 2em;
-
-    >div {
-        margin-bottom: 0
-    }
-}
-
-.carousel.energy-outlook,
-.carousel.home,
-.carousel.multi {
-    opacity: 0
-}
-
-*/
-
-
-/*
-@import './less/base/vars';
-@import './less/base/mixins';
-@import './less/base/accessibility';
-*/
 @import './less/modules/pre-code-highlight';
-/*
-@import './less/base/base';
-*/
 @import './less/modules/images';
-/*
-@import './less/base/fonts';
-@import './less/base/icons-vars';
-@import './less/base/icons-mixins';
-@import './less/base/icons';
-@import './less/base/icons-list';
-@import './less/base/icons-file-type';
-@import './less/base/icons-social';
-@import './less/base/icons-header';
-@import './less/base/icons-logos';
-@import './less/base/icons-weekly';
-@import './less/base/icons-opendata';
-*/
 @import './less/theme/tables/table-icons';
-
-/*
-@import './less/base/forms';
-@import './less/base/tables';
-@import './less/base/spacing';
-
-@import './less/header-footer/footer';
-@import './less/header-footer/search-panel';
-@import './less/header-footer/social-sticker';
-@import './less/header-footer/mega-menu';
- */
-/*
-@layer header-footer {
-*/
 @import './less/header-footer/imports';
-/*
-}
-@import './less/header-footer/header';
-@import './less/header-footer/header-menu--mega-menu';
-*/
-
-
-/*
-@import './less/layouts/global';
-@import './less/layouts/full-page';
-@import './less/layouts/reordering';
-@import './less/layouts/responsive';
-@import './less/layouts/flex';
-@import './less/layouts/grid';
-*/
 @import './less/layouts/imports';
 
 @import './less/modules/banners';
@@ -179,9 +99,6 @@ p a {
 @import './less/theme/email';
 @import './less/theme/glossary';
 @import './less/theme/forms';
-/*
-@import './less/theme/natural-gas';
-*/
 @import './less/theme/rss';
 @import './less/theme/steps';
 @import './less/theme/update';
@@ -194,10 +111,6 @@ p a {
 @import './less/theme/accordions/all-open';
 
 @import './less/theme/tabs/tabs';
-/*
-@import './less/theme/basic-table'; 
-@import './less/theme/tables/imports.css';
-*/
 @import './less/theme/tables/basic-table';
 @import './less/theme/tables/caption';
 @import './less/theme/tables/petroleum-new-navigation';

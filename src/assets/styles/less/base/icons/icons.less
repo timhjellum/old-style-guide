@@ -1,4 +1,3 @@
-// Hide the overflow in IE.
 svg:not(:root) {
     overflow: hidden;
 }
@@ -23,8 +22,6 @@ svg:not(:root) {
         .controls-icon();
     }
 }
-
-// up / down arrows on: https://wwwdev.eia.gov/petroleum/gasdiesel/index.php
 .value_down {
     &:before {
         .icon-down-arrow(@fill-color: @eia-green);
@@ -49,14 +46,12 @@ svg:not(:root) {
 
 .fancybox-item {
     &.fancybox-close {
-
         text-indent: -9999px;
         line-height: 0;
         .icon-cancel();
         .controls-icon(40px, 40px);
 
         &>span {
-
             text-indent: -9999px;
             line-height: 0;
             margin: 0;
@@ -64,13 +59,11 @@ svg:not(:root) {
     }
 }
 
-
-
 .ico {
     span {
         margin-left: 3px;
         margin-right: 3px;
-        font-size: var(--sm); // 12 pixels // 12 pixels
+        font-size: var(--sm);
         color: @eia-508-link-color;
 
         &:hover {
@@ -98,34 +91,23 @@ svg:not(:root) {
             .controls-icon();
         }
     }
-
-    /*-search submit -------------------------- */
     &.search-submit {
         &:before {
             .controls-icon();
             .search-submit();
         }
     }
-
-    /*-Close Icon --------------------------*/
     &.close {
-
         text-indent: -9999px;
         line-height: 0;
-        //&:before {
         .icon-cancel();
         .controls-icon();
-
-        //}
         &>span {
-
             text-indent: -9999px;
             line-height: 0;
             margin: 0;
         }
     }
-
-    /*-general Icon --------------------------*/
     &.analysis {
         span {
             position: absolute;
@@ -719,12 +701,6 @@ svg:not(:root) {
     }
 
     &.collapse {
-
-        //span {
-        //position:absolute;
-        //left:-10000px;
-        //top:auto;
-        //}
         &:before {
             .controls-icon(20px, 20px);
             .icon-collapse();
@@ -861,14 +837,11 @@ svg:not(:root) {
         margin: 0;
 
         &>span {
-
             text-indent: -9999px;
             line-height: 0;
             margin: 0;
         }
     }
-
-    // accordion + / -
     &.expand-plus {
         &:before {
             .controls-icon(12px, 12px);
@@ -877,7 +850,6 @@ svg:not(:root) {
         }
 
         span {
-            // this hides the textual labels of the icons on tables.
             position: absolute;
             left: -10000px;
             top: auto;
@@ -894,7 +866,6 @@ svg:not(:root) {
         }
 
         span {
-            // this hides the textual labels of the icons on tables.
             position: absolute;
             left: -10000px;
             top: auto;
@@ -945,9 +916,7 @@ a {
         &.ico {
             &.info {
                 &:before {
-                    //					.icon-info();
-                    //					.controls-icon(20px, 20px);
-                    display: inline-block; // required until this icon code is removed from http://www.eia.gov/dashboard/newengland/overview
+                    display: inline-block;
                     margin: 0 6px 0 0;
                 }
             }
@@ -973,7 +942,7 @@ a {
 div {
     &.ico {
         padding-left: 6px;
-        min-height: 15px; // same as icon
+        min-height: 15px;
         padding-top: 6px;
     }
 }
@@ -987,18 +956,16 @@ p {
     }
 }
 
-
-
 .external-link {
     &:before {
-        .icon-external-link;
+        .icon-external-link();
         .controls-icon();
     }
 }
 
 .tour {
     &:before {
-        .icon-tour;
+        .icon-tour();
         .controls-icon();
     }
 }
@@ -1075,99 +1042,23 @@ p {
             .controls-icon();
         }
     }
-
-    //}
-    //.rss-feeds {
-    //	.ico {
     &.rss-icon-format {
         &:before {
             .icon-rss-complex(@fill-color: @eia-orange, @fill-color-lt: @eia-orange);
             .controls-icon(15px, 16px);
             display: inline-block;
             margin: 0 0 -4px 0;
-            //height: 40px;
-            //width: 40px;
-            //margin: -5px 12px 0 0;
-            //position: relative;
         }
 
         span {
             position: unset;
             margin-left: 3px;
             margin-right: 3px;
-            //font-family: Arial, Helvetica, sans-serif;
-            //font-weight: @regular; // 400
-            //color: #333;
-            font-size: var(--sm); // 12 pixels
+            font-size: var(--sm);
             color: @eia-508-link-color;
         }
     }
 }
-
-//}
-
-/*
-				&.email-complex-icon {
-					&:before {
-						.icon-email-complex;
-						//.nav-bar-icon();
-						//display: inline-block;
-						float: left;
-						margin: -9px 12px 0 -9px;
-						border-width: 0;
-						border-color: transparent;
-						border-style: none;
-							border-radius: 0;
-							//background-size: auto; // 68%;
-					}
-				}
-				&.email-simple {
-					&:before {
-						.icon-email-simple;
-						.nav-bar-icon();
-						//display: inline-block;
-						float: left;
-						margin: -9px 12px 0 -9px;
-						border-width: 0;
-						border-color: transparent;
-						border-style: none;
-							border-radius: 0;
-							//background-size: auto; // 68%;
-					}
-				}
-				&.rss-icon-format {
-					&:before {
-						.icon-rss-complex(@fill-color: @eia-orange, @fill-color-lt: @eia-orange);
-						.controls-icon(15px, 16px);
-						float: left;
-						background-size: 100%;
-						height: 40px;
-						width: 40px;
-						margin: -5px 12px 0 0;
-						position: relative;
-					}
-				}
-	&.rss-complex-icon {
-		&:before {
-			.icon-rss-complex(@fill-color: @eia-orange, @fill-color-lt: @eia-orange);
-			.nav-bar-icon();
-			//display: inline-block;
-			float: left;
-			margin: -9px 12px 0 -9px;
-			border-width: 0;
-			border-color: transparent;
-			border-style: none;
-				border-radius: 0;
-				background-size: 60%;
-		}
-	}
-	*/
-
-
-
-
-
-/*-search icon (magnifying glass) -------------------------- */
 &.search-icon {
     &:before {
         .controls-icon(20px, 20px);
@@ -1198,10 +1089,8 @@ a[href^="https:"] {
             .icon-external-link(@fill-color: #fff);
             .controls-icon(10px, 10px);
             content: " ";
-            display: block;
             margin: 0 0 0 4px;
             display: inline-block;
-
         }
     }
 }
@@ -1219,17 +1108,6 @@ a[href*="eia.gov"],
         background: none;
     }
 }
-
-/*
-.logomark-mono(full, @color) {
-@top-swoosh: @eia-yellow-mono;
-@middle-swoosh: @eia-green-mono;
-@bottom-swoosh: @eia-blue-mono;
-@logo-text-color: @color;
-}
-*/
-
-// ---Up and Down arrows for use in data highlights and elsewhere on the website---
 .icon-down-arrow(@fill-color: @eia-purple) {
     @icon-filter-svg: ~'<svg id="icon-down-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="1 4.2 5 11 9 4.2 6.6 4.2 6.6 1 3.4 1 3.4 4.2 1 4.2" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -1241,8 +1119,6 @@ a[href*="eia.gov"],
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-//---Right arrow for use in footer and similar---
 .icon-right-arrow-head(@fill-color: tint(@eia-black, 60%)) {
     @icon-filter-svg: ~'<svg id="icon-right-arrow-head" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 14"><path id="path" d="M1,13L7,7,1,1V13Z" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -1250,34 +1126,16 @@ a[href*="eia.gov"],
 }
 
 @icon-image-tint: 60%;
-
-/*
-.icon-tour(@fill-color: @eia-blue) {
-@icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-tour"><path d="M7,.5A6.5,6.5,0,1,0,13.5,7,6.5,6.5,0,0,0,7,.5Zm.52,11.67L7,11l-.52,1.2A5.2,5.2,0,0,1,1.83,7.52L3,7l-1.2-.52A5.2,5.2,0,0,1,6.48,1.83L7,3l.52-1.2a5.2,5.2,0,0,1,4.65,4.65L11,7l1.2.52A5.2,5.2,0,0,1,7.52,12.17Z" fill="@{fill-color}"/><path d="M10.17,3.83,7.07,5.56H7A1.45,1.45,0,0,0,5.55,7s0,0,0,.07l-1.73,3.1,3.1-1.73H7A1.45,1.45,0,0,0,8.45,7s0,0,0-.07ZM7,7.64A.64.64,0,1,1,7.64,7,.64.64,0,0,1,7,7.64Z" fill="@{fill-color}"/></g></svg>';
-.inline-svg-code(@icon-filter-svg);
-background:  @-inline-svg-url @-bg-defaults;
-}
-*/
 .icon-tour(@fill-color: @eia-blue) {
     @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-tour"><path d="M7,.5A6.5,6.5,0,1,0,13.5,7,6.5,6.5,0,0,0,7,.5Zm.52,11.67L7,11l-.52,1.2A5.2,5.2,0,0,1,1.83,7.52L3,7l-1.2-.52A5.2,5.2,0,0,1,6.48,1.83L7,3l.52-1.2a5.2,5.2,0,0,1,4.65,4.65L11,7l1.2.52A5.2,5.2,0,0,1,7.52,12.17Z" fill="@{fill-color}"/><path d="M10.17,3.83,7.07,5.56H7A1.45,1.45,0,0,0,5.55,7s0,0,0,.07l-1.73,3.1,3.1-1.73H7A1.45,1.45,0,0,0,8.45,7s0,0,0-.07ZM7,7.64A.64.64,0,1,1,7.64,7,.64.64,0,0,1,7,7.64Z" fill="@{fill-color}"/></g></svg>';
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-/*
-.icon-info(@fill-color: @eia-blue) {
-	@icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-info"><circle cx="7" cy="7" r="6" fill="none" stroke="@{fill-color}" stroke-miterlimit="10"/><path d="M8.17,6V9.3a1,1,0,0,0,.12.56A.85.85,0,0,0,8.9,10v.57H5.61V10h.12c.31,0,.5,0,.58-.16a.93.93,0,0,0,.12-.55V7.7a1,1,0,0,0-.12-.56C6.23,7,6,7,5.73,7H5.61V6.42ZM6.36,4.14a.93.93,0,0,1,.28-.68.94.94,0,0,1,.68-.29A.91.91,0,0,1,8,3.46a.91.91,0,0,1,.28.68A.94.94,0,0,1,8,4.83a.94.94,0,0,1-1.37,0A1,1,0,0,1,6.36,4.14Z" fill="@{fill-color}"/></g></svg>';
-	.inline-svg-code(@icon-filter-svg);
-	background: @-inline-svg-url @-bg-defaults;
-}
-*/
 .icon-info(@fill-color: @eia-blue) {
     @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-info"><circle cx="7" cy="7" r="6" fill="none" stroke="@{fill-color}" stroke-miterlimit="10"/><path d="M8.17,6V9.3a1,1,0,0,0,.12.56A.85.85,0,0,0,8.9,10v.57H5.61V10h.12c.31,0,.5,0,.58-.16a.93.93,0,0,0,.12-.55V7.7a1,1,0,0,0-.12-.56C6.23,7,6,7,5.73,7H5.61V6.42ZM6.36,4.14a.93.93,0,0,1,.28-.68.94.94,0,0,1,.68-.29A.91.91,0,0,1,8,3.46a.91.91,0,0,1,.28.68A.94.94,0,0,1,8,4.83a.94.94,0,0,1-1.37,0A1,1,0,0,1,6.36,4.14Z" fill="@{fill-color}"/></g></svg>';
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-/*---External link icon--*/
 .icon-external-link(@fill-color: @eia-blue) {
     @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13.92 13.92"><polygon points="10 12.92 0.92 12.92 0.92 3.84 5.46 3.84 5.46 5.12 2.2 5.12 2.2 11.63 8.71 11.63 8.71 8.38 10 8.38 10 12.92" fill="@{fill-color}"/><polygon points="12.92 6.44 12.92 0.92 7.39 0.92 9.7 3.22 5 7.92 5.91 8.83 10.61 4.13 12.92 6.44" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -1295,37 +1153,16 @@ background:  @-inline-svg-url @-bg-defaults;
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// ---Up and Down arrows for use in data highlights and elsewhere on the website---
-/*
-.icon-down-arrow(@fill-color: @eia-green) {
-	@icon-filter-svg: ~'<svg id="icon-down-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="1 4.2 5 11 9 4.2 6.6 4.2 6.6 1 3.4 1 3.4 4.2 1 4.2" fill="@{fill-color}"/></svg>';
-	.inline-svg-code(@icon-filter-svg);
-	background: @-inline-svg-url @-bg-defaults;
-}
-.icon-up-arrow(@fill-color: @eia-purple) {
-	@icon-filter-svg: ~'<svg id="icon-up-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="9 7.8 5 1 1 7.8 3.4 7.8 3.4 11 6.6 11 6.6 7.8 9 7.8" fill="@{fill-color}"/></svg>';
-	.inline-svg-code(@icon-filter-svg);
-	background: @-inline-svg-url @-bg-defaults;
-}
-*/
-//---Right arrow for use in footer and similar---
 .icon-right-arrow-head(@fill-color: tint(@eia-black, 60%)) {
     @icon-filter-svg: ~'<svg id="icon-right-arrow-head" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 14"><path id="path" d="M1,13L7,7,1,1V13Z" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-/*---External link icon--*/
 .icon-external-link(@fill-color: @eia-blue) {
     @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13.92 13.92"><polygon points="10 12.92 0.92 12.92 0.92 3.84 5.46 3.84 5.46 5.12 2.2 5.12 2.2 11.63 8.71 11.63 8.71 8.38 10 8.38 10 12.92" fill="@{fill-color}"/><polygon points="12.92 6.44 12.92 0.92 7.39 0.92 9.7 3.22 5 7.92 5.91 8.83 10.61 4.13 12.92 6.44" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// -Submit search icon ----------------*/
-
-
 
 .arrow-button(@fill-color: @eia-blue) {
     @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 18 18"><g id="icon-submit-arrow"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="@{fill-color}"/><g opacity="0.5"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="@{fill-color}"/></g></g></svg>';
@@ -1340,8 +1177,6 @@ background:  @-inline-svg-url @-bg-defaults;
     background-repeat: no-repeat;
     background-position: center center;
 }
-
-
 
 .icon-column-chart(@fill-color: shade(white, 30.2%)) {
     @icon-filter-svg: ~'<svg id="icon-column-chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 25"><g id="column-chart-path"><path id="Path_2453" data-name="Path 2453" d="M35.1,23.2H0.9" fill="none" stroke="@{fill-color}" stroke-miterlimit="10" stroke-width="2"/><rect id="Rectangle_414" data-name="Rectangle 414" x="4.7" y="13.9" width="5.2" height="9.9" fill="@{fill-color}"/><rect id="Rectangle_415" data-name="Rectangle 415" x="15.5" y="6.2" width="5.2" height="17.54" fill="@{fill-color}"/><rect id="Rectangle_416" data-name="Rectangle 416" x="26.2" y="0.8" width="5.2" height="23" fill="@{fill-color}"/></g></svg>';
@@ -1386,9 +1221,6 @@ background:  @-inline-svg-url @-bg-defaults;
 .icon-filter(@fill-color: shade(white, 30.2%)) {
     @icon-filter-svg: ~'<svg id="icon-filter" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 31"><path id="filter-path" d="M28.5,1.7H0.5L11.2,14.3v15h6.6v-15Z" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url;
-    background-repeat: no-repeat;
-    background-position: center center;
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url;
     background-repeat: no-repeat;
@@ -1410,8 +1242,6 @@ background:  @-inline-svg-url @-bg-defaults;
     background-repeat: no-repeat;
     background-position: center center;
 }
-
-// .icon-grid-line(@fill-color: @port-blue, @fill-opacity: 0.5) {
 .icon-grid-line(@fill-color: @eia-blue, @fill-opacity: 1) {
     @icon-filter-svg: ~'<svg id="icon-grid-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><g id="grid-line-path"><rect x="1" y="0.3" width="20" height="15.33" rx="3" ry="3" fill="@{fill-color}" opacity="@{fill-opacity}"/><polyline points="18.5 12.9 10.9 12.9 3.6 12.9 3.5 12.9 3.5 3.1" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.75"/><polyline points="17 3.3 12.5 9.3 9.2 5.3 5.7 10.5" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="1.5"/></g></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -1603,8 +1433,6 @@ background:  @-inline-svg-url @-bg-defaults;
     background-repeat: no-repeat;
     background-position: center center;
 }
-
-
 
 .icon-slide(@fill-color: @eia-blue) {
     @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><g style="isolation:isolate"><g id="icon-slide"><g id="slide-path"><polygon points="0.6 6.3 0.6 16.6 11.4 16.6 11.4 6.3 6 1.4 0.6 6.3" fill="@{fill-color}"/><rect x="3.1" y="12" width="5.7" height="0.9" opacity="0.2" style="mix-blend-mode:darken"/><rect x="3.1" y="12.9" width="5.7" height="0.9" fill="#ffffff" opacity="0.4" style="mix-blend-mode:lighten"/><rect x="3.9" y="9.3" width="1.6" height="0.9" opacity="0.2" style="mix-blend-mode:darken"/><rect x="3.9" y="10.2" width="1.6" height="0.9" fill="#ffffff" opacity="0.4" style="mix-blend-mode:lighten"/><rect x="6.3" y="9.3" width="1.6" height="0.9" opacity="0.2" style="mix-blend-mode:darken"/><rect x="6.3" y="10.2" width="1.6" height="0.9" fill="#ffffff" opacity="0.4" style="mix-blend-mode:lighten"/></g></g></g></svg>';
@@ -1809,8 +1637,6 @@ background:  @-inline-svg-url @-bg-defaults;
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// moved from header
 .icon-cancel(@fill-color: @eia-blue, @fill-opacity: 1) {
     @icon-filter-svg: ~'<svg id="icon-cancel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="cancel-path"><circle cx="18" cy="18" r="16.5" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="25.8 22.7 21.1 18 25.8 13.3 22.7 10.2 18 14.9 13.3 10.2 10.2 13.3 14.9 18 10.2 22.7 13.3 25.8 18 21.1 22.7 25.8 25.8 22.7" fill="#ffffff"/></g></svg>';
     .inline-svg-code(@icon-filter-svg);

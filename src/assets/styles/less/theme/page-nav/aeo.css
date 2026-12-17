@@ -1,9 +1,9 @@
-@import '../../base/_vars';
-@import '../../base/_mixins';
+@import '../../base/vars';
+@import '../../base/mixins';
 
-@import "../../base/icons-vars";
-@import "../../base/icons-mixins";
-@import "../../base/icons";
-@import "../../base/icons-header";
-/* @import "../../outlooks/aeo-page-nav"; */
+@import "../../base/icons/icons-vars";
+@import "../../base/icons/icons-mixins";
+@import "../../base/icons/icons";
+@import (reference) "../../base/icons/icons-logos";
+@import "../../base/icons/icons-header";
 @import "./shared";

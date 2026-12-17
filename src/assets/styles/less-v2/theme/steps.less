@@ -1,0 +1,39 @@
+div.indent {
+    margin-left: 35px;
+}
+h2+p.steps,
+h3+p.steps {
+    padding-top: 12px;
+}
+.step {
+    border: 1px solid @eia-dark-blue;
+    border-radius: 26px;
+    color: @eia-dark-blue;
+    display: inline-block;
+    font-size: var(--lrg);
+    font-weight: var(--700);
+    height: 26px;
+    line-height: 1.8;
+    margin-right: 6px;
+    text-align: center;
+    width: 26px;
+}
+p {
+    &.steps {
+        min-height: 40px;
+        padding-left: 40px;
+        position: relative;
+    }
+    &.steps .step {
+        left: 0;
+        position: absolute;
+    }
+}
+h2.steps,
+h3.steps,
+h4.steps {
+    padding-left: 40px;
+}
+ul.steps {
+    padding-left: 60px;
+}

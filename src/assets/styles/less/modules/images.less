@@ -1,43 +1,15 @@
-/**
-* Remove the border on images inside links in IE 10-.
-
-
-img {
-    border-style: none;
-    max-width: 100%;
-    border: 0;
-    display: block;
-}
-*/
-
 .svg-container,
 .image-container {
     text-align: center;
     width: 100%;
     margin: 0 auto;
     display: inline-block;
-
-    /*
-	& + p,
-	& + ul,
-	& + ol,
-	& + div {
-		padding-bottom: 1em; 
-	}
-	& + a {
-		padding-bottom: 1em;
-		display: inline-block;
-	}
-	*/
     a {
         width: 100%;
         display: inline-block;
-        border-bottom: none;
-        border-image: none;
         border: 2px solid transparent;
 
         &:hover {
-            border-image: none;
             border: 2px solid transparent;
         }
 
@@ -58,7 +30,6 @@ img {
     }
 
     svg {
-        margin: 0 auto;
         -webkit-box-flex: 0;
         -webkit-flex: 0 0 100%;
         -ms-flex: 0 0 100%;
@@ -72,7 +43,6 @@ img {
 }
 
 .responsive {
-    margin: 0 auto;
     -webkit-box-flex: 0;
     -webkit-flex: 0 0 100%;
     -ms-flex: 0 0 100%;
@@ -85,8 +55,7 @@ img {
 
     &.frame {
         padding: 4px;
-        border: 1px solid @eia-divider-color;
-        //float: left;
+        border: 1px solid var(--eia-divider-color);
         margin: 0px 18px 10px 0px;
     }
 }

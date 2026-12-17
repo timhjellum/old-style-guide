@@ -11,7 +11,7 @@
         .logo {
             &:before {
                 .controls-icon(50px, 40px);
-                .icon-eia-logomark;
+                .icon-eia-logomark();
             }
         }
 
@@ -25,7 +25,6 @@
 
 .mega-menu {
     .ico-menu {
-
         &.facebook,
         &.twitter,
         &.youtube,
@@ -42,7 +41,6 @@
             font-size: 0;
             text-indent: -9999px;
         }
-
     }
 }
 
@@ -80,7 +78,6 @@ header {
     &.twitter {
         &:before {
             .controls-icon(39px, 42px);
-
         }
     }
 }
@@ -90,7 +87,7 @@ header {
         .logo {
             &:before {
                 .controls-icon(302px, 101px);
-                .icon-logo;
+                .icon-logo();
             }
         }
     }
@@ -100,7 +97,7 @@ header {
             .logo {
                 &:before {
                     .controls-icon(50px, 40px);
-                    .icon-eia-logomark;
+                    .icon-eia-logomark();
                 }
             }
         }
@@ -111,7 +108,7 @@ header {
             .logo {
                 &:before {
                     .controls-icon(50px, 40px);
-                    .icon-eia-logomark;
+                    .icon-eia-logomark();
                 }
             }
         }
@@ -135,7 +132,6 @@ header {
         .shrink {
             .primary-navigation {
                 .logo {
-
                     &:before {
                         .controls-icon(50px, 50px);
                     }
@@ -151,94 +147,72 @@ header {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .ico {
     &.natural-gas-icon {
         &:before {
             .icon-natural-gas(@fill-color: @eia-black);
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.electricity-icon {
         &:before {
             .icon-electricity(@fill-color: @eia-black);
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.nuclear-icon {
         &:before {
             .icon-nuclear(@fill-color: @eia-black);
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.consumption-icon {
         &:before {
             .icon-consumption(@fill-color: @eia-black);
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.analysis-projections-icon {
         &:before {
             .icon-analysis-projections(@fill-color: @eia-black, @fill-color-lt: fade(@eia-black, 40%));
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.petroleum-icon {
         &:before {
             .icon-petroleum(@fill-color: @eia-black);
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.coal-icon {
         &:before {
             .icon-coal(@fill-color: @eia-black, @fill-color-lt: fade(@eia-black, 40%));
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.renewable-icon {
         &:before {
             .icon-renewable(@fill-color: @eia-black);
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 
     &.total-energy-icon {
         &:before {
             .icon-total-energy(@fill-color: @eia-black, @fill-color-lt: fade(@eia-black, 40%));
-            .homepage-icon;
+            .homepage-icon();
         }
     }
 }
 
 .ico-menu {
-
     &.facebook,
     &.twitter,
     &.youtube,
@@ -257,27 +231,24 @@ header {
     }
 }
 
-
-
-
 .ico-menu {
     &.analysis-projections-icon {
         &:before {
-            .icon-analysis-projections;
+            .icon-analysis-projections();
             .nav-bar-icon();
         }
     }
 
     &.markets-finance-icon {
         &:before {
-            .icon-markets-finance;
+            .icon-markets-finance();
             .nav-bar-icon();
         }
     }
 
     &.disruptions-icon {
         &:before {
-            .icon-disruptions;
+            .icon-disruptions();
             .nav-bar-icon();
             background-size: 88%;
         }
@@ -285,69 +256,65 @@ header {
 
     &.environment-icon {
         &:before {
-            .icon-environment;
+            .icon-environment();
             .nav-bar-icon();
         }
     }
-
-    /*-Sources & Uses Icons --------------*/
     &.petroleum-icon {
         &:before {
-            .icon-petroleum;
+            .icon-petroleum();
             .nav-bar-icon();
         }
     }
 
     &.natural-gas-icon {
         &:before {
-            .icon-natural-gas;
+            .icon-natural-gas();
             .nav-bar-icon();
         }
     }
 
     &.electricity-icon {
         &:before {
-            .icon-electricity;
+            .icon-electricity();
             .nav-bar-icon();
         }
     }
 
     &.consumption-icon {
         &:before {
-            .icon-consumption;
+            .icon-consumption();
             .nav-bar-icon();
         }
     }
 
     &.coal-icon {
         &:before {
-            .icon-coal;
+            .icon-coal();
             .nav-bar-icon();
         }
     }
 
     &.nuclear-icon {
         &:before {
-            .icon-nuclear;
+            .icon-nuclear();
             .nav-bar-icon();
         }
     }
 
     &.renewable-icon {
         &:before {
-            .icon-renewable;
+            .icon-renewable();
             .nav-bar-icon();
         }
     }
 
     &.total-energy-icon {
         &:before {
-            .icon-total-energy;
+            .icon-total-energy();
             .nav-bar-icon();
         }
     }
-
-    /*-News Icons -------------------------------*/
     &.featured-reports-icon {
         &:before {
             .icon-featured-reports();
@@ -357,181 +324,164 @@ header {
 
     &.press-room-icon {
         &:before {
-            .icon-press-room;
+            .icon-press-room();
             .nav-bar-icon();
         }
     }
 
     &.whats-new-icon {
         &:before {
-            .icon-whats-new;
+            .icon-whats-new();
             .nav-bar-icon();
         }
     }
 
     &.upcoming-icon {
         &:before {
-            .icon-upcoming;
+            .icon-upcoming();
             .nav-bar-icon();
         }
     }
-
-    /*-Tools Icons ----------------------------*/
     &.eia-glossary-icon {
         &:before {
-            .icon-glossary;
+            .icon-glossary();
             .nav-bar-icon();
         }
     }
 
     &.data-tools-model-icon {
         &:before {
-            .icon-data-tools-model;
+            .icon-data-tools-model();
             .nav-bar-icon();
         }
     }
 
     &.open-data-icon {
         &:before {
-            .icon-open-data;
+            .icon-open-data();
             .nav-bar-icon();
         }
     }
 
     &.beta-icon {
         &:before {
-            .icon-beta;
+            .icon-beta();
             .nav-bar-icon();
         }
     }
 
     &.open-source-code-icon {
-        //&:before {
-        //    .icon-open-data;
-        //    .nav-bar-icon();
-        //}
-
-
         &:before {
-            .icon-open-source-code;
+            .icon-open-source-code();
             .nav-bar-icon();
             background-position-y: 2px;
         }
-
     }
 
     &.follow-us-icon {
         &:before {
-            .icon-follow-us;
+            .icon-follow-us();
             .nav-bar-icon();
         }
     }
 
     &.reports-icon {
         &:before {
-            .icon-reports;
+            .icon-reports();
             .nav-bar-icon();
         }
     }
 
     &.survey-forms-icon {
         &:before {
-            .icon-survey-forms;
+            .icon-survey-forms();
             .nav-bar-icon();
         }
     }
 
     &.email-complex-icon {
         &:before {
-            .icon-email-complex;
+            .icon-email-complex();
             .nav-bar-icon();
         }
     }
 
     &.email-simple {
         &:before {
-            .icon-email-simple;
+            .icon-email-simple();
             .nav-bar-icon();
         }
     }
 
     &.rss-complex-icon {
         &:before {
-            .icon-rss-complex;
+            .icon-rss-complex();
             .nav-bar-icon();
         }
     }
-
-    /*-Learn About Energy Icons -----------------*/
     &.today-in-energy-icon {
         &:before {
-            .icon-today-in-energy;
+            .icon-today-in-energy();
             .nav-bar-icon();
         }
     }
 
     &.energy-explained-icon {
         &:before {
-            .icon-energy-explained;
+            .icon-energy-explained();
             .nav-bar-icon();
         }
     }
 
     &.energy-in-brief-icon {
         &:before {
-            .icon-energy-in-brief;
+            .icon-energy-in-brief();
             .nav-bar-icon();
         }
     }
 
     &.faq-icon {
         &:before {
-            .icon-faq;
+            .icon-faq();
             .nav-bar-icon();
         }
     }
 
     &.teachers-icon {
         &:before {
-            .icon-teachers;
+            .icon-teachers();
             .nav-bar-icon();
         }
     }
-
-    /*-Geography Icons ------------------------*/
     &.states-icon {
         &:before {
-            .icon-states;
+            .icon-states();
             .nav-bar-icon();
         }
     }
 
     &.maps-icon {
         &:before {
-            .icon-maps;
+            .icon-maps();
             .nav-bar-icon();
         }
     }
 
     &.international-icon {
         &:before {
-            .icon-international;
+            .icon-international();
             .nav-bar-icon();
         }
     }
-
-    /*-A-Z Icon --------------------------*/
     &.a-z-index-icon {
         &:before {
-            .icon-a-z-index;
+            .icon-a-z-index();
             .nav-bar-icon();
         }
     }
-
-    /*-Regional Icon --------------------------*/
     &.regional-icon {
         &:before {
-            .icon-regional;
+            .icon-regional();
             .nav-bar-icon();
         }
     }
@@ -562,7 +512,7 @@ ul {
 
                 &.calendar {
                     &:before {
-                        .icon-upcoming;
+                        .icon-upcoming();
                     }
                 }
 
@@ -574,7 +524,7 @@ ul {
 
                 &.faq {
                     &:before {
-                        .icon-faq;
+                        .icon-faq();
                     }
                 }
             }
@@ -584,7 +534,6 @@ ul {
 
 button {
     &.search-submit {
-        //font-size: 0;
         text-indent: -9999px;
         background-color: transparent;
         border: none;
@@ -600,9 +549,6 @@ button {
         display: none;
     }
 }
-
-
-// -Topics Icons ---------------------------*/
 .icon-analysis-projections(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
     @icon-filter-svg: ~'<svg id="icon-analysis-projections" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><polyline points="32.56 28.92 3.12 28.92 2.96 28.92 2.96 4.12" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="2"/><polyline points="17.68 18.28 12.92 14.95 5.59 25.89" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="4"/><line x1="29.43" y1="6.61" x2="28.74" y2="7.94" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="4"/><line x1="27.51" y1="10.33" x2="23.2" y2="18.7" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="4" stroke-dasharray="2.69 2.69"/><polyline points="22.58 19.9 21.89 21.23 20.66 20.37" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="4"/><line x1="18.91" y1="19.14" x2="17.68" y2="18.28" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="4"/><path d="M16.57,35.72c-1.29.69-4.63-.89-5-3.16-0.32-1.82,6.7-8.81,7.39-9.79a8,8,0,0,0,3.35,2.35C21.51,26.21,18,35,16.57,35.72" fill="@{fill-color}"/><path d="M35.76,9.52a10.12,10.12,0,0,0-9.34-5.19L26,4.36A10.09,10.09,0,0,0,22,5.6c-0.3.17-.58,0.35-0.85,0.53l-0.44.32a10.12,10.12,0,1,0,16.18,6.23,10,10,0,0,0-1.13-3.16M23.33,8a7.29,7.29,0,0,1,4.81-.82l0.39,0.08,0.41,0.09a7.32,7.32,0,0,1,4.43,3.51h0a7.37,7.37,0,0,1-2.86,10,7.38,7.38,0,0,1-9-11.45c0.14-.16.29-0.31,0.45-0.45a7.35,7.35,0,0,1,1.39-1" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -626,8 +572,6 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// -Sources & Uses Icons --------------*/
 .icon-petroleum(@fill-color: @eia-green) {
     @icon-filter-svg: ~'<svg id="icon-petroleum" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path id="icon-petroleum-2" data-name="icon-petroleum" d="M20,2.46a47.2,47.2,0,0,1,4.9.24,26.16,26.16,0,0,1,4,.7,11.33,11.33,0,0,1,2.69,1,1.58,1.58,0,0,1,1,1.24,1.58,1.58,0,0,1-1,1.24,11.38,11.38,0,0,1-2.69,1,26,26,0,0,1-4,.7,46.65,46.65,0,0,1-4.9.24,46.61,46.61,0,0,1-4.9-.24,26,26,0,0,1-4-.7,11.39,11.39,0,0,1-2.69-1,1.58,1.58,0,0,1-1-1.24,1.58,1.58,0,0,1,1-1.24,11.34,11.34,0,0,1,2.69-1,26.07,26.07,0,0,1,4-.7A47.17,47.17,0,0,1,20,2.46ZM8.27,9.3a24.25,24.25,0,0,0,5.29,1.39,40.37,40.37,0,0,0,6.32.48,43,43,0,0,0,6.32-.45A21.25,21.25,0,0,0,31.49,9.3v8.47A1.66,1.66,0,0,1,32.58,19a1.51,1.51,0,0,1-1,1.15,10.74,10.74,0,0,1-2.69.94,33,33,0,0,1-4,.64,46.94,46.94,0,0,1-4.9.24,46.9,46.9,0,0,1-4.9-.24,32.85,32.85,0,0,1-4-.64,10.75,10.75,0,0,1-2.69-.94,1.51,1.51,0,0,1-1-1.15,1.35,1.35,0,0,1,.85-1.09V9.3ZM31.49,22.42V33.37a1.66,1.66,0,0,1,1.09,1.21,1.51,1.51,0,0,1-1,1.15,10.81,10.81,0,0,1-2.69.94,33,33,0,0,1-4,.63,46.68,46.68,0,0,1-4.9.24,46.65,46.65,0,0,1-4.9-.24,32.88,32.88,0,0,1-4-.63,10.82,10.82,0,0,1-2.69-.94,1.51,1.51,0,0,1-1-1.15,1.46,1.46,0,0,1,.85-1.09V22.42a24.19,24.19,0,0,0,5.29,1.39,40.12,40.12,0,0,0,6.32.48,43.05,43.05,0,0,0,6.32-.45A21.21,21.21,0,0,0,31.49,22.42Z" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -675,8 +619,6 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// -News Icons -------------------------------*/
 .icon-featured-reports(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
     @icon-filter-svg: ~'<svg id="icon-featured-reports" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 40"><polygon points="41.43 8.34 23.85 1.94 22.33 1.38 22.18 1.81 13.96 24.37 13.3 26.19 14.82 26.75 32.4 33.15 33.6 33.58 34.26 31.76 42.47 9.19 42.63 8.77 41.43 8.34" fill="@{fill-color-lt}"/><rect x="16.36" y="8.28" width="23.2" height="18.4" transform="translate(1.97 37.78) rotate(-70)" fill="#fff"/><rect x="26.55" y="3.87" width="1.6" height="7.2" transform="translate(10.98 30.62) rotate(-70)" fill="@{fill-color-lt}"/><rect x="25.46" y="6.88" width="1.6" height="7.2" transform="translate(7.43 31.57) rotate(-70)" fill="@{fill-color-lt}"/><rect x="28.12" y="7.25" width="1.6" height="15.2" transform="translate(5.07 36.95) rotate(-70)" fill="@{fill-color-lt}"/><rect x="27.03" y="10.26" width="1.6" height="15.2" transform="translate(1.53 37.9) rotate(-70)" fill="@{fill-color-lt}"/><rect x="30.6" y="18.79" width="0.8" height="6.4" transform="translate(-0.27 43.61) rotate(-70.01)" fill="@{fill-color-lt}"/><rect x="29.25" y="21.43" width="1.6" height="6.4" transform="translate(-3.37 44.43) rotate(-70)" fill="@{fill-color-lt}"/><rect x="28.15" y="24.43" width="1.6" height="6.4" transform="translate(-6.92 45.39) rotate(-70)" fill="@{fill-color-lt}"/><rect x="32.3" y="8.65" width="4.8" height="6.4" transform="translate(11.7 40.4) rotate(-69.99)" fill="@{fill-color-lt}"/><polygon points="18.82 24.8 17.4 24.28 18.06 22.47 19.86 17.51 21.37 18.06 19.45 23.32 20.96 23.87 22.6 19.36 24.1 19.91 23.55 21.41 25.06 21.96 23.96 24.96 24.71 25.24 24.17 26.74 23.17 26.38 21.72 25.85 20.27 25.32 18.82 24.8" fill="@{fill-color-lt}"/><polygon points="30.49 4 11.78 4 10 4 10 4.73 10 28.74 10 31 11.78 31 30.49 31 31 31 31 28.74 31 4.73 31 4 30.49 4" fill="@{fill-color-lt}"/><rect x="11" y="6" width="19" height="23" fill="#fff"/><rect x="13" y="8" width="7" height="1" fill="@{fill-color-lt}"/><rect x="13" y="11" width="7" height="1" fill="@{fill-color-lt}"/><rect x="13" y="14" width="15" height="2" fill="@{fill-color-lt}"/><rect x="13" y="17" width="15" height="2" fill="@{fill-color-lt}"/><rect x="22" y="20" width="6" height="1" fill="@{fill-color-lt}"/><rect x="22" y="23" width="6" height="1" fill="@{fill-color-lt}"/><rect x="22" y="26" width="6" height="2" fill="@{fill-color-lt}"/><rect x="22" y="8" width="6" height="4" fill="@{fill-color-lt}"/><polygon points="14.87 28 13 28 13 25.56 13 20 14 20 14 26 16 26 16 21 18 21 18 23 19 23 19 26 20 26 20 28 19.5 28 17.95 28 16.41 28 14.87 28" fill="@{fill-color-lt}"/><path d="M4.22,15.44l6.11-2.22,1.34-.46a2.56,2.56,0,0,1,3,1l1.22,3.35,2.73-1s2.62-.7,3.3,1.17l4.71,12.94-15,5.47Z" fill="#fff"/><rect x="11.98" y="18.88" width="8" height="1.6" transform="translate(-5.77 6.65) rotate(-20)" fill="@{fill-color}"/><rect x="9.12" y="20.96" width="1.6" height="1.6" transform="translate(-6.85 4.71) rotate(-20.02)" fill="@{fill-color}"/><rect x="13.07" y="21.89" width="8" height="1.6" transform="translate(-6.73 7.2) rotate(-19.99)" fill="@{fill-color}"/><rect x="10.22" y="23.97" width="1.6" height="1.6" transform="translate(-7.81 5.27) rotate(-20.02)" fill="@{fill-color}"/><rect x="14.17" y="24.89" width="8" height="1.6" transform="translate(-7.69 7.77) rotate(-20.01)" fill="@{fill-color}"/><rect x="11.31" y="26.97" width="1.6" height="1.6" transform="translate(-8.77 5.82) rotate(-20.01)" fill="@{fill-color}"/><rect x="15.26" y="27.9" width="8" height="1.6" transform="translate(-8.65 8.32) rotate(-20)" fill="@{fill-color}"/><rect x="12.41" y="29.98" width="1.6" height="1.6" transform="translate(-9.72 6.37) rotate(-19.98)" fill="@{fill-color}"/><rect x="10.88" y="15.87" width="8" height="1.6" transform="translate(-4.8 6.1) rotate(-20)" fill="@{fill-color}"/><rect x="8.03" y="17.95" width="1.6" height="1.6" transform="translate(-5.88 4.15) rotate(-20)" fill="@{fill-color}"/><path d="M1.42,14.78L9.68,37.45c0.12,0.33.75,1.27,1.08,1.16l17.55-6.39a3,3,0,0,0,.92-1.88L23.82,15.5a5.12,5.12,0,0,0-2.4-2l-6.94-3a4.72,4.72,0,0,0-3-.19L9.51,11,1.72,13.8A0.81,0.81,0,0,0,1.42,14.78Zm2.8,0.67,6.11-2.22,1.34-.46a2.56,2.56,0,0,1,3,1l1.22,3.35,2.73-1s2.62-.7,3.3,1.17l4.71,12.94-15,5.47Z" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -700,8 +642,6 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// -Tools Icons ----------------------------*/
 .icon-glossary(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
     @icon-filter-svg: ~'<svg id="icon-glossary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M38.78,21c0.41,1.15-1.31,3.7-3.23,3.74-1.54,0-6.4-6.62-7.13-7.31A6.64,6.64,0,0,0,30.77,15c0.81,0.77,7.56,4.77,8,6" fill="@{fill-color}"/><path d="M20.66,2.93a8.42,8.42,0,0,0-5.45,7c0,0.12,0,.24,0,0.36a8.43,8.43,0,0,0,.51,3.44c0.1,0.26.21,0.52,0.33,0.76s0.13,0.27.21,0.4A8.42,8.42,0,1,0,23.4,2.4a8.31,8.31,0,0,0-2.74.53M17.83,13a6.07,6.07,0,0,1-.07-4.06c0-.1.08-0.21,0.12-0.31S18,8.37,18,8.27a6.09,6.09,0,0,1,3.44-3.2h0a6.25,6.25,0,0,1,2-.38,6.14,6.14,0,1,1-4.65,10c-0.11-.14-0.22-0.28-0.31-0.43A6.14,6.14,0,0,1,17.83,13" fill="@{fill-color}"/><polygon points="22.99 10 3.59 10 1 10 1 9.84 1 34.74 1 38 3.59 38 22.99 38 24 38 24 34.74 24 9.84 24 10 22.99 10" fill="@{fill-color-lt}"/><rect x="5" y="12" width="17" height="24" fill="#fff"/><text transform="translate(7.88 29.46)" font-size="16.8" fill="@{fill-color}" font-family="Arial" font-weight="700">A</text></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -725,14 +665,6 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-/* moved to icons.less
-.icon-open-source-code(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
-    @icon-filter-svg: ~'<svg id="icon-open-source-code" xmlns="http://www.w3.org/2000/svg" viewBox="15 15 40 40"><rect x="33.4" y="30.1" width="2.9" height="24.84" transform="translate(13.7 -8.2) rotate(16.7)" fill="@{fill-color}"/><polygon points="43.7 33.9 41.7 36 48.3 42.4 41.7 49 43.8 51.1 52.4 42.4 52.4 42.4 43.7 33.9" fill="@{fill-color}"/><polygon points="25.9 33.9 27.9 36 21.4 42.4 27.9 49 25.8 51.1 17.3 42.4 17.2 42.4 25.9 33.9" fill="@{fill-color}"/></svg>';
-    .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url @-bg-defaults;
-}
-*/
 .icon-follow-us(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
     @icon-filter-svg: ~'<svg id="icon-follow-us" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M36.36,29.1a9.93,9.93,0,0,0,2.25-5.57c0-3.42-2.41-6.37-5.93-7.86,0,0.18,0,.35,0,0.53,0,6.59-5.68,12.1-13.22,13.39a12.39,12.39,0,0,0,8.06,2.81c4.54,0,6.86,3.22,10,3.22C36.64,34.54,35,31,36.36,29.1Z" fill="@{fill-color-lt}"/><path d="M30.87,16.21c0-6.53-6.6-11.83-14.74-11.83S1.39,9.67,1.39,16.21c0,2.63,1.41,5.27,3,7.43,1.87,2.53-.37,7.25-1.62,8.69C7,32.33,10.07,28,16.13,28,24.27,28,30.87,22.74,30.87,16.21ZM16.13,25.46A17.9,17.9,0,0,0,7.5,27.93a7.42,7.42,0,0,0-1-5.83C4.83,19.89,4,17.85,4,16.21,4,11.11,9.42,7,16.13,7s12.16,4.15,12.16,9.25S22.84,25.46,16.13,25.46Z" fill="@{fill-color}"/><circle cx="10.41" cy="16.76" r="1.75" fill="@{fill-color}"/><circle cx="16.12" cy="16.76" r="1.75" fill="@{fill-color}"/><circle cx="21.82" cy="16.76" r="1.75" fill="@{fill-color}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -762,16 +694,6 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-/*
-.icon-rss-complex(@fill-color: @eia-green, @fill-color-lt: @eia-green) {
-    @icon-filter-svg: ~'<svg id="icon-rss" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M9.29,5H30.71A4.29,4.29,0,0,1,35,9.29V30.72A4.28,4.28,0,0,1,30.71,35H9.29A4.28,4.28,0,0,1,5,30.72V9.29A4.29,4.29,0,0,1,9.29,5Z" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="2.83"/><path d="M12.17,31.06a3.22,3.22,0,1,1,3.22-3.22A3.23,3.23,0,0,1,12.17,31.06ZM23.7,29.17A12.9,12.9,0,0,0,10.83,16.3a1.88,1.88,0,0,0,0,3.77,9.13,9.13,0,0,1,9.1,9.1A1.89,1.89,0,1,0,23.7,29.17Zm7.35,0A20.26,20.26,0,0,0,10.83,8.94a1.88,1.88,0,0,0,0,3.77A16.51,16.51,0,0,1,27.29,29.17,1.89,1.89,0,1,0,31.06,29.17Z" fill="@{fill-color}"/></svg>';
-    .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url @-bg-defaults;
-}
-	*/
-
-// -Learn About Energy Icons -----------------
 .icon-today-in-energy(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
     @icon-filter-svg: ~'<svg id="icon-today-in-energy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><polyline points="33.67 9.09 24.13 19.71 15.17 14.42 7.83 29.37" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="4"/><polyline points="36.28 33.64 3.9 33.64 3.72 33.64 3.72 6.36" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="2.2"/><path d="M10.52,31.78V19.15H6.65V17.46H16v1.69H12.07V31.78H10.52Z" fill="@{fill-color}" stroke="@{fill-color}" stroke-miterlimit="10" stroke-width="2"/><path d="M19.82,31.78V17.46h1.55V31.78H19.82Z" fill="@{fill-color}" stroke="@{fill-color}" stroke-miterlimit="10" stroke-width="2"/><path d="M26.12,31.78V17.46h8.49v1.69H27.67v4.38h6.49v1.69H27.67v4.87h7.21v1.69H26.12Z" fill="@{fill-color}" stroke="@{fill-color}" stroke-miterlimit="10" stroke-width="2"/></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -801,8 +723,6 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// -Geography Icons ------------------------
 .icon-states(@fill-color: @eia-green) {
     @icon-filter-svg: ~'<svg id="icon-states" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><g id="lower-48"><path d="M34.34,9.88V10h0l-0.08-.06-0.2.17-0.22.26,0,0v0l0,0.1-0.06,0-0.21.21v0l0,0.09h0.06l0.06,0v0l0,0v0.08l0.05,0.08v0.12l-0.14.07-0.2.21-0.16.05-0.34.1-0.12,0H32.4l-0.19,0L32,11.85l-0.18.05L31.71,12v0.07L32,12.27,32,12.35V12.4l0,0,0,0.15-0.29.27-0.1.08-0.16.16,0,0.11,0,0.06H31.26l-0.08,0L31.12,13l-0.36.33-0.15.17-0.06.09-0.21-.07-0.07-.26H30.11L30,13.2l-0.16.06H29.81l-0.13.33,0,0.19h0.08v0H29.63l0,0.07H29.5l-0.22-.06,0.26,0h0.1v0l-0.2,0,0-.21,0-.06,0-.15,0.5-.12,0.56-.09V13l-0.46,0-0.22-.07,0-.05h0v0l0,0h0l0-.05h0V12.81l0-.12,0-.16-0.06-.11V12.2l-0.21-.52-0.21-.07-0.06.05L29,12l-0.24.6h0l0-.26-0.11-.17,0-.09,0-.12,0-.16,0-.06,0.27-.09,0.17-.06V11.55L29,11.48l0.38,0,0.39-.11V11.1L29.29,11,29,10.92l-0.17-.09-0.08,0V10.73l0.07,0v0l-0.1-.18-0.08,0-0.23-.08-0.18,0-0.07-.07-0.13,0-0.12,0-0.11-.08,0,0.06-0.08,0-0.07.12v0.25h0l0,0v0h0v0h0l0,0-0.05.08,0,0.08V11l-0.05.1-0.08,0V11l0-.1,0-.09V10.79H27.3l0,0.07v0.23l0,0.17h0.07l0.14,0,0.31-.07v0.05l-0.45.06-0.07,0v0H27.17l0.06,0h0l-0.14,0v0.15L27,11.59l0,0.11,0,0.12,0.07,0.07V12l-0.06.2-0.1.12,0,0.11,0.42,0.27,0.38,0.23v0.26l-0.3,0-0.16.21-0.1.14-0.11.14L27,13.93,26.85,14l0,0,0,0-0.11,0-0.07,0-0.12,0-0.11-.08h0l0-.06,0-.2,0-.07L26,13.72l-0.23-.13V13.42l0.15-.11,0.1,0,0,0,0.05,0L26,13l0-.35-0.07-.23-0.12,0V12.1L25.89,12l-0.1,0,0-.09V11.55l0,0,0,0v0l0-.12,0.08-.19L26,11H25.9l-0.13,0v-0.1L26,10.72l0.11-.08,0.09-.14,0.08-.12,0-.13,0,0,0,0.1,0,0.07,0,0.14,0,0.09h0l0.08-.06h0l0.16-.23,0-.09v-0.1l0.09,0H27l0-.08L27.14,10h0l0.16-.06L27.4,10h0.05l0.25,0,0.1,0.07h0l0,0,0-.09,0,0L28,10l0.16,0h0.05l0.07,0,0.09,0H28.5l-0.13,0-0.15-.1-0.05-.09-0.07-.15L28,9.52H27.82l0,0H27.7l-0.06,0,0,0h0l0-.14v0l-0.07-.08-0.08,0-0.1,0-0.16.08-0.59.15-0.18.14-0.07.06-0.08,0V9.31h-0.2l-0.15.19-0.2-.14-0.26-.1-0.05.05H25.36l0,0.12,0-.06,0-.12,0,0,0.07-.06L25.58,9l0-.08h0l0.11-.07v0l0,0-0.21,0-0.11.07-0.18.19H25.16l-0.22.22-0.16.1-0.25.08H24.47l0,0.07-0.15.08-0.05,0-0.13,0L24,9.56,24,9.31H23.89l-0.11.11v0.1L23.7,9.44l-0.27.14-0.17.1H23L23,9.64l0.45-.39,0.3-.34,0.1-.07L24,8.75l0.09-.09,0.08,0,0.12,0h0.1l0,0-0.09-.13-0.06-.24L24.16,8H23.79l-0.05.09,0,0.06-0.24.32-0.1.19H23.27L23.2,8.48l0-.11L23,8.3,23,8.2l-0.07,0,0,0-0.07.08-0.06,0,0-.17,0-.08H22.56l-0.18-.05L22.24,8l0.09,0,0.13,0h0L22.34,8,22.15,8H21.71L21.62,7.9H21.45L21.3,7.8V7.67l0-.14V7.34l-0.12,0H19.75l-2.07.09-2.14-.07h0L12.58,7.1l-1.89-.32L8.84,6.47,8.15,6.35,7.58,6.2l-0.13.42L6,6.08,5.37,5.73,4.65,5.34V5.51l-0.23.08H4.36l-0.05.12-0.09.12-0.07,0,0,0v0L4.21,6.14,4.26,6.33v0l-0.08.08h0L4.29,6.51,4.65,6.6V6.69l-0.34,0L4,6.76,4,6.84,4,6.89l0,0v0l0,0H4l0-.13,0.06,0,0-.1,0,0L4.1,6.4,4,6.17,4,6.07,3.91,6H3.81L3.71,6,3.53,6l-0.21-.1V5.93l-0.2.26L3,6.25,3.13,6.46l0.2,0.08V6.86h0l0,0h0l-0.15.07L3,7H3.33V7.12H3.11L3.25,7.19,3.33,7.24H2.76l0,0.06v0l0,0,0.08,0,0.21-.08,0.24,0V7.5H2.89l0,0.08H3.33v0L3,7.78l-0.21.14-0.21.41L2.4,8.64l-0.14.23-0.19.5-0.15.28-0.08.21-0.18.2h0l0,0.14,0,0,0,0.09,0,0.06-0.06,0,0,0.07v0.29l-0.07.15V11l0,0.1,0.05,0.19,0,0,0,0.06-0.06.12,0.06,0.12,0,0.25L1.29,12l0,0,0,0.12V12.2l-0.41.28-0.25.17v0.09l0.07,0,0.05,0.12,0,0.08L0.78,13l-0.09.07v0.05l0.23,0.19L1,13.52l0,0.05-0.17.1-0.16.2V14L0.84,14v0.1L1,14.41l0.15,0.12,0.22,0.15V15l-0.12.1,0.08,0,0.09,0.16,0,0V15.24h0l0,0.09h0V15.27l0.07-.08h0v0.23L1.66,15.6l0,0.07v0l-0.11-.08,0,0V15.33l0,0,0,0,0,0.15,0,0.06v0.09l0,0.08V16L1.4,16.13l0.13,0.11L1.64,16.3,1.7,16.35V16.5l-0.08.06h0l0,0.07,0,0.25,0.17,0.24V17.2l0,0.09v0.11L2,17.8,2,18.16v0.07l0,0,0,0.09v0l0,0.09,0,0.16,0,0.07v0.08L2.08,19,2.23,19.2H2.33l0.33,0,0.12-.05,0.11,0L3,19.37l0.13,0.11,0.11,0,0.45,0L4,19.61v0.05l-0.24.05-0.17.09-0.06.07H3.62L3.8,20l0.07,0.12,0.36,0.1,0.42,0.31v0.32l-0.51.31h0v0h0L6,21.36l-0.07.21,2.71,1.56,1.57,0.24h0l0.67,0.08L10.93,23l1.27,0.16,0.15,0.09,0,0.11,0.07,0.12,0.15,0.1L13,24.12l0.36,0.28,0,0.06,0,0.07,0,0.08,0,0,0.09,0.13v0.29l0,0.11,0.12,0.2,0.54,0.39L14.61,26H14.7l0.07,0,0.1-.11,0.05,0,0.16-.38,0.08-.11,0.05,0.2,0.12,0.25h0l0-.28,0-.15,0.06,0h0.28l0,0,0.15,0,0.07,0,0.16,0.2,0,0.2h0l0-.07,0,0h0.07l0.11,0.12L16.64,26l0.08,0.12v0.05L17,26.72l0,0.1,0.27,0.31V27.2l0.18,0.19,0.05,0,0.08,0.08v0.25l0.05,0.07,0,0.23,0.07,0.07,0.17,0.35,0,0.11h0.12l0.15,0.09,0.16,0.05,0.26,0.16,0.36,0,0.06,0,0.19,0.12,0.1,0,0.1-.11h0.22l0.16,0v0l-0.23,0-0.06,0-0.12-.1-0.12-.43,0.2-.18,0.34-.26V27.86l-0.56-.07H19.21l0.14-.08,0.08-.23-0.05,0,0-.11,0.06-.07,0.08,0.06,0.14-.1,0-.13-0.05-.3,0-.32H20L20.3,26.6l0.19,0.17v0l0,0,0-.07v0l0-.06,0,0,0,0h0.18l0.13,0,0.47-.29,0-.12,0.22-.17v0l-0.1-.14V25.61l0.15-.07h0l0,0.11,0,0h0.17l0,0L22,25.58h0.19l0,0h0l0.56-.08L23,25.54l0.42,0.08h0.27l-0.08.13,0.15,0.09h0.06l0-.17v0l-0.08-.09h0v0h0.07L24,25.51l-0.08,0V25.6L24,25.81h0l0-.07,0.11,0,0.12,0,0.19,0.24h0.12l0,0,0.14,0,0.11-.11,0,0,0,0,0.08,0h0l0.06,0.12,0.25,0,0.32-.08v0l-0.23,0-0.05-.16v0l0,0,0,0.08,0.23,0.09,0.12,0,0,0.18L26.11,26l0.05,0,0-.05,0-.06-0.27-.11-0.12-.1V25.47l0.08-.08,0.08-.16,0.07,0V25.11l0,0,0,0,0,0h0l-0.06,0H25.77v0h0l0,0H25.71l-0.05.1h0l-0.05,0-0.05,0v0H25.43l-0.05,0-0.1,0H25.13l-0.08,0L25,25V24.94l0.13-.12,0.05,0,0,0L25.43,25l0.14,0.09,0.08,0,0.12,0v0.08h0l0.13-.19,0.35-.16h0.08l0.13-.06,0,0,0.08,0,0,0,0,0,0,0,0.13,0,0-.05,0-.2,0.05-.14L27,24.45v0.05l0.05,0h0.23l0.08,0,0.2-.09,0.21-.17v0l-0.21.16-0.24.1,0,0h0l0,0H28.4l-0.14.05H28.4l0.15,0.06,0.31,0.08,0.19,0v0H28.9l0,0,0.13,0v0l0.28,0h0.31l0.09-.26h0.64v0.22l0.17,0.09v0.05l0.09,0.08,0.08,0.12,0.23,0.16,0,0.3L31,25.81h0.18l0.14,0,0-.07h0v0l0,0.16,0,0.2-0.05.24v0.2l0,0.06,0.13,0.08,0-.08,0,0,0-.12v0l0.08,0,0.05,0.14h0l0-.05v0l0,0V26.5l0,0.07,0,0.06-0.31.16H31v0.08l0.32,0.05L31.57,27l0.19,0.14,0.26,0h0.1l0,0.22v0.12l0.07,0.18,0.08,0.05,0.08,0,0.15,0.39,0,0,0.19,0,0.08,0,0.22,0.27,0.09,0.07h0l0,0.19h0l0.07,0h0.09l0.33-.12,0.07-.12,0,0-0.09-.16v-0.1L33.8,28h0.09l-0.07-.31,0-.16,0-.3L33.78,27,33.72,27l-0.22-.3-0.22-.33L33,26.1v0l0,0,0-.14V25.7l-0.15-.3-0.08-.14-0.06-.05,0,0L32.57,25l-0.19-.35,0-.21,0-.3v0l-0.13,0H32.16l0-.22,0-.07-0.18-.15-0.2-.08V23.41l0.18-.07L32.07,23l0.05-.13,0.08-.13,0.07-.14,0.08-.06,0,0v0h0V22.4l0.07-.07,0-.24,0-.25h0L32.56,22l0.24,0L33,22.06V22H32.87l0,0v0l0-.06,0.07-.05L33,21.72l0.07-.11,0.12-.08,0-.07,0.05-.08,0.05-.05,0,0h0.05l-0.2,0-0.2,0v-0.1l0.22-.1,0.15-.11,0.1-.07,0.15-.19,0.08-.1,0.09-.05,0,0,0,0,0.3-.05,0.08,0,0-.06,0.05-.2,0.07-.19,0.26-.1,0.33-.1h0v0H34.88l0-.21H35l0,0,0.11,0,0.12-.14,0-.06h-0.1l-0.13,0H34.82l0,0v0H35l0,0L35,19v0.17L35.1,19l0,0,0,0h0l0,0.06,0,0.09,0.2-.16v0l0.06-.15,0.16,0,0.16-.13v0l-0.12.1,0.28,0,0.51-.12v0l-0.4-.06-0.12-.07-0.09,0-0.05,0v0.08H35.53l0-.09h0l0.08,0V18.31l-0.22,0v0.22l0,0.05h0V18.49l0,0v0l0,0h0l0,0.09v0.1h0l0-.1V18.33l0,0,0-.1-0.09,0-0.1,0,0-.06,0.19,0,0.08,0h0V18l0-.09,0-.08,0,0,0,0,0,0.12h0l0-.08v0h0l0-.05L35.2,17.4V17.35H35.08l-0.08,0-0.08.07-0.07,0,0.07-.05,0.09,0v0l-0.2-.05h0l0,0-0.14,0h0V17.17l0,0h0.08l0.08,0h0l0,0,0.77-.12v0H35.22L35,17l-0.09,0h0.44l0.35,0v0l-0.43-.08-0.32-.07-0.06,0,0,0,0.38-.12,0.26,0h0.2V16.36l0.25-.07,0.41-.08V16.12L36,15.81l-0.23,0-0.12-.08-0.11-.14-0.12-.08-0.14-.09-0.06-.06,0-.07-0.1-.16L35,15l-0.08-.1,0.22,0v0l0.15-.08,0.35,0h0l-0.37.05-0.14,0,0,0V15l0.14,0.08,0,0h1v0L36,15l-0.14-.11,0-.14,0.2-.12,0.2-.11V14.41l-0.23-.3L36,13.86l-0.09-.08-0.13,0-0.06,0h0v0l0.09-.31,0.05-.21h0.14l0,0.13,0.08,0,0.19-.1,0,0-0.2-.06,0.2-.18,0.11-.11,0,0,0.18-.08,0.25,0h0V12.72l0.12,0v0H36.86V13h0l0,0,0,0.05-0.08,0v0l0-.06L36.75,13l0.07-.11h0l-0.05.05,0,0.06L36.66,13l-0.19.11-0.21.09,0.06,0v0.21l-0.21,0L36,13.39v0l0.12,0.08h0.17l0.07-.07,0.34-.22,0.1-.05,0.07-.06h0.06L37,13.26h0.12l0.3-.39,0.23-.38v0h0V12.3l0.07-.18,0.05-.18h0l0,0.15v0.51h0.06l0.12-.3,0.11-.14,0.11-.11h0.09V12H38.23l-0.15,0H37.85l-0.07-.08-0.05-.07-0.14,0-0.1.13H37.4V11.73l0-.19,0-.12,0,0v0l0,0,0.05-.07,0.1-.11V10.81l-0.09-.11v-0.3l0-.07v0l0,0,0-.1L37.72,10h0l0,0.08H38l0.26,0V10l-0.24,0,0.16,0,0.08-.06V9.87l-0.18.07,0,0H38l0.08,0,0-.08,0.06-.06,0.08-.14V9.31h0.1l0.06,0.05h0l0,0h0l0.07-.13h0.1l0.06,0.06,0.11-.18L39,9l0.16-.14,0-.06v0h0.05l0.07,0,0-.08V8.63l-0.06,0H39.19l0-.07h0V8.47l-0.05,0-0.07.13h0l0-.13L39,8.45l-0.07-.07-0.07-.25,0,0V8h0l0,0-0.1,0H38.63l0,0,0-.12,0,0-0.32-1-0.27-.17H37.8l0,0,0,0h0l-0.1-.05-0.15.05H37.41l-0.05,0v0H37.31l-0.09,0L37,7.51V7.76l0,0.05,0,0,0,0.07L37,8.25V8.43l-0.14.16,0,0.05H37V8.75l-0.1-.1h-0.1V8.79l0,0.08H36.68l-0.06.06,0,0,0,0,0-.22,0-.12H36.41v0.2l0,0.16,0,0.21m-9,15.24h0Zm8-5.94v0H35.34Zm-0.49-.05L35,18.36l0.12,0.06,0.07,0.13H34.86ZM32.41,22l0,0.18h0l0.07-.37h0ZM35,15.88v0.06l-0.13.32h0l0-.07,0,0v0L35,16.27v0.22h0v-0.2l-0.11,0,0,0,0,0.24H34.79l0.07-.27H34.81l-0.15-.11h-0.1l0,0.12,0,0,0,0.27h0v-0.2l0-.12,0-.1L34.45,16l-0.07-.19V15.71l0-.09V15.31l0,0,0,0,0-.06,0.14-.09,0,0,0-.14,0.06,0,0,0-0.07.11,0,0.07,0,0.05,0,0.08,0,0.1h0.07l0,0.18v0l-0.1.06v0l0.08,0v0l0.16,0.07ZM36,13h0L35.94,13l0.16-.65,0,0.65V13Zm1.61-.75h0v0Z" fill="@{fill-color}"/></g><g id="hawaii"><polygon points="4.58 30.39 4.68 30.74 4.68 30.9 4.93 31.07 5.01 30.9 5.45 30.64 5.28 30.31 4.76 30.04 4.76 30.31 4.58 30.39" fill="@{fill-color}" fill-rule="evenodd"/><polygon points="4.33 29.79 4.58 29.79 4.68 29.61 4.41 29.53 4.33 29.53 4.25 29.44 4.15 29.53 4.25 29.7 4.33 29.79" fill="@{fill-color}" fill-rule="evenodd"/><polygon points="3.63 29.44 3.98 29.44 4.06 29.27 3.73 29.27 3.63 29.44" fill="@{fill-color}" fill-rule="evenodd"/><polygon points="1.82 28.66 2 28.76 2.17 28.76 2.26 28.59 2.09 28.49 1.92 28.59 1.82 28.66" fill="@{fill-color}" fill-rule="evenodd"/><polygon points="3.13 29.27 3.38 29.27 3.38 29.1 3.2 28.92 2.95 29.01 3.13 29.27" fill="@{fill-color}" fill-rule="evenodd"/></g><g id="alaska"><polygon points="7.77 26.85 8.02 27.1 8.28 27.55 8.62 27.63 8.62 28.15 8.2 28.15 8.2 27.8 8.12 27.8 7.24 28.15 7.51 28.4 7.51 28.75 7.85 28.92 8.37 29 8.71 28.75 8.8 29.35 8.45 29.43 8.37 29.61 8.2 29.68 7.94 29.52 7.77 29.86 7.34 30.3 7.59 30.73 7.51 30.91 7.85 31.24 8.28 31.24 8.45 31.51 8.37 31.67 8.45 31.93 8.8 31.76 9.15 32.11 9.66 31.84 9.49 32.19 9.49 32.54 8.8 33.06 8.54 33.4 8.28 33.4 7.85 33.74 7.42 33.82 7.24 34 7.42 34.09 8.28 33.74 8.8 33.49 9.83 32.79 10.6 31.93 10.69 31.76 10.44 31.76 11.21 30.64 11.38 30.56 11.38 30.73 11.13 30.91 11.03 31.41 11.21 31.34 11.03 31.51 11.13 31.59 11.65 31.24 11.91 31.16 11.98 30.91 11.91 30.73 12.41 30.64 13.02 30.99 13.54 30.81 13.79 30.91 14.14 30.91 15.09 31.34 15.27 31.51 15.52 31.84 16.03 32.19 16.21 32.36 16.82 32.71 17.41 32.45 17.41 32.11 17.25 31.76 16.98 31.67 16.72 31.67 16.37 31.41 16.03 31.16 15.34 30.46 15.17 30.56 15 30.81 14.82 30.99 14.22 30.64 14.22 30.46 13.71 30.64 13.54 29.78 13.11 27.88 12.76 26.59 12.58 25.99 12.08 25.74 11.81 25.9 10.96 25.74 10.69 25.82 10.44 25.74 10.44 25.65 9.66 25.47 9.57 25.65 9.15 25.65 8.8 25.9 8.54 26.17 8.45 26.42 8.28 26.59 7.94 26.59 7.77 26.85" fill="@{fill-color}" fill-rule="evenodd"/><path d="M7,34.13a0.07,0.07,0,0,0,0-.05s-0.11,0-.12,0a0.12,0.12,0,0,0,.14.1c0.05,0,.11-0.08.07-0.12s0,0-.09.08a0.06,0.06,0,0,0,0,0" fill="@{fill-color}" fill-rule="evenodd"/><path d="M6.82,34.16a1,1,0,0,0-.27,0,0.08,0.08,0,0,0,0,.11,0.07,0.07,0,0,0-.1,0,0.52,0.52,0,0,0,0,.07,0.2,0.2,0,0,0-.05.05s0,0,0,0h0s0,0,0,0a0.17,0.17,0,0,0,.08,0c0.05-.05.12-0.08,0.17-0.12a0.27,0.27,0,0,0,.1-0.08l0.08,0s0,0,0-.05,0,0,0,0h0Z" fill="@{fill-color}" fill-rule="evenodd"/><path d="M6.31,34.44s0.06-.09,0-0.11a0.18,0.18,0,0,0-.19.1,0.08,0.08,0,0,0,0,.07l-0.05,0a0.06,0.06,0,0,1-.05,0A0.23,0.23,0,0,0,6,34.6s-0.05,0,0,0a0,0,0,0,0,.06,0,0.38,0.38,0,0,0,.1-0.07,0.7,0.7,0,0,0,.15-0.06s0.05-.06.09-0.07h0Z" fill="@{fill-color}" fill-rule="evenodd"/></g></svg>';
     .inline-svg-code(@icon-filter-svg);
@@ -826,41 +746,11 @@ button {
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-// -A-Z Icon --------------------------*/
 .icon-a-z-index(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
     @icon-filter-svg: ~'<svg id="icon-a-z" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M16.08,19H9.43L8.64,20.79a4.09,4.09,0,0,0-.39,1.51,1.25,1.25,0,0,0,.64,1.16,5.36,5.36,0,0,0,1.85.33v0.51H4.47V23.8A2.79,2.79,0,0,0,6.14,23a11.13,11.13,0,0,0,1.61-2.84l6.73-15h0.26l6.79,15.43a9.39,9.39,0,0,0,1.6,2.76,2.18,2.18,0,0,0,1.33.5v0.51h-9.1V23.8h0.38a2.86,2.86,0,0,0,1.54-.3,0.74,0.74,0,0,0,.31-0.64,1.7,1.7,0,0,0-.08-0.51q0-.12-0.42-1Zm-0.47-1-2.8-6.48L9.91,17.93H15.6Z" fill="@{fill-color}"/><path d="M34.42,16.08L23.36,33.84h3.58a13.45,13.45,0,0,0,3.55-.32,6.15,6.15,0,0,0,2.85-1.84A7.53,7.53,0,0,0,35,28.1h0.54l-0.76,6.8H17.53L28.6,17.11H25.81a14.51,14.51,0,0,0-2.14.1,5.22,5.22,0,0,0-1.83.71,4.5,4.5,0,0,0-1.41,1.42,7.34,7.34,0,0,0-.88,2.25H19l0.51-5.51H34.42Z" fill="@{fill-color-lt}"/></svg>';
     .inline-svg-code(@icon-filter-svg);
     background: @-inline-svg-url @-bg-defaults;
 }
-
-/* this was moved to icons.less
-
-.icon-radio-spot(@fill-color: @eia-green, @fill-color-lt: tint(@eia-green, 60%)) {
-    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-radio-spot"><path d="M4.56,7.62h0A2.32,2.32,0,0,0,6.86,9.44h.28A2.32,2.32,0,0,0,9.4,7.62h0a.27.27,0,0,0,.27-.27V6.13a.27.27,0,0,0-.27-.26H4.56a.27.27,0,0,0-.27.26V7.35A.27.27,0,0,0,4.56,7.62Z" fill="@{fill-color-lt}" style="isolation:isolate"/><path d="M9.46,3A2.33,2.33,0,0,0,7.14.65H6.86A2.33,2.33,0,0,0,4.54,3V5.2H9.46ZM7,1.3a.39.39,0,1,1-.39.39A.4.4,0,0,1,7,1.3ZM5.6,4.7a.42.42,0,0,1-.38-.45A.42.42,0,0,1,5.6,3.8.43.43,0,0,1,6,4.25.43.43,0,0,1,5.6,4.7Zm0-1.34a.42.42,0,0,1-.38-.45.42.42,0,0,1,.38-.45A.43.43,0,0,1,6,2.91.43.43,0,0,1,5.6,3.36Zm.19-1.22a.32.32,0,1,1,.33-.32A.32.32,0,0,1,5.79,2.14ZM7,4.7a.45.45,0,1,1,.45-.45A.45.45,0,0,1,7,4.7ZM7,3.36a.45.45,0,1,1,.45-.45A.45.45,0,0,1,7,3.36Zm.89-1.54a.32.32,0,1,1,.32.32A.32.32,0,0,1,7.89,1.82ZM8.41,4.7A.42.42,0,0,1,8,4.25a.39.39,0,1,1,.77,0A.42.42,0,0,1,8.41,4.7Zm0-1.34A.42.42,0,0,1,8,2.91a.39.39,0,1,1,.77,0A.42.42,0,0,1,8.41,3.36Z" fill="@{fill-color}"/><path d="M9.75,12.08h-1c-.41-.05-.74-.32-1-1A4.18,4.18,0,0,0,11,6.75a.47.47,0,0,0-.47-.47.48.48,0,0,0-.48.47A3.18,3.18,0,0,1,7,10.17,3.18,3.18,0,0,1,3.94,6.75a.48.48,0,0,0-.48-.47A.47.47,0,0,0,3,6.75,4.19,4.19,0,0,0,6.15,11c-.23.73-.56,1-1,1.05h-1a.68.68,0,0,0-.67.68v.32a.27.27,0,0,0,.27.27h6.36a.27.27,0,0,0,.27-.27v-.32A.69.69,0,0,0,9.75,12.08Z" fill="@{fill-color}"/></g></svg>';
-    .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url @-bg-defaults;
-}
-
-
-.icon-search(@fill-color: shade(white, 30.2%)) {
-    @icon-filter-svg: ~'<svg id="icon-search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25"><path d="M0.9,20.3c-0.4,1.1,1.3,3.5,3.2,3.5s6-6.5,6.6-7.1a6.4,6.4,0,0,1-2.3-2.3c-0.8.8-7.1,4.7-7.5,5.9" fill="@{fill-color}"/><path d="M18.7,1.7A8,8,0,1,0,23.2,13l0.2-.4,0.3-.7a8,8,0,0,0,.4-3.3V8.2a8,8,0,0,0-5.3-6.6m2.9,9.5a5.9,5.9,0,0,1-.6,1.2l-0.3.4A5.9,5.9,0,1,1,18,3.7h0a5.8,5.8,0,0,1,3.4,3V7.3a5.8,5.8,0,0,1,0,3.9" fill="@{fill-color}"/><path d="M0.9,20.3c-0.4,1.1,1.3,3.5,3.2,3.5s6-6.5,6.6-7.1a6.4,6.4,0,0,1-2.3-2.3c-0.8.8-7.1,4.7-7.5,5.9" fill="@{fill-color}"/><path d="M18.7,1.7A8,8,0,1,0,23.2,13l0.2-.4,0.3-.7a8,8,0,0,0,.4-3.3V8.2a8,8,0,0,0-5.3-6.6m2.9,9.5a5.9,5.9,0,0,1-.6,1.2l-0.3.4A5.9,5.9,0,1,1,18,3.7h0a5.8,5.8,0,0,1,3.4,3V7.3a5.8,5.8,0,0,1,0,3.9" fill="@{fill-color}"/></svg>';
-    .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url no-repeat center center;
-}
-
-.icon-cancel(@fill-color: @eia-blue, @fill-opacity: 1) {
-    @icon-filter-svg: ~'<svg id="icon-cancel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="cancel-path"><circle cx="18" cy="18" r="16.5" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="25.8 22.7 21.1 18 25.8 13.3 22.7 10.2 18 14.9 13.3 10.2 10.2 13.3 14.9 18 10.2 22.7 13.3 25.8 18 21.1 22.7 25.8 25.8 22.7" fill="#ffffff"/></g></svg>';
-    .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url no-repeat center center;
-}
-
-.search-submit(@fill-color: @eia-blue) {
-    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 18 18"><defs><linearGradient id="linear-gradient" x1="9.18" y1="0.72" x2="9.18" y2="17.22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-opacity="0"/><stop offset="1"/></linearGradient></defs><g id="icon-submit-arrow"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="@{fill-color}"/><g opacity="0.5"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="url(#linear-gradient)"/></g></g></svg>';
-    .inline-svg-code(@icon-filter-svg);
-    background: @-inline-svg-url @-bg-defaults;
-}
-	*/
 
 .nav-bar-icon(@icon-width: 55px, @icon-height: 55px) {
     content: " ";
@@ -877,7 +767,6 @@ button {
     height: @icon-height;
     width: @icon-width;
     display: block;
-    //border: 1px solid @eia-green;
     border-radius: 100%;
     background-size: 68%;
 }
