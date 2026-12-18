@@ -1,4 +1,4 @@
-import '/src/assets/styles/less-v2/global.less'
+import '/src/assets/styles/global.css'
 // previous source: import '/src/assets/styles/global.css'
 
 import PrimaryNavigation from '/src/assets/scripts/modules/mega-menu'

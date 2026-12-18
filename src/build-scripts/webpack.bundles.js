@@ -96,7 +96,9 @@ function bundleConfig(name, [js, css, opts = {}]) {
 						output: { ecma: 5, comments: false, ascii_only: true }
 					}
 				}),
-				new CssMinimizerPlugin()
+				// cssDeclarationSorter off: sorting properties alphabetically breaks
+				// shorthand/longhand order (e.g. animation vs animation-timeline)
+				new CssMinimizerPlugin({ minimizerOptions: { preset: ['default', { cssDeclarationSorter: false }] } })
 			]
 		},
 		plugins: [new MiniCssExtractPlugin({ filename: css })],

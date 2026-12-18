@@ -1,14 +1,14 @@
 // 1. Define the reusable keyframes mixin
 .keyframes(@name; @arguments) {
-    @-webkit-keyframes @name {
+    @-webkit-keyframes @{name} {
         @arguments();
     }
 
-    @-moz-keyframes @name {
+    @-moz-keyframes @{name} {
         @arguments();
     }
 
-    @keyframes @name {
+    @keyframes @{name} {
         @arguments();
     }
 }
