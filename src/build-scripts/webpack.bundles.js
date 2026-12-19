@@ -15,6 +15,9 @@ const TerserPlugin = require('terser-webpack-plugin')
 const ROOT = path.resolve(__dirname, '../../')
 const ENTRIES = './src/build-scripts/entries/'
 
+// Leave server paths like url(/global/images/...) alone; css-loader 4+ would try to find them on disk.
+const cssLoader = { loader: 'css-loader', options: { sourceMap: false, url: { filter: url => !url.startsWith('/') } } }
+
 // name: [js file, css file, options]
 //   sourceMap: false -> no .map file (as before for these bundles)
 //   globalFonts: true -> fonts referenced as /global/fonts/... in the CSS
@@ -44,9 +47,6 @@ const BUNDLES = {
 }
 
 function bundleConfig(name, [js, css, opts = {}]) {
-	const fontOptions = { name: '[name].[ext]', outputPath: 'fonts/' }
-	if (opts.globalFonts) fontOptions.publicPath = '/global/fonts/'
-
 	return {
 		name,
 		mode: 'production',
@@ -70,19 +70,24 @@ function bundleConfig(name, [js, css, opts = {}]) {
 				{
 					// the theme .css files contain LESS
 					test: /\.css$/,
-					use: [MiniCssExtractPlugin.loader, 'css-loader', 'less-loader']
+					use: [MiniCssExtractPlugin.loader, cssLoader, 'less-loader']
 				},
 				{
 					test: /\.less$/,
 					use: [
 						MiniCssExtractPlugin.loader,
-						'css-loader',
+						cssLoader,
 						'less-loader'
 					]
 				},
 				{
+					// fonts are copied to fonts/ (webpack's built-in asset modules; replaces file-loader)
 					test: /\.(ttf|otf|woff2?|eot)$/,
-					use: [{ loader: 'file-loader', options: fontOptions }]
+					type: 'asset/resource',
+					generator: Object.assign(
+						{ filename: 'fonts/[name][ext]' },
+						opts.globalFonts ? { publicPath: '/global/' } : {}
+					)
 				}
 			]
 		},
