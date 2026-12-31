@@ -1,4 +1,5 @@
 // Everything in global.min.css. Load order matters: later files override earlier ones.
+@import '../pages/natural-gas/imports'; // first, because these have always loaded before everything else
 @import '../base/imports';
 @import '../icons/imports';
 @import '../base/page-defaults';
@@ -50,7 +51,6 @@
 @import '../pages/rss';
 @import '../components/steps';
 @import '../pages/update';
-@import '../pages/natural-gas/imports.css';
 
 @import '../components/accordions/accordion';
 @import '../components/accordions/expand-collapse-all';

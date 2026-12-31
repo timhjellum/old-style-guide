@@ -76,11 +76,14 @@
 
         }
 
-        //}
-
-        //.mega-menu-overlay {
-        //animation: overlayInactive 0.5s forwards  ease-in-out;
-        .animation(overlayInactive 0.5s forwards ease-in-out);
+        // mega-menu.js adds .closing while the overlay fades out, then removes it
+        &.closing {
+            .animation(overlayInactive 0.5s forwards ease-in-out);
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            pointer-events: none;
+        }
     }
 
 

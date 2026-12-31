@@ -2,14 +2,13 @@ import $ from "jquery";
 
 class DropDown {
   constructor() {
-		this.runDropDown = document.querySelector('.dropdown-container.js')
-		if (typeof this.runDropDown != "undefined" && this.runDropDown != null) {
-			this.runDownloadButton()
+		this.dropDown = document.querySelector('.dropdown-container.js')
+		if (this.dropDown != null) {
+			this.runDropDown()
 		}
 
 	}
 	runDropDown() {
-    console.log('dropdown module found');
     const dropDownButton = $(".dropdown-container.js .dropdown-button");
     const dropDownMenu = $(".dropdown-container.js .dropdown-menu");
 
