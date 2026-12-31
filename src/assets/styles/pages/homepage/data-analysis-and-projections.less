@@ -11,7 +11,7 @@
 @media (min-width: 1px) {
     .homepage {
         .search-reports-by-tags {
-            border-bottom: 1px solid @eia-black-10;
+            border-bottom: 1px solid var(--eia-black-10);
             width: 100%;
             display: grid;
             grid-auto-columns: 1fr;
@@ -28,7 +28,7 @@
                 align-items: center;
 
                 &:nth-child(1) {
-                    color: fade(@eia-black, 80%);
+                    color: var(--eia-black-alpha-80);
                     padding: 18px 0 0 0;
                     grid-area: label;
                 }
@@ -93,7 +93,7 @@
                         width: 100%;
 
                         .highlight {
-                            background-color: @eia-yellow;
+                            background-color: var(--eia-yellow);
                         }
                     }
 
@@ -111,7 +111,7 @@
                     grid-area: more;
 
                     a {
-                        color: @eia-508-link-color;
+                        color: var(--eia-508-link-color);
 
                         &:after {
                             content: "\00a0\203A";
@@ -141,7 +141,7 @@
 
             .ico {
                 border-radius: 50%;
-                border: 1px solid @eia-black;
+                border: 1px solid var(--eia-black);
                 width: 40px;
                 height: 40px;
                 margin: 0 auto 20px auto;
@@ -237,7 +237,7 @@
                 line-height: 100%;
                 font-weight: 500;
                 padding: 0 0 0 0;
-                color: @eia-508-link-color;
+                color: var(--eia-508-link-color);
                 font-weight: var(--700);
                 margin: 0 0 0 60px;
 
@@ -248,7 +248,7 @@
 
             p {
                 margin: 0.5em 0 0 60px;
-                color: @eia-black;
+                color: var(--eia-black);
                 font-style: italic;
                 font-size: 90%;
                 line-height: 1.225;
@@ -260,8 +260,8 @@
                     .l-col {
                         background-color: rgb(237, 247, 252);
                         padding: 1em;
-                        border-top: 1px solid @eia-dark-grey;
-                        border-bottom: 1px solid @eia-dark-grey;
+                        border-top: 1px solid var(--eia-dark-grey);
+                        border-bottom: 1px solid var(--eia-dark-grey);
                     }
                 }
             }
@@ -271,7 +271,7 @@
                     margin: 0;
                     padding: 1em 0;
                     width: 100%;
-                    border-bottom: 1px solid @eia-divider-color;
+                    border-bottom: 1px solid var(--eia-divider-color);
 
                     &:hover {
                         text-decoration: none;

@@ -11,8 +11,8 @@
     /* ***** ***** ***** * g-filters-container * ***** ***** ***** */
     /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
     .g-filters-container {
-        border-top: 4px solid @eia-green;
-        border-bottom: 1px solid @eia-green;
+        border-top: 4px solid var(--eia-green);
+        border-bottom: 1px solid var(--eia-green);
 
         .g-filters-label {
             font-weight: 700;
@@ -21,7 +21,7 @@
             padding: 0.5em 0;
             margin: 0;
             border-right: none;
-            border-bottom: 1px solid @eia-dark-grey;
+            border-bottom: 1px solid var(--eia-dark-grey);
             background: none;
             width: 100%;
             display: inline-block;
@@ -47,7 +47,7 @@
             border-radius: 0;
             text-transform: uppercase;
             text-align: center;
-            color: @eia-green;
+            color: var(--eia-green);
             font-weight: var(--700); // 700
             line-height: 1.4;
             cursor: pointer;
@@ -58,7 +58,7 @@
                 width: 100%;
                 display: block;
                 height: 45px;
-                background-color: @eia-white;
+                background-color: var(--eia-white);
             }
 
             &.ui-state-active {
@@ -135,7 +135,7 @@
         min-height: 46px;
 
         .selected_tags {
-            color: @eia-508-link-color;
+            color: var(--eia-508-link-color);
             font-weight: var(--700); // 700
 
         }
@@ -206,9 +206,9 @@
                         text-transform: none;
                         ;
                         //.normal();
-                        color: @eia-508-link-color;
+                        color: var(--eia-508-link-color);
                         margin-right: 4px;
-                        font-size: @xLarge; // 16 pixels
+                        font-size: var(--xlrge); // 16 pixels
                         position: relative;
                         top: -5px;
                     }
@@ -266,9 +266,9 @@
     .g-panel {
         padding: 14px 22px 32px 22px;
         display: none;
-        background-color: @eia-white;
-        border: 1px solid @eia-green;
-        border-top: 2px solid @eia-green;
+        background-color: var(--eia-white);
+        border: 1px solid var(--eia-green);
+        border-top: 2px solid var(--eia-green);
         overflow: hidden;
         position: relative;
         top: -10px;
@@ -456,7 +456,7 @@
     .tags_search,
     .tags_search.active {
         text-shadow: none;
-        background-color: @eia-white;
+        background-color: var(--eia-white);
         margin: -7px 0px 0px 23px;
         height: 200px;
         width: 33.55%;
@@ -483,7 +483,7 @@
         border-right: 1px solid #ccc;
 
         h4 {
-            color: @eia-508-link-color;
+            color: var(--eia-508-link-color);
             width: 100%;
             margin-bottom: 0px;
             padding: 0x;
@@ -537,7 +537,7 @@
 
     li.tag-item,
     li.tag-item span {
-        font-size: @medium;
+        font-size: var(--med);
         margin-bottom: 2px;
         margin-left: 2px;
     }
@@ -585,7 +585,7 @@
         display: inline-block;
         vertical-align: text-bottom;
         margin: 4px 3px 0 3px;
-        color: @eia-white;
+        color: var(--eia-white);
         font-style: normal;
         font-weight: var(--700); // 700
         line-height: 1.4;
@@ -595,7 +595,7 @@
         border-radius: 3px;
 
         &.has-data {
-            background-color: @eia-blue;
+            background-color: var(--eia-blue);
         }
 
         &.has-projections {
@@ -603,7 +603,7 @@
         }
 
         &.has-analysis {
-            background-color: @eia-green; // eia-green
+            background-color: var(--eia-green); // eia-green
         }
     }
 
@@ -612,14 +612,14 @@
     }
 
     .reports-heading {
-        border-top: 2px solid @eia-green; // eia-green
+        border-top: 2px solid var(--eia-green); // eia-green
 
         &>div {
             //display: table;
             //float: left;
             display: inline-block;
             vertical-align: top;
-            font-size: @small; // 13 pixels
+            font-size: var(--sm); // 13 pixels
             margin: 0;
             padding: 5px;
             width: 100%;
@@ -637,19 +637,19 @@
                 }
 
                 .dropdown-button {
-                    color: @eia-508-link-color;
+                    color: var(--eia-508-link-color);
                     display: inline-block;
                     cursor: pointer;
 
                     &>.text {
-                        border-bottom: 2px solid @eia-white;
+                        border-bottom: 2px solid var(--eia-white);
                         margin-right: 6px;
-                        font-size: @small; // 13 pixels
+                        font-size: var(--sm); // 13 pixels
                     }
 
                     &:hover {
                         &>.text {
-                            border-bottom: 2px solid @eia-blue;
+                            border-bottom: 2px solid var(--eia-blue);
                         }
                     }
 
@@ -680,18 +680,18 @@
 
                     &.open {
                         &>.text {
-                            border-bottom: 2px solid @eia-blue;
+                            border-bottom: 2px solid var(--eia-blue);
                         }
                     }
                 }
 
                 .dropdown-menu {
                     display: none;
-                    background-color: @eia-white;
+                    background-color: var(--eia-white);
                     z-index: 2;
                     position: absolute;
-                    border: 1px solid @eia-blue;
-                    border-top: 2px solid @eia-blue;
+                    border: 1px solid var(--eia-blue);
+                    border-top: 2px solid var(--eia-blue);
                     box-shadow: 6px 6px 10px -2px rgba(0, 0, 0, 0.4);
 
                     ul {
@@ -730,7 +730,7 @@
                     &#vbs_date {
                         margin: 0px;
                         padding: 0px;
-                        color: @eia-green; // eia-green
+                        color: var(--eia-green); // eia-green
                         font-size: 1.15em;
                         font-weight: var(--700); // 700
                         position: relative;
@@ -741,7 +741,7 @@
                     &#vbs_divl {
                         margin: 0px;
                         padding: 0px;
-                        color: @eia-green; // eia-green
+                        color: var(--eia-green); // eia-green
                         font-size: 2.5em;
                         //.normal();
                         background: url(/global/images/sprites/gc_sprite.png) -535px -34px no-repeat;
@@ -755,16 +755,16 @@
                     &#vbs_divm {
                         margin: 0px;
                         padding: 0px;
-                        color: @eia-green; // eia-green
+                        color: var(--eia-green); // eia-green
                         font-size: 2.5em;
                         //.normal();
-                        border: 1px solid @eia-green; // eia-green
+                        border: 1px solid var(--eia-green); // eia-green
                     }
 
                     &#vbs_divr {
                         margin: 0px;
                         padding: 0px;
-                        color: @eia-green; // eia-green
+                        color: var(--eia-green); // eia-green
                         font-size: 2.5em;
                         //.normal();
                         background: url(/global/images/sprites/gc_sprite.png) -606px -34px no-repeat;
@@ -779,7 +779,7 @@
                     &#vbs_subj {
                         margin: 0px;
                         padding: 0px;
-                        color: @eia-green; // eia-green
+                        color: var(--eia-green); // eia-green
                         font-size: 1.15em;
                         font-weight: var(--700); // 700
                         position: relative;
@@ -803,11 +803,11 @@
             h4 {
                 ;
                 font-weight: var(--700); // 700
-                font-size: @small; // 13 pixels
+                font-size: var(--sm); // 13 pixels
                 display: block;
                 padding-bottom: 4px;
                 margin-bottom: 4px;
-                border-bottom: 1px solid @eia-divider-color;
+                border-bottom: 1px solid var(--eia-divider-color);
                 width: 100%;
             }
         }

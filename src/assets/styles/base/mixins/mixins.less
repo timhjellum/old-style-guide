@@ -21,13 +21,13 @@
 }
 
 // .font is the default font
-.font(@fontFamily: @default_font; @fontWeight: normal; @fontColor: @eia-dark-grey) {
+.font(@fontFamily: var(--font-family); @fontWeight: normal; @fontColor: var(--eia-dark-grey)) {
     font-family: @fontFamily;
     font-weight: @fontWeight;
     color: @fontColor;
 }
 
-.header-font(@fontFamily: @header_font; @fontWeight: normal; @fontColor: @eia-dark-grey) {
+.header-font(@fontFamily: var(--font-family); @fontWeight: normal; @fontColor: var(--eia-dark-grey)) {
     font-family: @fontFamily;
     font-weight: @fontWeight;
     color: @fontColor;
@@ -44,8 +44,8 @@ table {
                     tr {
                         >td {
                             &:nth-child(@{value}) {
-                                background-color: @eia-table-highlight-color;
-                                color: @eia-black;
+                                background-color: var(--eia-table-highlight-color);
+                                color: var(--eia-black);
                             }
                         }
                     }
@@ -96,7 +96,7 @@ table {
                         &:nth-child(@{value}) {
                             border-collapse: collapse;
                             border-bottom: 2.5px solid var(--eia-blue);
-                            border-right: 6px solid @eia-white;
+                            border-right: 6px solid var(--eia-white);
                         }
                     }
                 }
@@ -215,7 +215,7 @@ table {
     padding: 0 0 0 0;
     margin: 0 0 6px 0;
     display: flex;
-    border-bottom: 1px solid @eia-508-dark-grey;
+    border-bottom: 1px solid var(--eia-508-dark-grey);
     padding: 0 0 6px;
 }
 
@@ -241,7 +241,7 @@ table {
 }
 
 .secondary-h1() {
-    border-bottom: 1px solid @eia-dark-grey;
+    border-bottom: 1px solid var(--eia-dark-grey);
     color: var(--eia-508-dark-grey);
     display: flex;
     font-size: 135%;
@@ -315,7 +315,7 @@ table {
 
 
 .hard-return-solid() {
-    border-top: 1px solid @eia-dash-color;
+    border-top: 1px solid var(--eia-dash-color);
     background: none;
     clear: both;
     padding: 0;
@@ -324,7 +324,7 @@ table {
 }
 
 .hard-return-dashed() {
-    border-top: 1px dashed @eia-dash-color;
+    border-top: 1px dashed var(--eia-dash-color);
     background: none;
     clear: both;
     padding: 0;
@@ -333,7 +333,7 @@ table {
 }
 
 .date() {
-    color: @eia-black;
+    color: var(--eia-black);
     font-style: italic;
     font-size: 90%;
     line-height: 150%;
@@ -344,11 +344,11 @@ table {
     display: inline-block;
     padding: .9em 1.7em .7em;
     margin: 0;
-    color: @eia-white;
+    color: var(--eia-white);
     background: var(--eia-blue);
     border: none;
     border-radius: 1px;
-    color: @eia-white;
+    color: var(--eia-white);
     cursor: pointer;
     font-size: var(--med); // 14 pixels
     font-weight: var(--600);
@@ -359,7 +359,7 @@ table {
     text-transform: uppercase;
 
     &:hover {
-        background: @eia-green;
+        background: var(--eia-green);
         color: #fff;
         text-decoration: none;
     }
@@ -384,12 +384,12 @@ table {
     background: var(--eia-blue);
 
     &:hover {
-        background: @eia-green;
+        background: var(--eia-green);
     }
 }
 
 .link-button-secondary() {
-    background: @eia-green;
+    background: var(--eia-green);
 
     &:hover {
         background: var(--eia-blue);

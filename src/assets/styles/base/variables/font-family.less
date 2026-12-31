@@ -28,13 +28,13 @@ var(--900): 900; // not used
 //    font-weight: bolder;
 //}
 
-.font(@fontFamily: @default_font; @fontWeight: normal; @fontColor: @eia-dark-grey) {
+.font(@fontFamily: var(--font-family); @fontWeight: normal; @fontColor: var(--eia-dark-grey)) {
     font-family: @fontFamily;
     font-weight: @fontWeight;
     color: @fontColor;
 }
 
-.header-font(@fontFamily: @header_font; @fontWeight: normal; @fontColor: @eia-dark-grey) {
+.header-font(@fontFamily: var(--font-family); @fontWeight: normal; @fontColor: var(--eia-dark-grey)) {
     font-family: @fontFamily;
     font-weight: @fontWeight;
     color: @fontColor;

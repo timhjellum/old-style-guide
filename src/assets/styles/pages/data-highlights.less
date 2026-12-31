@@ -23,13 +23,13 @@ span {
         //padding: 4px;
         .accent {
             //background-color: @eia-blue-module-background;
-            background-color: @eia-508-notice-blue-bg-color;
+            background-color: var(--eia-508-notice-blue-bg-color);
             padding: 0.938em 0.813em;
 
             h2 {
                 padding: 0 0 0.625em 0;
                 margin: 0 0 0.625em 0;
-                border-bottom: 1px solid fade(@eia-black, 40%);
+                border-bottom: 1px solid var(--eia-black-alpha-40);
                 font-size: 1.125rem * 1.2%;
             }
 
@@ -47,9 +47,9 @@ span {
                 /* ***** ***** ***** *** data highlights *** ***** ***** ***** */
                 /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
                 &>a {
-                    .eia-508-link(@color: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @textDecoration: underline);
-                    .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @textDecoration: none);
+                    .eia-508-link(@color: var(--eia-508-notice-blue-color); @borderBottom: 0 solid transparent; @borderImage: none);
+                    .eia-508-link-hover(@color: var(--eia-508-notice-blue-color); @borderBottom: 0 solid transparent; @textDecoration: underline);
+                    .eia-508-link-focus(@color: var(--eia-508-focus-color); @background: var(--eia-508-notice-blue-color); @borderBottom: 0 solid transparent; @textDecoration: none);
                 }
             }
 
@@ -80,7 +80,7 @@ span {
 
                     // homepage specific
                     &.p12 {
-                        font-size: @xSmall; // 12 pixels // 12 pixels
+                        font-size: var(--xsm); // 12 pixels // 12 pixels
                     }
                 }
             }
@@ -101,9 +101,9 @@ span {
                 /* ***** ***** ***** *** data highlights *** ***** ***** ***** */
                 /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
                 a {
-                    .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-                    .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-                    .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+                    .eia-508-link(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+                    .eia-508-link-hover(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+                    .eia-508-link-focus(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
                 }
             }
         }
@@ -115,12 +115,12 @@ span {
 @media (min-width: 1025px) {
     .data-highlights {
         margin-bottom: 1em;
-        border: 1px solid @eia-divider-color;
+        border: 1px solid var(--eia-divider-color);
         padding: 4px;
 
         .accent {
             //background-color: @eia-blue-module-background;
-            background-color: @eia-508-notice-blue-bg-color;
+            background-color: var(--eia-508-notice-blue-bg-color);
             padding: 0.938em 0.813em;
 
             h2 {
@@ -132,7 +132,7 @@ span {
             p {
                 //.font
                 color: var(--eia-508-dark-grey);
-                font-size: @medium; // 14 pixels
+                font-size: var(--med); // 14 pixels
                 line-height: 1.4;
             }
 
@@ -140,15 +140,15 @@ span {
                 //font-size: @xxSmall; // 11 pixels // 10 pixels
                 //margin: 10px 0 2px;
                 margin: 9px 0 0 0;
-                font-size: @xSmall; // 12 pixels // 12 pixels
+                font-size: var(--xsm); // 12 pixels // 12 pixels
 
                 /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
                 /* ***** ***** ***** *** data highlights *** ***** ***** ***** */
                 /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
                 &>a {
-                    .eia-508-link(@color: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @textDecoration: underline);
-                    .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-508-notice-blue-color; @borderBottom: 0 solid @transparent; @textDecoration: none);
+                    .eia-508-link(@color: var(--eia-508-notice-blue-color); @borderBottom: 0 solid transparent; @borderImage: none);
+                    .eia-508-link-hover(@color: var(--eia-508-notice-blue-color); @borderBottom: 0 solid transparent; @textDecoration: underline);
+                    .eia-508-link-focus(@color: var(--eia-508-focus-color); @background: var(--eia-508-notice-blue-color); @borderBottom: 0 solid transparent; @textDecoration: none);
                 }
             }
         }
@@ -158,14 +158,14 @@ span {
         .data-highlights {
             .accent {
                 p {
-                    font-size: @xxSmall; // 11 pixels // 10 pixels
+                    font-size: var(--xxsm); // 11 pixels // 10 pixels
                 }
 
                 p {
 
                     // homepage specific
                     &.p12 {
-                        font-size: @xSmall; // 12 pixels // 12 pixels
+                        font-size: var(--xsm); // 12 pixels // 12 pixels
                     }
                 }
 

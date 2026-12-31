@@ -21,7 +21,7 @@
 
 
 
-.eia-508-link(@color: @eia-508-link-color; @paddingBottom: 0; @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, @eia-508-link-color 0, @eia-508-link-color 3px) 2 stretch; @textDecoration: none) {
+.eia-508-link(@color: var(--eia-508-link-color); @paddingBottom: 0; @borderBottom: 1px solid transparent; @borderImage: repeating-linear-gradient(to right, transparent, transparent 2px, var(--eia-508-link-color) 0, var(--eia-508-link-color) 3px) 2 stretch; @textDecoration: none) {
     color: @color;
     padding-bottom: @paddingBottom;
     border-bottom: @borderBottom;
@@ -29,7 +29,7 @@
     text-decoration: @textDecoration;
 }
 
-.eia-508-link-hover(@color: @eia-508-link-color; @paddingBottom: 0; @borderBottom: 2px solid @eia-508-hover-underline-color; @borderImage: none; @textDecoration: none) {
+.eia-508-link-hover(@color: var(--eia-508-link-color); @paddingBottom: 0; @borderBottom: 2px solid var(--eia-508-hover-underline-color); @borderImage: none; @textDecoration: none) {
     &:hover {
         color: @color;
         padding-bottom: @paddingBottom;
@@ -39,7 +39,7 @@
     }
 }
 
-.eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 3px solid @eia-508-focus-underline-color; @background: @eia-508-focus-bg-color; @borderImage: none; @textDecoration: none; @outline: none; @outlineOffset: 0) {
+.eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 3px solid var(--eia-508-focus-underline-color); @background: var(--eia-508-focus-bg-color); @borderImage: none; @textDecoration: none; @outline: none; @outlineOffset: 0) {
     &:focus {
         color: @color;
         border-bottom: @borderBottom;
@@ -91,9 +91,9 @@ span {
     .expand-collapse-container,
     .accordion-content {
         a {
-            .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-            .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-            .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+            .eia-508-link(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+            .eia-508-link-hover(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+            .eia-508-link-focus(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
         }
     }
 
@@ -229,22 +229,22 @@ a {
     &.top,
     &.next,
     &.previous {
-        .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-        .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-        .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+        .eia-508-link-hover(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link-focus(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
     }
 
     span {
-        .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-        .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-        .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+        .eia-508-link-hover(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link-focus(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
     }
 
     &.p,
     &.ico {
-        .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-        .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-        .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+        .eia-508-link-hover(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link-focus(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
     }
 }
 
@@ -253,9 +253,9 @@ a {
 .tags,
 .p {
     a {
-        .eia-508-link(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-        .eia-508-link-hover(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-        .eia-508-link-focus(@color: @eia-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+        .eia-508-link-hover(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+        .eia-508-link-focus(@color: var(--eia-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
     }
 }
 
@@ -299,7 +299,7 @@ a[href*=".pptx"] {
             //background: #0078ac;
             //outline: none;
             //text-decoration: none; // !important;
-            border-color: @eia-508-link-color;
+            border-color: var(--eia-508-link-color);
             border-style: dashed;
             border-width: 5px;
             //color: white;
@@ -308,7 +308,7 @@ a[href*=".pptx"] {
             //border-right: 2px dashed @eia-508-link-blue;
             //border-bottom: 2px dashed @eia-508-link-blue;
             //border-left: 2px dashed @eia-508-link-blue;
-            background: @eia-white;
+            background: var(--eia-white);
             //outline: none;
             //text-decoration: none; // !important;
         }
@@ -329,17 +329,17 @@ a[href*=".pptx"] {
         li {
             &.tab-nav {
                 &>a {
-                    .eia-508-link(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none; @textDecoration: underline);
-                    .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: none; @background: @eia-508-focus-bg-color; @borderImage: none);
+                    .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: none; @borderImage: none);
+                    .eia-508-link-hover(@color: var(--eia-508-link-color); @borderBottom: none; @borderImage: none; @textDecoration: underline);
+                    .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: none; @background: var(--eia-508-focus-bg-color); @borderImage: none);
                 }
             }
 
             &.tab-nav-active {
                 &>a {
-                    .eia-508-link(@color: @eia-dark-grey; @borderBottom: none; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-dark-grey; @borderBottom: none; @borderImage: none);
-                    .eia-508-link-focus(@color: @eia-dark-grey; @borderBottom: none; @background: transparent; @borderImage: none);
+                    .eia-508-link(@color: var(--eia-dark-grey); @borderBottom: none; @borderImage: none);
+                    .eia-508-link-hover(@color: var(--eia-dark-grey); @borderBottom: none; @borderImage: none);
+                    .eia-508-link-focus(@color: var(--eia-dark-grey); @borderBottom: none; @background: transparent; @borderImage: none);
                 }
             }
         }
@@ -348,9 +348,9 @@ a[href*=".pptx"] {
             li {
                 &.tab-nav {
                     &>a {
-                        .eia-508-link(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none);
-                        .eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none; @textDecoration: underline);
-                        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: none; @background: @eia-508-focus-bg-color; @borderImage: none);
+                        .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: none; @borderImage: none);
+                        .eia-508-link-hover(@color: var(--eia-508-link-color); @borderBottom: none; @borderImage: none; @textDecoration: underline);
+                        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: none; @background: var(--eia-508-focus-bg-color); @borderImage: none);
                     }
                 }
 
@@ -358,7 +358,7 @@ a[href*=".pptx"] {
                     &>a {
                         .eia-508-link(@borderBottom: none; @borderImage: none);
                         .eia-508-link-hover(@borderBottom: none; @borderImage: none);
-                        .eia-508-link-focus(@color: @eia-508-link-color; @borderBottom: none; @background: transparent; @borderImage: none);
+                        .eia-508-link-focus(@color: var(--eia-508-link-color); @borderBottom: none; @background: transparent; @borderImage: none);
                     }
                 }
             }
@@ -375,9 +375,9 @@ a[href*=".pptx"] {
                 //.eia-508-link(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none);
                 //.eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none; @textDecoration: underline);
                 //.eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: none; @background: @eia-508-focus-bg-color; @borderImage: none; @outline: 5px solid transparent; @outlineOffset: -5px);
-                .eia-508-link(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none);
-                .eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: none; @borderImage: none; @textDecoration: underline);
-                .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: none; @background: transparent; @borderImage: none);
+                .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: none; @borderImage: none);
+                .eia-508-link-hover(@color: var(--eia-508-link-color); @borderBottom: none; @borderImage: none; @textDecoration: underline);
+                .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: none; @background: transparent; @borderImage: none);
             }
 
             &.ui-state-default {
@@ -387,11 +387,11 @@ a[href*=".pptx"] {
 
                     .eia-508-link(@borderBottom: none; @borderImage: none);
                     .eia-508-link-hover(@borderBottom: none; @borderImage: none);
-                    .eia-508-link-focus(@color: @eia-508-link-color; @borderBottom: none; @background: transparent; @borderImage: none);
+                    .eia-508-link-focus(@color: var(--eia-508-link-color); @borderBottom: none; @background: transparent; @borderImage: none);
 
                     &.ui-state-focus {
                         a {
-                            color: @eia-link-color; // #007eb5;
+                            color: var(--eia-link-color); // #007eb5;
                         }
                     }
                 }
@@ -401,9 +401,9 @@ a[href*=".pptx"] {
                 outline: none;
 
                 a {
-                    border-bottom: 2px solid @eia-508-hover-underline-color; // #007eb5;
+                    border-bottom: 2px solid var(--eia-508-hover-underline-color); // #007eb5;
                     border-image: none;
-                    color: @eia-link-color; // #007eb5;
+                    color: var(--eia-link-color); // #007eb5;
                     text-decoration: none
                 }
             }
@@ -452,9 +452,9 @@ a[href*=".pptx"] {
                 text-decoration: none !important;
             }
 
-            .eia-508-link(@borderBottom: 2px solid @transparent; @borderImage: none);
-            .eia-508-link-hover(@borderBottom: 2px solid @eia-508-hover-underline-color; @borderImage: none);
-            .eia-508-link-focus(@color: @eia-508-link-color; @borderBottom: 2px solid @eia-508-hover-underline-color; @background: transparent; @borderImage: none);
+            .eia-508-link(@borderBottom: 2px solid transparent; @borderImage: none);
+            .eia-508-link-hover(@borderBottom: 2px solid var(--eia-508-hover-underline-color); @borderImage: none);
+            .eia-508-link-focus(@color: var(--eia-508-link-color); @borderBottom: 2px solid var(--eia-508-hover-underline-color); @background: transparent; @borderImage: none);
 
             &:hover,
             &:focus {
@@ -471,9 +471,9 @@ a[href*=".pptx"] {
                 text-decoration: none !important;
             }
 
-            .eia-508-link(@color: @eia-dark-grey; @borderBottom: 2px solid @transparent; @borderImage: none);
-            .eia-508-link-hover(@color: @eia-dark-grey; @borderBottom: 2px solid @transparent; @borderImage: none);
-            .eia-508-link-focus(@color: @eia-dark-grey; @borderBottom: 2px solid @transparent; @background: transparent; @borderImage: none);
+            .eia-508-link(@color: var(--eia-dark-grey); @borderBottom: 2px solid transparent; @borderImage: none);
+            .eia-508-link-hover(@color: var(--eia-dark-grey); @borderBottom: 2px solid transparent; @borderImage: none);
+            .eia-508-link-focus(@color: var(--eia-dark-grey); @borderBottom: 2px solid transparent; @background: transparent; @borderImage: none);
 
             &:hover,
             &:focus {
@@ -600,17 +600,17 @@ a[href*=".pptx"] {
         .ui-tabs-panel {
             h3 {
                 a {
-                    .eia-508-link(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 2px solid @eia-dark-link-color);
-                    .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-dark-link-color);
+                    .eia-508-link(@color: var(--eia-dark-link-color); @borderBottom: 0 solid transparent; @borderImage: none);
+                    .eia-508-link-hover(@color: var(--eia-dark-link-color); @borderBottom: 2px solid var(--eia-dark-link-color));
+                    .eia-508-link-focus(@color: var(--eia-508-focus-color); @background: var(--eia-dark-link-color));
                 }
             }
 
             ul {
                 li {
                     a {
-                        .eia-508-link(@color: @eia-508-link-color; @borderBottom: 0 solid @transparent);
-                        .eia-508-link-hover(@color: @eia-508-link-color);
+                        .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: 0 solid transparent);
+                        .eia-508-link-hover(@color: var(--eia-508-link-color));
                         .eia-508-link-focus();
                     }
                 }
@@ -620,8 +620,8 @@ a[href*=".pptx"] {
         &.a-z-index {
             .a-z-list {
                 a {
-                    .eia-508-link(@color: @eia-508-link-color; @borderBottom: 0 solid @transparent);
-                    .eia-508-link-hover(@color: @eia-508-link-color);
+                    .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: 0 solid transparent);
+                    .eia-508-link-hover(@color: var(--eia-508-link-color));
                     .eia-508-link-focus();
                 }
             }
@@ -663,9 +663,9 @@ a[href*=".pptx"] {
         .address-bar {
             .above-address-links {
                 a {
-                    .eia-508-link(@color: #717171; @borderBottom: 0 solid @transparent; @borderImage: none);
-                    .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-                    .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 0 solid @transparent; @background: @eia-dark-link-color; @textDecoration: none);
+                    .eia-508-link(@color: #717171; @borderBottom: 0 solid transparent; @borderImage: none);
+                    .eia-508-link-hover(@color: var(--eia-dark-link-color); @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+                    .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 0 solid transparent; @background: var(--eia-dark-link-color); @textDecoration: none);
 
                 }
             }
@@ -675,9 +675,9 @@ a[href*=".pptx"] {
             ul {
                 li {
                     a {
-                        .eia-508-link(@color: #0078AC; @borderBottom: 0 solid @transparent; @borderImage: none);
-                        .eia-508-link-hover(@color: #0078AC; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-                        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 0 solid @transparent; @background: @eia-dark-link-color; @textDecoration: none);
+                        .eia-508-link(@color: #0078AC; @borderBottom: 0 solid transparent; @borderImage: none);
+                        .eia-508-link-hover(@color: #0078AC; @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+                        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 0 solid transparent; @background: var(--eia-dark-link-color); @textDecoration: none);
 
                         span {
                             color: #0078AC;
@@ -692,8 +692,8 @@ a[href*=".pptx"] {
 
                         &:focus {
                             span {
-                                color: @eia-508-focus-color;
-                                background: @eia-dark-link-color;
+                                color: var(--eia-508-focus-color);
+                                background: var(--eia-dark-link-color);
                                 text-decoration: none;
                             }
                         }
@@ -717,7 +717,7 @@ a[href*=".pptx"] {
                 .nav-primary-item {
                     a {
                         &:focus {
-                            background-color: @eia-blue;
+                            background-color: var(--eia-blue);
                         }
                     }
                 }
@@ -730,7 +730,7 @@ a[href*=".pptx"] {
                         &:focus {
                             color: white;
                             border-bottom: 0;
-                            background-color: @eia-blue;
+                            background-color: var(--eia-blue);
                         }
                     }
                 }
@@ -740,7 +740,7 @@ a[href*=".pptx"] {
             a {
                 &.logo {
                     &:focus {
-                        outline: 2px solid @eia-blue;
+                        outline: 2px solid var(--eia-blue);
                         outline-offset: -10px;
                         border-image: none;
                         border-bottom: 0;
@@ -790,12 +790,12 @@ a[href*=".pptx"] {
         .left-nav {
             &>li {
                 a {
-                    .eia-508-link(@color: @eia-508-link-color; @borderBottom: 3px solid #fff; @borderImage: none);
+                    .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: 3px solid #fff; @borderImage: none);
                 }
 
                 &.active {
                     a {
-                        .eia-508-link(@color: @eia-508-link-color; @borderBottom: 3px solid @eia-508-link-color; @borderImage: none);
+                        .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: 3px solid var(--eia-508-link-color); @borderImage: none);
                     }
                 }
             }
@@ -816,23 +816,23 @@ a[href*=".pptx"] {
 
                 //a,
                 //&:hover {
-                .eia-508-link(@color: @eia-508-link-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent);
-                .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 0 solid @transparent; @background: @eia-dark-link-color; @outline: 5px solid @eia-dark-link-color; @outlineOffset: -5px);
+                .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: 0 solid transparent; @borderImage: none);
+                .eia-508-link-hover(@color: var(--eia-dark-link-color); @borderBottom: 0 solid transparent);
+                .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 0 solid transparent; @background: var(--eia-dark-link-color); @outline: 5px solid var(--eia-dark-link-color); @outlineOffset: -5px);
                 //}
 
                 &.active {
                     a {
-                        .eia-508-link(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent; @borderImage: none);
-                        .eia-508-link-hover(@color: @eia-dark-link-color; @borderBottom: 0 solid @transparent);
-                        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 0 solid @transparent; @background: @eia-dark-link-color; @outline: 5px solid @eia-dark-link-color; @outlineOffset: -5px);
+                        .eia-508-link(@color: var(--eia-dark-link-color); @borderBottom: 0 solid transparent; @borderImage: none);
+                        .eia-508-link-hover(@color: var(--eia-dark-link-color); @borderBottom: 0 solid transparent);
+                        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 0 solid transparent; @background: var(--eia-dark-link-color); @outline: 5px solid var(--eia-dark-link-color); @outlineOffset: -5px);
                     }
 
                     .dropdown-content {
                         a {
-                            .eia-508-link(@color: @eia-508-link-color; @paddingBottom: 5px; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-                            .eia-508-link-hover(@color: @eia-508-link-color; @paddingBottom: 5px; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-                            .eia-508-link-focus(@color: @eia-508-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+                            .eia-508-link(@color: var(--eia-508-link-color); @paddingBottom: 5px; @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+                            .eia-508-link-hover(@color: var(--eia-508-link-color); @paddingBottom: 5px; @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+                            .eia-508-link-focus(@color: var(--eia-508-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
                         }
                     }
                 }
@@ -840,9 +840,9 @@ a[href*=".pptx"] {
                 li {
                     .dropdown-content {
                         a {
-                            .eia-508-link(@color: @eia-508-link-color; @paddingBottom: 5px; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: none);
-                            .eia-508-link-hover(@color: @eia-508-link-color; @paddingBottom: 5px; @borderBottom: 0 solid @transparent; @borderImage: none; @textDecoration: underline);
-                            .eia-508-link-focus(@color: @eia-508-link-color; @borderBottom: 0 solid @transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
+                            .eia-508-link(@color: var(--eia-508-link-color); @paddingBottom: 5px; @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: none);
+                            .eia-508-link-hover(@color: var(--eia-508-link-color); @paddingBottom: 5px; @borderBottom: 0 solid transparent; @borderImage: none; @textDecoration: underline);
+                            .eia-508-link-focus(@color: var(--eia-508-link-color); @borderBottom: 0 solid transparent; @background: transparent; @borderImage: none; @textDecoration: underline);
                         }
                     }
                 }
@@ -851,9 +851,9 @@ a[href*=".pptx"] {
 
         .right {
             a {
-                .eia-508-link(@color: @eia-508-link-color; @borderBottom: 0 @transparent);
-                .eia-508-link-hover(@color: @eia-508-link-color; @borderBottom: 2px solid @eia-dark-link-color);
-                .eia-508-link-focus(@color: @eia-508-focus-color; @background: @eia-dark-link-color; @borderBottom: 0 @transparent);
+                .eia-508-link(@color: var(--eia-508-link-color); @borderBottom: 0 transparent);
+                .eia-508-link-hover(@color: var(--eia-508-link-color); @borderBottom: 2px solid var(--eia-dark-link-color));
+                .eia-508-link-focus(@color: var(--eia-508-focus-color); @background: var(--eia-dark-link-color); @borderBottom: 0 transparent);
             }
         }
     }

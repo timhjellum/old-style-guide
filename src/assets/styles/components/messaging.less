@@ -40,7 +40,7 @@ p {
 p,
 span {
     &.alert {
-        color: shade(@eia-red, 16%); //@eia-red;
+        color: var(--eia-508-red-color); //@eia-red;
     }
 }
 
@@ -163,18 +163,18 @@ div {
 
 .alert-wide {
     * {
-        color: @eia-508-red-color;
+        color: var(--eia-508-red-color);
     }
 
     a {
-        .eia-508-link(@color: @eia-508-red-color; @borderBottom: 2px dotted @eia-508-red-color; @borderImage: none; );
-        .eia-508-link-hover(@color: @eia-508-red-color; @borderBottom: 2px solid @eia-508-red-color);
-        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: @eia-508-red-color);
+        .eia-508-link(@color: var(--eia-508-red-color); @borderBottom: 2px dotted var(--eia-508-red-color); @borderImage: none; );
+        .eia-508-link-hover(@color: var(--eia-508-red-color); @borderBottom: 2px solid var(--eia-508-red-color));
+        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 1px solid transparent; @background: var(--eia-508-red-color));
     }
 
-    background: @eia-508-red-bg-color;
-    border-top: 3px solid @eia-508-red-color;
-    border-bottom: 3px solid @eia-508-red-color;
+    background: var(--eia-508-red-bg-color);
+    border-top: 3px solid var(--eia-508-red-color);
+    border-bottom: 3px solid var(--eia-508-red-color);
 }
 
 //.alert-wide,
@@ -182,23 +182,23 @@ div {
 .error,
 .alert {
     * {
-        color: @eia-508-red-color;
+        color: var(--eia-508-red-color);
     }
 
     a {
-        .eia-508-link(@color: @eia-508-red-color; @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, @eia-508-red-color 0, @eia-508-red-color 3px) 2 stretch; );
-        .eia-508-link-hover(@color: @eia-508-red-color; @borderBottom: 2px solid @eia-508-red-color);
-        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: @eia-508-red-color);
+        .eia-508-link(@color: var(--eia-508-red-color); @borderBottom: 1px solid transparent; @borderImage: repeating-linear-gradient(to right, transparent, transparent 2px, var(--eia-508-red-color) 0, var(--eia-508-red-color) 3px) 2 stretch; );
+        .eia-508-link-hover(@color: var(--eia-508-red-color); @borderBottom: 2px solid var(--eia-508-red-color));
+        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 1px solid transparent; @background: var(--eia-508-red-color));
     }
 
-    background: @eia-508-red-bg-color;
+    background: var(--eia-508-red-bg-color);
 }
 
 .info {
     a {
-        .eia-508-link(@color: shade(@eia-blue, 16%); @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, shade(@eia-blue, 16%) 0, shade(@eia-blue, 16%) 3px) 2 stretch);
-        .eia-508-link-hover(@color: shade(@eia-blue, 16%); @borderBottom: 2px solid shade(@eia-blue, 16%));
-        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: shade(@eia-blue, 16%));
+        .eia-508-link(@color: var(--eia-blue-shade-16); @borderBottom: 1px solid transparent; @borderImage: repeating-linear-gradient(to right, transparent, transparent 2px, var(--eia-blue-shade-16) 0, var(--eia-blue-shade-16) 3px) 2 stretch);
+        .eia-508-link-hover(@color: var(--eia-blue-shade-16); @borderBottom: 2px solid var(--eia-blue-shade-16));
+        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 1px solid transparent; @background: var(--eia-blue-shade-16));
     }
 
     //color: @eia-dark-grey;
@@ -212,9 +212,9 @@ div {
 
 .note {
     a {
-        .eia-508-link(@color: shade(@eia-blue, 25%); @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, shade(@eia-blue, 25%) 0, shade(@eia-blue, 25%) 3px) 2 stretch);
-        .eia-508-link-hover(@color: shade(@eia-blue, 25%); @borderBottom: 2px solid shade(@eia-blue, 25%));
-        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: shade(@eia-blue, 25%));
+        .eia-508-link(@color: var(--eia-508-notice-blue-color); @borderBottom: 1px solid transparent; @borderImage: repeating-linear-gradient(to right, transparent, transparent 2px, var(--eia-508-notice-blue-color) 0, var(--eia-508-notice-blue-color) 3px) 2 stretch);
+        .eia-508-link-hover(@color: var(--eia-508-notice-blue-color); @borderBottom: 2px solid var(--eia-508-notice-blue-color));
+        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 1px solid transparent; @background: var(--eia-508-notice-blue-color));
     }
 
     //color: @eia-dark-grey;
@@ -230,13 +230,13 @@ div {
 .notice {
     a {
         // the notice 508 compliance link decoration is clashing on the international pages
-        color: @eia-508-notice-blue-color;
+        color: var(--eia-508-notice-blue-color);
         //padding-bottom: 0;
         //text-decoration: underline dotted 2px;
         //text-underline-offset: 2px;
 
         &:hover {
-            color: @eia-508-notice-blue-color;
+            color: var(--eia-508-notice-blue-color);
             //padding-bottom: 0;
             //text-decoration: underline solid 2px;
             //text-underline-offset: 2px;
@@ -245,19 +245,19 @@ div {
         //.eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: @eia-508-notice-blue-color);
     }
 
-    background: @eia-508-notice-blue-bg-color;
+    background: var(--eia-508-notice-blue-bg-color);
 }
 
 .call-out-wide,
 .call-out {
     a {
-        .eia-508-link(@color: shade(@eia-blue, 20%); @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, shade(@eia-blue, 20%) 0, shade(@eia-blue, 20%) 3px) 2 stretch);
-        .eia-508-link-hover(@color: shade(@eia-blue, 20%); @borderBottom: 2px solid shade(@eia-blue, 20%); @borderImage: none);
-        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: shade(@eia-blue, 20%));
+        .eia-508-link(@color: var(--eia-blue-shade-20); @borderBottom: 1px solid transparent; @borderImage: repeating-linear-gradient(to right, transparent, transparent 2px, var(--eia-blue-shade-20) 0, var(--eia-blue-shade-20) 3px) 2 stretch);
+        .eia-508-link-hover(@color: var(--eia-blue-shade-20); @borderBottom: 2px solid var(--eia-blue-shade-20); @borderImage: none);
+        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 1px solid transparent; @background: var(--eia-blue-shade-20));
     }
 
     //color: @eia-dark-grey;
-    background: @eia-508-call-out-bg-color;
+    background: var(--eia-508-call-out-bg-color);
 
     /*
 	p {
@@ -269,17 +269,17 @@ div {
 .success-wide,
 .success {
     * {
-        color: @eia-508-green-color;
+        color: var(--eia-508-green-color);
     }
 
     a {
-        .eia-508-link(@color: @eia-508-green-color; @borderBottom: 1px solid @transparent; @borderImage: repeating-linear-gradient(to right, @transparent, @transparent 2px, @eia-508-green-color 0, @eia-508-green-color 3px) 2 stretch);
-        .eia-508-link-hover(@color: @eia-508-green-color; @borderBottom: 2px solid @eia-508-green-color; @borderImage: none);
-        .eia-508-link-focus(@color: @eia-508-focus-color; @borderBottom: 1px solid @transparent; @background: @eia-508-green-color);
+        .eia-508-link(@color: var(--eia-508-green-color); @borderBottom: 1px solid transparent; @borderImage: repeating-linear-gradient(to right, transparent, transparent 2px, var(--eia-508-green-color) 0, var(--eia-508-green-color) 3px) 2 stretch);
+        .eia-508-link-hover(@color: var(--eia-508-green-color); @borderBottom: 2px solid var(--eia-508-green-color); @borderImage: none);
+        .eia-508-link-focus(@color: var(--eia-508-focus-color); @borderBottom: 1px solid transparent; @background: var(--eia-508-green-color));
     }
 
     //color: @eia-508-green-color;
-    background: @eia-508-green-bg-color;
+    background: var(--eia-508-green-bg-color);
 
 
 }

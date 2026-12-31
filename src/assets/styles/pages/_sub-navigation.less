@@ -28,7 +28,7 @@
             width: 100%;
             margin: 20px 0 1.45em 0;
             display: inline-block;
-            border-bottom: 1px solid @eia-blue;
+            border-bottom: 1px solid var(--eia-blue);
 
             ul {
                 ul {
@@ -46,7 +46,7 @@
 
                         li {
                             float: left;
-                            background-color: @eia-white;
+                            background-color: var(--eia-white);
                             padding: 10px 10px 10px 10px;
 
 
@@ -54,13 +54,13 @@
                             a {
                                 line-height: 1.0;
                                 text-transform: uppercase;
-                                font-size: @xSmall; // 12 pixels
+                                font-size: var(--xsm); // 12 pixels
                                 font-weight: var(--500);
                             }
 
                             &.active {
-                                border: 1px solid @eia-blue;
-                                border-bottom: 1px solid @eia-white;
+                                border: 1px solid var(--eia-blue);
+                                border-bottom: 1px solid var(--eia-white);
                                 position: relative;
                                 margin-bottom: -1px;
 
@@ -80,7 +80,7 @@
     /* ***** ***** ***** *** sub-navigation  *** ***** ***** ***** */
     /* ***** ***** ***** ***** ***** ***** ***** ***** ***** ***** */
     .sub-navigation {
-        font-size: @baseFontSize;
+        font-size: var(--base-font-size);
         margin: 1em;
         padding: 0;
         width: 100%;
@@ -126,7 +126,7 @@
 
 
                 a {
-                    font-size: @xSmall; // 12 pixels
+                    font-size: var(--xsm); // 12 pixels
                     font-weight: var(--500);
                     display: flex; // added
                     flex-direction: row; // required for the icon to align right;
@@ -196,7 +196,7 @@
         .left-nav {
             &>li {
                 a {
-                    font-size: @xSmall; // 12 pixels
+                    font-size: var(--xsm); // 12 pixels
                     //font-size: @large; // 15 pixels // this is the correct size. The mobile size is smaller to fit in the mobile resolution
                 }
             }
@@ -271,7 +271,7 @@
         height: 30px;
         .gradient(180deg, rgba(254, 254, 254, 1) 0%, rgba(253, 253, 253, 1) 50%, rgba(244, 244, 244, 1) 90%, rgba(238, 238, 238, 1) 100%);
         //background: linear-gradient(0deg, rgba(238, 238, 238, 1) 0%, rgba(252, 252, 252, 1) 50%, rgba(244, 244, 244, 1) 90%, rgba(255, 255, 255, 1) 100%);
-        border-bottom: 1px solid fade(@eia-black, 45%);
+        border-bottom: 1px solid var(--eia-black-alpha-45);
         padding: 0; // added
         margin: 0 0 26px 0;
         position: relative;
@@ -299,7 +299,7 @@
                     border-bottom: 0 solid transparent;
                     border-image: none;
                     text-decoration: none;
-                    font-size: @xSmall; // small
+                    font-size: var(--xsm); // small
                     font-weight: var(--500);
                 }
 
@@ -321,7 +321,7 @@
                 }
 
                 &:hover {
-                    background: @eia-blue;
+                    background: var(--eia-blue);
 
 
                     a {
@@ -338,10 +338,10 @@
                 }
 
                 &.active {
-                    background-color: @eia-white;
-                    border-top: 2px solid @eia-darker-blue;
-                    border-right: 1px solid fade(@eia-black, 45%);
-                    border-left: 1px solid fade(@eia-black, 45%);
+                    background-color: var(--eia-white);
+                    border-top: 2px solid var(--eia-darker-blue);
+                    border-right: 1px solid var(--eia-black-alpha-45);
+                    border-left: 1px solid var(--eia-black-alpha-45);
                     border-bottom: none;
 
                     a {
@@ -372,7 +372,7 @@
                     }
 
                     &:hover {
-                        background: @eia-blue;
+                        background: var(--eia-blue);
 
                         a {
                             .ico {
@@ -397,9 +397,9 @@
                     z-index: 1;
 
                     a {
-                        font-size: @xSmall;
+                        font-size: var(--xsm);
                         font-weight: var(--400);
-                        color: @eia-508-link-color;
+                        color: var(--eia-508-link-color);
 
                         &:hover {
                             text-decoration: underline;
@@ -417,8 +417,8 @@
                     h4 {
                         margin: 12px 0 6px 0;
                         padding-bottom: 2px;
-                        border-bottom: 1px solid @eia-divider-color;
-                        font-size: @xSmall;
+                        border-bottom: 1px solid var(--eia-divider-color);
+                        font-size: var(--xsm);
                         font-weight: var(--600);
                         height: 30px;
                     }
@@ -427,10 +427,10 @@
 
                 .dropdown-content {
                     margin: 0;
-                    border-top: 3px solid @eia-blue;
+                    border-top: 3px solid var(--eia-blue);
                     z-index: 200;
                     position: absolute;
-                    background-color: @eia-white;
+                    background-color: var(--eia-white);
                     min-width: 160px;
                     box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
                     padding: 6px 16px 12px;
@@ -502,7 +502,7 @@ li {
                     border-image: none;
                     padding-top: 3px; // moved padding here 8 + 6 = 14
                     text-decoration: none;
-                    font-size: @xSmall; // xxSmall
+                    font-size: var(--xsm); // xxSmall
                     font-weight: var(--500);
                     border-bottom: 2px solid transparent;
                     text-transform: uppercase;

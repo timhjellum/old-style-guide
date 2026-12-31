@@ -124,7 +124,7 @@ table[class*="basic"] {
 }
 
 table[class*="basic"] {
-    border-bottom: 2px solid @eia-blue;
+    border-bottom: 2px solid var(--eia-blue);
     margin: 0;
     //overflow-y: hidden;
     overflow-x: auto;
@@ -178,7 +178,7 @@ table[class*="basic"] {
         tr {
             &:last-child {
                 th {
-                    border-bottom: 2px solid @eia-blue;
+                    border-bottom: 2px solid var(--eia-blue);
                 }
             }
 
@@ -242,20 +242,20 @@ table[class*="basic"] {
             tr {
                 &:first-child {
                     th[colspan] {
-                        border-bottom: 1px solid @eia-divider-color;
+                        border-bottom: 1px solid var(--eia-divider-color);
                         text-align: left;
                     }
                 }
             }
 
             th[rowspan] {
-                border-bottom: 2px solid @eia-blue;
+                border-bottom: 2px solid var(--eia-blue);
             }
         }
 
         &.nested-header {
             th {
-                border-top: 1px solid @eia-divider-color;
+                border-top: 1px solid var(--eia-divider-color);
                 //background-color: @eia-white;
                 padding: 8px 10px 7px 10px;
             }
@@ -328,7 +328,7 @@ table[class*="basic"] {
             th {
                 //.normal();
                 text-align: left;
-                border-top: 1px dashed @eia-dash-color;
+                border-top: 1px dashed var(--eia-dash-color);
                 white-space: normal;
             }
 
@@ -359,7 +359,7 @@ table[class*="basic"] {
             td {
                 //padding: 6px 10px 5px 10px;
                 text-align: right;
-                border-top: 1px dashed @eia-dash-color;
+                border-top: 1px dashed var(--eia-dash-color);
                 white-space: normal;
 
                 &.ico {
@@ -442,12 +442,12 @@ table[class*="basic"] {
 
                 td,
                 th {
-                    color: fade(@eia-black, 40%);
+                    color: var(--eia-black-alpha-40);
                 }
 
                 +tr th,
                 +tr td {
-                    border-top: 1px solid fade(@eia-black, 40%);
+                    border-top: 1px solid var(--eia-black-alpha-40);
                 }
             }
 
@@ -469,7 +469,7 @@ table[class*="basic"] {
 
                 th,
                 td {
-                    border-top: 1px solid @eia-blue;
+                    border-top: 1px solid var(--eia-blue);
                 }
             }
 
@@ -477,7 +477,7 @@ table[class*="basic"] {
 
                 th,
                 td {
-                    border-top: 1px solid @eia-blue;
+                    border-top: 1px solid var(--eia-blue);
                     font-weight: var(--700); // 700
                 }
             }
@@ -512,7 +512,7 @@ table[class*="basic"] {
                 th,
                 td {
                     color: var(--eia-508-dark-grey);
-                    border-top: 1px solid @eia-divider-color;
+                    border-top: 1px solid var(--eia-divider-color);
 
                     &.no-border {
                         border-top: none;
@@ -529,7 +529,7 @@ table[class*="basic"] {
                 padding: 12px 10px 10px 10px;
                 font-size: var(--sm);
                 text-align: right;
-                border-top: 1px dashed @eia-dash-color;
+                border-top: 1px dashed var(--eia-dash-color);
 
                 a {
                     font-size: var(--sm);
@@ -542,7 +542,7 @@ table[class*="basic"] {
 
             &:first-child {
                 td {
-                    border-top: 2px solid @eia-blue;
+                    border-top: 2px solid var(--eia-blue);
                 }
             }
         }
@@ -924,7 +924,7 @@ table[class*="basic"] {
             tr {
                 &:last-child {
                     th {
-                        border-bottom: 2.5px solid @eia-blue;
+                        border-bottom: 2.5px solid var(--eia-blue);
                     }
                 }
             }
@@ -933,13 +933,13 @@ table[class*="basic"] {
                 tr {
                     &:first-child {
                         th[colspan] {
-                            border-bottom: 1.25px solid @eia-dash-color;
+                            border-bottom: 1.25px solid var(--eia-dash-color);
                         }
                     }
                 }
 
                 th[rowspan] {
-                    border-bottom: 2.5px solid @eia-blue;
+                    border-bottom: 2.5px solid var(--eia-blue);
                 }
             }
         }

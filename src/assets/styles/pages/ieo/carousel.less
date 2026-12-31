@@ -12,7 +12,7 @@
         .carousel {
             &.energy-outlook {
                 width: 100%;
-                border-bottom: 4px solid @eia-blue; // @eia-blue;
+                border-bottom: 4px solid var(--eia-blue); // @eia-blue;
 
                 .carousel__dots {
                     position: absolute !important; // !important is for codepen only
@@ -37,20 +37,20 @@
                             top: 50%;
                             left: 50%;
                             transform: translate(-50%, -50%);
-                            background-color: @eia-dash-color;
+                            background-color: var(--eia-dash-color);
                             opacity: 1; //.25;
                             transition: opacity 0.15s ease-in-out;
                         }
 
                         &.is-selected {
                             &:after {
-                                background-color: @eia-blue; // @eia-blue;
+                                background-color: var(--eia-blue); // @eia-blue;
                             }
                         }
 
                         &:hover {
                             &:after {
-                                background-color: @eia-blue; // @eia-blue;
+                                background-color: var(--eia-blue); // @eia-blue;
                             }
                         }
                     }
@@ -116,7 +116,7 @@
 
                     .carousel__button {
                         font-size: 80px !important;
-                        color: @eia-blue;
+                        color: var(--eia-blue);
                         font-weight: var(--700); // 700
                         height: 500px;
                         width: 30px;
@@ -137,7 +137,7 @@
                             top: 0;
                             transform: none;
                             font-size: 80px !important;
-                            color: @eia-blue;
+                            color: var(--eia-blue);
                         }
 
                         &.is-prev {
@@ -145,7 +145,7 @@
                             top: 0;
                             transform: none;
                             font-size: 80px !important;
-                            color: @eia-blue;
+                            color: var(--eia-blue);
                         }
                     }
                 }

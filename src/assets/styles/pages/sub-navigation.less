@@ -159,7 +159,7 @@
             height: 30px;
             .gradient(180deg, rgba(254, 254, 254, 1) 0%, rgba(253, 253, 253, 1) 50%, rgba(244, 244, 244, 1) 90%, rgba(238, 238, 238, 1) 100%);
             //background: linear-gradient(0deg, rgba(238, 238, 238, 1) 0%, rgba(252, 252, 252, 1) 50%, rgba(244, 244, 244, 1) 90%, rgba(255, 255, 255, 1) 100%);
-            border-bottom: 1px solid fade(@eia-black, 45%);
+            border-bottom: 1px solid var(--eia-black-alpha-45);
             margin: 0 0 26px 0;
 
             .left-nav {
@@ -209,7 +209,7 @@
                     }
 
                     &:hover {
-                        background: @eia-blue;
+                        background: var(--eia-blue);
 
                         a {
                             .ico {
@@ -223,10 +223,10 @@
                     }
 
                     &.active {
-                        background-color: @eia-white;
-                        border-top: 2px solid @eia-darker-blue;
-                        border-right: 1px solid fade(@eia-black, 45%);
-                        border-left: 1px solid fade(@eia-black, 45%);
+                        background-color: var(--eia-white);
+                        border-top: 2px solid var(--eia-darker-blue);
+                        border-right: 1px solid var(--eia-black-alpha-45);
+                        border-left: 1px solid var(--eia-black-alpha-45);
                         border-bottom: none;
 
                         a {
@@ -257,7 +257,7 @@
                         }
 
                         &:hover {
-                            background: @eia-blue;
+                            background: var(--eia-blue);
 
                             a {
                                 .ico {
@@ -292,7 +292,7 @@
                         h4 {
                             margin: 12px 0 6px 0;
                             padding-bottom: 2px;
-                            border-bottom: 1px solid @eia-divider-color;
+                            border-bottom: 1px solid var(--eia-divider-color);
                             font-size: var(--lrg);
                             font-weight: var(--600);
                             height: 30px;
@@ -303,11 +303,11 @@
                     .dropdown-content {
 
                         margin: 0;
-                        border-top: 3px solid @eia-blue;
+                        border-top: 3px solid var(--eia-blue);
                         z-index: 200;
                         //display: none;
                         position: absolute;
-                        background-color: @eia-white;
+                        background-color: var(--eia-white);
                         min-width: 160px;
                         box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
                         padding: 6px 16px 12px 16px;

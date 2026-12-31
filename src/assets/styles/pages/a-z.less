@@ -123,7 +123,7 @@
 
 @media (min-width: 1px) {
     .az-list {
-        background-color: tint(@eia-blue, 90%);
+        background-color: var(--eia-blue-tint-90);
         
         //color: @eia-dark-grey;
         font-size: 1.625rem; // 20pt 26px
@@ -142,15 +142,15 @@
 
             //color: @eia-blue;
             &.active {
-                background-color: @eia-blue;
-                color: @eia-white;
+                background-color: var(--eia-blue);
+                color: var(--eia-white);
                 text-decoration: none;
                 cursor: pointer;
             }
 
             &:hover {
-                background-color: @eia-blue;
-                color: @eia-white;
+                background-color: var(--eia-blue);
+                color: var(--eia-white);
                 text-decoration: none;
                 cursor: pointer;
             }

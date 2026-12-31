@@ -111,10 +111,10 @@ input[type=button] {
 */
 .image-download {
     text-transform: uppercase;
-    font-size: @medium; // 14 pixels
+    font-size: var(--med); // 14 pixels
     float: right;
     margin-bottom: 20px;
-    color: @eia-508-link-color;
+    color: var(--eia-508-link-color);
     border: none;
     background: none;
     cursor: pointer;
@@ -143,7 +143,7 @@ input[type=button] {
 select {
     padding: 0 0 0 5px;
     margin: 0;
-    font-size: @xSmall; // 12 pixels
+    font-size: var(--xsm); // 12 pixels
     outline-width: 0;
 }
 
@@ -174,7 +174,7 @@ select {
 
     ul {
         margin: 0 0 1em 0;
-        font-size: @medium; // 14 pixels
+        font-size: var(--med); // 14 pixels
         padding: 0;
 
         li {
@@ -194,9 +194,9 @@ select {
         display: inline-block;
         padding: 6px;
         margin: 0;
-        border: 1px solid @eia-blue;
-        color: @eia-508-link-color;
-        font-size: @medium; // 14 pixels
+        border: 1px solid var(--eia-blue);
+        color: var(--eia-508-link-color);
+        font-size: var(--med); // 14 pixels
         background-color: white;
         text-align: center;
     }
@@ -219,16 +219,16 @@ select {
 	}
 	*/
     .required-notification {
-        color: @eia-red;
+        color: var(--eia-red);
 
 
         float: right;
-        font-size: @xSmall; // 12 pixels
+        font-size: var(--xsm); // 12 pixels
     }
 
     .required {
-        color: @eia-red;
-        font-size: @xSmall; // 12 pixels
+        color: var(--eia-red);
+        font-size: var(--xsm); // 12 pixels
     }
 
     textarea {
@@ -269,17 +269,17 @@ select {
 */
             &:valid {
                 +.form_hint {
-                    background: @eia-green;
+                    background: var(--eia-green);
                 }
 
                 +.form_hint::before {
-                    color: @eia-green;
+                    color: var(--eia-green);
                 }
 
                 .valid {
                     background: #fff;
-                    box-shadow: 0 0 5px @eia-green;
-                    border-color: @eia-green;
+                    box-shadow: 0 0 5px var(--eia-green);
+                    border-color: var(--eia-green);
 
                     +span {
                         position: relative;
@@ -304,9 +304,9 @@ select {
 
             &:invalid {
                 .invalid {
-                    background: @eia-white;
-                    box-shadow: 0 0 5px @eia-red;
-                    border-color: @eia-red;
+                    background: var(--eia-white);
+                    box-shadow: 0 0 5px var(--eia-red);
+                    border-color: var(--eia-red);
 
                     +span {
                         position: relative;
@@ -319,7 +319,7 @@ select {
                             content: "x";
                             margin: 0 0 0 6px;
                             font-weight: var(--700); // 700
-                            color: @eia-red;
+                            color: var(--eia-red);
                             display: inline-block;
                             position: absolute;
                         }
@@ -330,7 +330,7 @@ select {
     }
 
     .form_hint {
-        background: @eia-red;
+        background: var(--eia-red);
         border-radius: 3px 3px 3px 3px;
         color: white;
         margin-left: 4px;
@@ -345,7 +345,7 @@ select {
         &:before {
             content: "\25C0";
             /* left point triangle in escaped unicode */
-            color: @eia-red;
+            color: var(--eia-red);
             position: absolute;
             top: 7px;
             left: -6px;
@@ -353,11 +353,11 @@ select {
     }
 
     :-moz-placeholder {
-        color: @eia-blue;
+        color: var(--eia-blue);
     }
 
     :-webkit-input-placeholder {
-        color: @eia-blue;
+        color: var(--eia-blue);
     }
 
     :-webkit-validation-bubble-message {
@@ -401,7 +401,7 @@ fieldset,
     width: 100%;
     display: table;
     float: left;
-    border: 1px solid @eia-blue;
+    border: 1px solid var(--eia-blue);
     text-align: left;
 
 
@@ -420,8 +420,8 @@ fieldset,
 
         white-space: normal;
         /* 1 */
-        color: @eia-508-link-color;
-        font-size: @xSmall; // 12 pixels
+        color: var(--eia-508-link-color);
+        font-size: var(--xsm); // 12 pixels
         line-height: 1em;
         margin: 0 0 0 4px;
         padding: 0 4px;
@@ -438,10 +438,10 @@ fieldset,
     }
 
     &.green {
-        border: 1px solid @eia-green;
+        border: 1px solid var(--eia-green);
 
         legend {
-            color: @eia-green;
+            color: var(--eia-green);
         }
     }
 }
@@ -481,7 +481,7 @@ ul {
 
         li {
             &.custom-checkbox {
-                font-size: @medium; // 14 pixels
+                font-size: var(--med); // 14 pixels
                 margin-bottom: 2px;
                 margin-left: 2px;
                 width: 100%;
@@ -492,7 +492,7 @@ ul {
                 }
 
                 span {
-                    font-size: @medium; // 14 pixels
+                    font-size: var(--med); // 14 pixels
                     margin-bottom: 2px;
                     margin-left: 2px;
                 }
@@ -509,7 +509,7 @@ ul {
                         &:before {
                             content: "";
                             background: #fff;
-                            border: 1px solid @eia-blue;
+                            border: 1px solid var(--eia-blue);
                             display: block;
                             float: left;
                             width: 10px;
@@ -522,7 +522,7 @@ ul {
                     &:checked {
                         +.custom-checkbox-label {
                             &:before {
-                                border: 1px solid @eia-blue;
+                                border: 1px solid var(--eia-blue);
                             }
 
                             &:before {
@@ -534,7 +534,7 @@ ul {
 
                     &:focus {
                         +.custom-checkbox-label {
-                            outline: 1px solid @eia-divider-color;
+                            outline: 1px solid var(--eia-divider-color);
                         }
                     }
                 }
@@ -598,7 +598,7 @@ td {
                 &:before {
                     content: "";
                     background: #fff;
-                    border: 1px solid @eia-blue;
+                    border: 1px solid var(--eia-blue);
                     display: block;
                     float: left;
 
@@ -615,7 +615,7 @@ td {
                     &:before {
                         content: "";
                         background: #fff;
-                        border: 1px solid @eia-blue;
+                        border: 1px solid var(--eia-blue);
                         display: block;
                         float: left;
 
@@ -636,7 +636,7 @@ td {
 
             &:focus {
                 +.custom-checkbox-label {
-                    outline: 1px solid @eia-divider-color;
+                    outline: 1px solid var(--eia-divider-color);
                 }
             }
         }
@@ -669,7 +669,7 @@ td {
     button,
     input[type="button"] {
         //.font;
-        font-size: @xSmall; // 12 pixels
+        font-size: var(--xsm); // 12 pixels
         color: var(--eia-508-dark-grey);
         float: left;
         padding: 3px 8px;
@@ -677,23 +677,23 @@ td {
     }
 
     button {
-        background-color: @eia-blue;
-        border: 1px solid @eia-blue;
+        background-color: var(--eia-blue);
+        border: 1px solid var(--eia-blue);
         border-radius: 3px;
         -webkit-border-radius: 3px;
         -moz-border-radius: 3px;
         -ms-border-radius: 3px;
         -o-border-radius: 3px;
-        color: @eia-white;
+        color: var(--eia-white);
         font-weight: var(--700); // 700
         padding: 6px 20px;
         text-align: center;
         margin: 0.5em 0.5em 0 0;
 
         &:hover {
-            background-color: @eia-dark-blue;
-            border: 1px solid @eia-dark-blue;
-            color: @eia-white;
+            background-color: var(--eia-dark-blue);
+            border: 1px solid var(--eia-dark-blue);
+            color: var(--eia-white);
             cursor: pointer;
         }
     }
@@ -704,7 +704,7 @@ td {
     width: 100%;
     padding: 0;
     margin: 0;
-    font-size: @xSmall; // 12 pixels
+    font-size: var(--xsm); // 12 pixels
 
     &:focus {
         outline: none;
@@ -736,7 +736,7 @@ td {
         background: #fff;
         z-index: 2;
         position: absolute;
-        border: 1px solid @eia-508-link-color;
+        border: 1px solid var(--eia-508-link-color);
         border-top: none;
         box-shadow: 0px 9px 9px -2px rgba(0, 0, 0, 0.4);
         padding: 6px 0;
@@ -746,7 +746,7 @@ td {
             content: "";
             height: 0;
             width: calc(100% - 20px);
-            border-top: 1px solid @eia-divider-color;
+            border-top: 1px solid var(--eia-divider-color);
             display: block;
             margin: 0 10px 12px 10px;
         }
@@ -766,15 +766,15 @@ td {
                 color: var(--eia-508-dark-grey);
 
                 a {
-                    color: @eia-508-link-color;
+                    color: var(--eia-508-link-color);
                     text-decoration: none;
                     line-height: 1.4;
-                    font-size: @medium; // 14 pixels
+                    font-size: var(--med); // 14 pixels
                 }
 
                 &:hover {
                     text-decoration: underline;
-                    color: @eia-508-link-color;
+                    color: var(--eia-508-link-color);
                 }
 
                 &.head {
@@ -833,7 +833,7 @@ td {
     .dropdown-button {
 
         padding: 6px 0 2px 8px;
-        color: @eia-508-link-color;
+        color: var(--eia-508-link-color);
         display: inline-block;
         cursor: pointer;
         width: 100%;
@@ -841,7 +841,7 @@ td {
         &>.text {
 
             margin-right: 6px;
-            font-size: @small; // 13 pixels
+            font-size: var(--sm); // 13 pixels
         }
     }
 }
@@ -951,7 +951,7 @@ td {
         line-height: inherit;
         color: var(--eia-508-dark-grey);
         border: 0;
-        border-bottom: 1px solid @eia-divider-color;
+        border-bottom: 1px solid var(--eia-divider-color);
     }
 
     label {
@@ -1182,7 +1182,7 @@ td {
     .input-group-sm>.input-group-btn>.btn {
         height: 30px;
         padding: 5px 10px;
-        font-size: @xSmall; // 12 pixels
+        font-size: var(--xsm); // 12 pixels
         line-height: 1.5;
         border-radius: 3px;
     }
@@ -1209,7 +1209,7 @@ td {
     .form-group-sm .form-control {
         height: 30px;
         padding: 5px 10px;
-        font-size: @xSmall; // 12 pixels
+        font-size: var(--xsm); // 12 pixels
         line-height: 1.5;
         border-radius: 3px;
     }
@@ -1228,7 +1228,7 @@ td {
         height: 30px;
         min-height: 34px;
         padding: 6px 10px;
-        font-size: @xSmall; // 12 pixels
+        font-size: var(--xsm); // 12 pixels
         line-height: 1.5;
     }
 

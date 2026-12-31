@@ -261,7 +261,7 @@ table {
                 tr {
                     &:first-child {
                         th[colspan] {
-                            border-bottom: 1.25px solid @eia-dash-color;
+                            border-bottom: 1.25px solid var(--eia-dash-color);
                         }
                     }
                 }
@@ -316,7 +316,7 @@ table {
 
             .nested-header {
                 th {
-                    border-top: 1px solid @eia-divider-color;
+                    border-top: 1px solid var(--eia-divider-color);
                     padding: 8px 10px 7px 10px;
                 }
             }
@@ -327,13 +327,13 @@ table {
                 th {
                     ////.normal();
                     text-align: left;
-                    border-top: 1px dashed @eia-dash-color;
+                    border-top: 1px dashed var(--eia-dash-color);
                     white-space: normal;
                 }
 
                 td {
                     text-align: right;
-                    border-top: 1px dashed @eia-dash-color;
+                    border-top: 1px dashed var(--eia-dash-color);
                     white-space: normal;
 
                     &.ico {
@@ -420,11 +420,11 @@ table {
                 &.past-holiday {
 
                     >* {
-                        color: fade(@eia-black, 40%);
+                        color: var(--eia-black-alpha-40);
                         //}
                         //+tr th,
                         //+tr td {
-                        border-top: 1px solid fade(@eia-black, 40%);
+                        border-top: 1px solid var(--eia-black-alpha-40);
                     }
                 }
 
@@ -465,8 +465,8 @@ table {
 
                         //th,
                         //td {
-                        color: @eia-black;
-                        border-top: 1px solid @eia-divider-color;
+                        color: var(--eia-black);
+                        border-top: 1px solid var(--eia-divider-color);
 
                         &.no-border {
                             border-top: none;
@@ -490,7 +490,7 @@ table {
                     padding: 12px 10px 10px 10px;
                     font-size: var(--xxsm);
                     text-align: right;
-                    border-top: 1px dashed @eia-dash-color;
+                    border-top: 1px dashed var(--eia-dash-color);
 
                     a {
                         font-size: var(--xxsm);
