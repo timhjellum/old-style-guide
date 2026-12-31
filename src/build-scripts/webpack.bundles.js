@@ -16,10 +16,17 @@ const ROOT = path.resolve(__dirname, '../../')
 const ENTRIES = './src/build-scripts/entries/'
 
 // Leave server paths like url(/global/images/...) alone; css-loader 4+ would try to find them on disk.
-const cssLoader = { loader: 'css-loader', options: { sourceMap: false, url: { filter: url => !url.startsWith('/') } } }
+// (css-loader 3 to 5 take the filter as a plain function, 6 and up inside an object. Both work here.)
+const keepServerPaths = url => !url.startsWith('/')
+const cssLoaderMajor = parseInt(require('css-loader/package.json').version, 10)
+const cssLoader = {
+	loader: 'css-loader',
+	options: { sourceMap: false, url: cssLoaderMajor >= 6 ? { filter: keepServerPaths } : keepServerPaths }
+}
 
 // name: [js file, css file, options]
 //   sourceMap: false -> no .map file (as before for these bundles)
+//   entry: 'page-nav' -> build from another bundle's entry file (these three are the same code)
 //   globalFonts: true -> fonts referenced as /global/fonts/... in the CSS
 const BUNDLES = {
 	'global':          ['scripts/global.min.js',                 'styles/global.min.css',                 { globalFonts: true }],
@@ -30,15 +37,14 @@ const BUNDLES = {
 	'ieo':             ['scripts/global.ieo.min.js',             'styles/global.ieo.min.css'],
 	'ieo-page-nav':    ['../outlooks/ieo/scripts/global.ieo-page-nav.min.js', '../outlooks/ieo/styles/global.ieo-page-nav.min.css'],
 	'international':   ['scripts/global.international.min.js',   'styles/global.international.min.css'],
-	'l-ng':            ['scripts/global.l-ng.min.js',            'styles/global.l-ng.min.css'],
 	'legacy':          ['scripts/eia-scripts.min.js',            'styles/eia-styles.min.css',             { sourceMap: false }],
 	'mecs':            ['scripts/global.mecs.min.js',            'styles/global.mecs.min.css'],
 	'navigator':       ['scripts/global.navigator.min.js',       'styles/global.navigator.min.css',       { sourceMap: false }],
 	'opendata':        ['scripts/global.opendata.min.js',        'styles/global.opendata.min.css',        { globalFonts: true }],
 	'outlooks':        ['scripts/global.outlooks.min.js',        'styles/global.outlooks.min.css'],
 	'page-nav':        ['scripts/global.page-nav.min.js',        'styles/global.page-nav.min.css'],
-	'page-nav-nested': ['scripts/global.page-nav-nested.min.js', 'styles/global.page-nav-nested.min.css'],
-	'page-nav-offset': ['scripts/global.page-nav-offset.min.js', 'styles/global.page-nav-offset.min.css'],
+	'page-nav-nested': ['scripts/global.page-nav-nested.min.js', 'styles/global.page-nav-nested.min.css', { entry: 'page-nav' }],
+	'page-nav-offset': ['scripts/global.page-nav-offset.min.js', 'styles/global.page-nav-offset.min.css', { entry: 'page-nav' }],
 	'print':           ['scripts/global.print.min.js',           'styles/global.print.min.css',           { globalFonts: true }],
 	'reports':         ['scripts/reports.min.js',                'styles/reports.min.css',                { sourceMap: false }],
 	'sas':             ['scripts/global.sas.min.js',             'styles/global.sas.min.css'],
@@ -51,7 +57,7 @@ function bundleConfig(name, [js, css, opts = {}]) {
 		name,
 		mode: 'production',
 		devtool: opts.sourceMap === false ? false : 'source-map',
-		entry: ENTRIES + name + '.js',
+		entry: ENTRIES + (opts.entry || name) + '.js',
 		output: Object.assign(
 			{ path: ROOT, filename: js },
 			opts.globalFonts ? { publicPath: '/global/fonts/' } : {}

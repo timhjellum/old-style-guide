@@ -194,6 +194,14 @@ p a {
 @import './less/theme/accordions/all-open';
 
 @import './less/theme/tabs/tabs';
+
+/* load after theme/tabs and the form styles; eia-tabs before eia-flat-tabs */
+@import './less/modules/eia-tabs';
+@import './less/modules/eia-flat-tabs';
+@import './less/modules/eia-nested-flat-tabs';
+@import './less/modules/eia-select';
+@import './less/modules/eia-dropdown-menu';
+
 /*
 @import './less/theme/basic-table'; 
 @import './less/theme/tables/imports.css';

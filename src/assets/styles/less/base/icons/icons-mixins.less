@@ -17,6 +17,12 @@
     background-size: 68%;
 }
 
+// Icon from an SVG file in images/icons/, for example .icon-file('menu/international').
+// The file must be on the server at /global/images/icons/ before the CSS that uses it.
+.icon-file(@path, @position: center center) {
+    background: url("/global/images/icons/@{path}.svg") no-repeat @position;
+}
+
 // -mixin for encoding the svg-------------*/
 
 .inline-svg-code(@code ) {

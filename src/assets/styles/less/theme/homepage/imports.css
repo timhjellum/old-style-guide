@@ -1,5 +1,4 @@
-@import '../../base/_vars';
-@import '../../base/_mixins';
+@import '../../base/shared';
 @import './data-analysis-and-projections';
 @import './data-highlights';
 @import './data-tools-apps-and-maps';

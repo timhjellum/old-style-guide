@@ -22,7 +22,6 @@
 		"pagenav": "webpack --config=src/build-scripts/webpack.bundles.js --env only=page-nav",
 		"h": "webpack --config=src/build-scripts/webpack.bundles.js --env only=homepage",
 		"styleguide": "webpack --config=src/build-scripts/webpack.bundles.js --env only=style-guide",
-		"l-ng": "webpack --config=src/build-scripts/webpack.bundles.js --env only=l-ng",
 		"tables": "webpack --config=src/build-scripts/webpack.bundles.js --env only=table",
 		"international": "webpack --config=src/build-scripts/webpack.bundles.js --env only=international"
 	},

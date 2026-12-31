@@ -1,5 +1,4 @@
-@import '../../base/_vars';
-@import '../../base/_mixins';
+@import '../../base/shared';
 @import './styles';
 @import '../outlooks/shared';
 @import '../outlooks/page-footer';

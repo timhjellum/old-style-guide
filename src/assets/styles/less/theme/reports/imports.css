@@ -48,6 +48,6 @@
 @import "../../base/icons/icons-vars";
 @import "../../base/icons/icons";
 @import "../../base/icons/icons-header";
-@import "../../l2/_browse-by-tag";
+@import "../../l2/browse-by-tag";
 
 @import './styles';

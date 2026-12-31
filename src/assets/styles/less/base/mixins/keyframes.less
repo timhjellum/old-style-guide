@@ -131,6 +131,23 @@
 
 );
 
+// Fancybox (used by fancybox.css and header-footer/modals.less)
+@keyframes fancybox-fadeIn {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@keyframes fancybox-fadeOut {
+    to {
+        opacity: 0
+    }
+}
+
 @keyframes fancybox-zoomInUp {
     from {
         transform: scale(0.97) translate3d(0, 16px, 0);
@@ -162,4 +179,28 @@
         transform: translate3d(0, 30%, 0);
         opacity: 0
     }
+}
+
+// modules/expand-collapse.less
+@keyframes change-background {
+    0% {
+        background: #ffc;
+    }
+
+    100% {
+        background: #fff;
+    }
+}
+
+// modules/eia-flat-tabs.less
+@keyframes eia-flat-tab-content {
+  from {
+    opacity: 0;
+    transform: translateY(5%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0%);
+  }
 }
