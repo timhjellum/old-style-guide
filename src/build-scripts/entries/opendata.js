@@ -1,3 +1,3 @@
-import '/src/assets/styles/less/theme/opendata/imports.css'
+import '/src/assets/styles/bundles/opendata.less'
 import OpenData from '/src/assets/scripts/modules/opendata/scripts'
 new OpenData()

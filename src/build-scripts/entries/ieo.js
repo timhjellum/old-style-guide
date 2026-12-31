@@ -1,4 +1,4 @@
-import '/src/assets/styles/less/theme/ieo/imports.css'
+import '/src/assets/styles/bundles/ieo.less'
 
 import IEO from '/src/assets/scripts/modules/outlooks/ieo'
 new IEO()

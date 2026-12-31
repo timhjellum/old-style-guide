@@ -1,2 +1,2 @@
-import '/src/assets/styles/less/theme/reports/imports.css'
+import '/src/assets/styles/bundles/reports.less'
 import '/src/assets/scripts/modules/reports/reports'

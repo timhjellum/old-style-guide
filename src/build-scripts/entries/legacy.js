@@ -1,4 +1,4 @@
-import '/src/assets/styles/less/theme/legacy/imports.css'
+import '/src/assets/styles/bundles/legacy.less'
 
 import HeaderSearch from '/src/assets/scripts/modules/header-search'
 import '/src/assets/scripts/modules/mega-menu'

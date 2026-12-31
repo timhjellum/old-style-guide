@@ -1,4 +1,4 @@
-import '/src/assets/styles/less/theme/outlooks/imports.css'
+import '/src/assets/styles/bundles/outlooks.less'
 
 //import AEO from '/src/assets/scripts/modules/outlooks/aeo'
 //new AEO()

@@ -1,5 +1,4 @@
-import '/src/assets/styles/global.css'
-// previous source: import '/src/assets/styles/global.css'
+import '/src/assets/styles/bundles/global.less'
 
 import PrimaryNavigation from '/src/assets/scripts/modules/mega-menu'
 import ShrinkExpand from '/src/assets/scripts/modules/header-shrink-expand'

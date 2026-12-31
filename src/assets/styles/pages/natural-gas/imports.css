@@ -1,0 +1,7 @@
+/*
+@import '../../base/vars';
+@import '../../base/icons-mixins';
+@import '../../base/icons';
+@import '../../unused/theme/natural-gas/icons';
+*/
+@import './styles.less';
