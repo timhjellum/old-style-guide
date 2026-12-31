@@ -65,7 +65,7 @@
     &.crude-oil {
         &.active {
             &:before {
-                .icon-petroleum();
+                .icon-file('menu/petroleum');
             }
         }
     }
@@ -73,7 +73,7 @@
     &.prices {
         &.active {
             &:before {
-                .icon-markets-finance();
+                .icon-file('menu/markets-finance');
             }
         }
     }
@@ -81,7 +81,7 @@
     &.propane {
         &.active {
             &:before {
-                .icon-propane();
+                .icon-file('general/propane');
             }
         }
     }
@@ -89,7 +89,7 @@
     &.gasoline {
         &.active {
             &:before {
-                .icon-gasoline();
+                .icon-file('general/gasoline');
             }
         }
     }
@@ -97,63 +97,63 @@
     &.distillate {
         &.active {
             &:before {
-                .icon-distillate();
+                .icon-file('general/distillate');
             }
         }
     }
 
     &.crude-oil {
         &:before {
-            .icon-petroleum(@fill-color: "#d5d5d5");
+            .icon-file('menu/petroleum-light-grey');
         }
         &:hover {
             &:before {
-                .icon-petroleum(@fill-color: @eia-green);
+                .icon-file('menu/petroleum');
             }
         }
     }
 
     &.prices {
         &:before {
-            .icon-markets-finance(@fill-color: "#d5d5d5", @fill-color-lt: fade(#d5d5d5, 40%));
+            .icon-file('menu/markets-finance-light-grey');
         }
         &:hover {
             &:before {
-                .icon-markets-finance(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%));
+                .icon-file('menu/markets-finance');
             }
         }
     }
 
     &.propane {
         &:before {
-            .icon-propane(@fill-color: "#d5d5d5");
+            .icon-file('general/propane-light-grey');
         }
         &:hover {
             &:before {
-                .icon-propane(@fill-color: @eia-green);
+                .icon-file('general/propane');
             }
         }
     }
 
     &.gasoline {
         &:before {
-            .icon-gasoline(@fill-color: "#d5d5d5");
+            .icon-file('general/gasoline-light-grey');
         }
 
         &:hover {
             &:before {
-                .icon-gasoline(@fill-color: @eia-green);
+                .icon-file('general/gasoline');
             }
         }
     }
 
     &.distillate {
         &:before {
-            .icon-distillate(@fill-color: "#d5d5d5");
+            .icon-file('general/distillate-light-grey');
         }
         &:hover {
             &:before {
-                .icon-distillate(@fill-color: @eia-green);
+                .icon-file('general/distillate');
             }
         }
     }
