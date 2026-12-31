@@ -1,0 +1,160 @@
+.tabs {
+    &.petroleum-weekly {
+
+        li {
+            .ico {
+                &.grid-line {
+                    &:before {
+                        .controls-icon(28px, 28px);
+                        .icon-grid-line(@fill-color: #d5d5d5);
+                    }
+                }
+            }
+
+            &.ui-state-active {
+
+                .ico {
+                    &.grid-line {
+                        &:before {
+                            .controls-icon(28px, 28px);
+                            .icon-grid-line(@fill-color: @eia-blue);
+
+                        }
+                    }
+                }
+            }
+
+            &:hover {
+                .ico {
+                    &.grid-line {
+                        &:before {
+                            .controls-icon(28px, 28px);
+                            .icon-grid-line(@fill-color: @eia-blue);
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.ico {
+
+    &.crude-oil,
+    &.prices,
+    &.propane,
+    &.gasoline,
+    &.distillate {
+        &:before {
+            .controls-icon(@icon-width: 42px, @icon-height: 51px);
+        }
+        &:hover {
+            &:before {
+                .controls-icon(@icon-width: 42px, @icon-height: 51px);
+            }
+        }
+
+        &.active {
+            &:hover {
+                border-bottom: 1.5px solid #fff;
+            }
+        }
+    }
+
+    &.crude-oil {
+        &.active {
+            &:before {
+                .icon-file('menu/petroleum');
+            }
+        }
+    }
+
+    &.prices {
+        &.active {
+            &:before {
+                .icon-file('menu/markets-finance');
+            }
+        }
+    }
+
+    &.propane {
+        &.active {
+            &:before {
+                .icon-file('general/propane');
+            }
+        }
+    }
+
+    &.gasoline {
+        &.active {
+            &:before {
+                .icon-file('general/gasoline');
+            }
+        }
+    }
+
+    &.distillate {
+        &.active {
+            &:before {
+                .icon-file('general/distillate');
+            }
+        }
+    }
+
+    &.crude-oil {
+        &:before {
+            .icon-file('menu/petroleum-light-grey');
+        }
+        &:hover {
+            &:before {
+                .icon-file('menu/petroleum');
+            }
+        }
+    }
+
+    &.prices {
+        &:before {
+            .icon-file('menu/markets-finance-light-grey');
+        }
+        &:hover {
+            &:before {
+                .icon-file('menu/markets-finance');
+            }
+        }
+    }
+
+    &.propane {
+        &:before {
+            .icon-file('general/propane-light-grey');
+        }
+        &:hover {
+            &:before {
+                .icon-file('general/propane');
+            }
+        }
+    }
+
+    &.gasoline {
+        &:before {
+            .icon-file('general/gasoline-light-grey');
+        }
+
+        &:hover {
+            &:before {
+                .icon-file('general/gasoline');
+            }
+        }
+    }
+
+    &.distillate {
+        &:before {
+            .icon-file('general/distillate-light-grey');
+        }
+        &:hover {
+            &:before {
+                .icon-file('general/distillate');
+            }
+        }
+    }
+}

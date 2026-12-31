@@ -1,0 +1,661 @@
+.primary-navigation {
+    .logo {
+        &:before {
+            .controls-icon(44px, 35px);
+        }
+    }
+}
+
+.beta {
+    .primary-navigation {
+        .logo {
+            &:before {
+                .controls-icon(50px, 40px);
+                .icon-eia-logomark();
+            }
+        }
+
+        .beta {
+            &:after {
+                .controls-icon(60px, 30px);
+            }
+        }
+    }
+}
+
+.mega-menu {
+    .ico-menu {
+
+        &.facebook,
+        &.twitter,
+        &.youtube,
+        &.flickr,
+        &.linkedin,
+        &.email,
+        &.rss {
+            display: inline-block;
+
+            &:before {
+                .controls-icon(40px, 40px);
+            }
+
+            font-size: 0;
+            text-indent: -9999px;
+        }
+
+    }
+}
+
+header {
+    .ico-menu {
+        cursor: pointer;
+
+        &.search-icon {
+            &:before {
+                .controls-icon(20px, 20px);
+                .icon-file('general/search-grey-blue');
+            }
+        }
+    }
+
+    &.show-search-panel {
+        .ico-menu {
+            &.search-icon {
+                &:after {
+                    .icon-cancel();
+                    .controls-icon(20px, 20px);
+                }
+            }
+        }
+    }
+}
+
+.ico-sticker {
+    &.facebook {
+        &:before {
+            .controls-icon(39px, 42px);
+        }
+    }
+
+    &.twitter {
+        &:before {
+            .controls-icon(39px, 42px);
+
+        }
+    }
+}
+
+@media (min-width: 1025px) {
+    .primary-navigation {
+        .logo {
+            &:before {
+                .controls-icon(302px, 101px);
+                .icon-logo();
+            }
+        }
+    }
+
+    .shrink {
+        .primary-navigation {
+            .logo {
+                &:before {
+                    .controls-icon(50px, 40px);
+                    .icon-eia-logomark();
+                }
+            }
+        }
+    }
+
+    .l-full-page {
+        .primary-navigation {
+            .logo {
+                &:before {
+                    .controls-icon(50px, 40px);
+                    .icon-eia-logomark();
+                }
+            }
+        }
+    }
+
+    .beta {
+        .primary-navigation {
+            .logo {
+                &:before {
+                    .controls-icon(95px, 95px);
+                }
+            }
+
+            .beta {
+                &:after {
+                    .controls-icon(130px, 65px);
+                }
+            }
+        }
+
+        .shrink {
+            .primary-navigation {
+                .logo {
+
+                    &:before {
+                        .controls-icon(50px, 50px);
+                    }
+                }
+
+                .beta {
+                    &:after {
+                        .controls-icon(60px, 30px);
+                    }
+                }
+            }
+        }
+    }
+}
+
+.ico {
+    &.natural-gas-icon {
+        &:before {
+            .icon-file('menu/natural-gas-black');
+            .homepage-icon();
+        }
+    }
+
+    &.electricity-icon {
+        &:before {
+            .icon-file('menu/electricity-black');
+            .homepage-icon();
+        }
+    }
+
+    &.nuclear-icon {
+        &:before {
+            .icon-file('menu/nuclear-black');
+            .homepage-icon();
+        }
+    }
+
+    &.consumption-icon {
+        &:before {
+            .icon-file('menu/consumption-black');
+            .homepage-icon();
+        }
+    }
+
+    &.analysis-projections-icon {
+        &:before {
+            .icon-file('menu/analysis-projections-black');
+            .homepage-icon();
+        }
+    }
+
+    &.petroleum-icon {
+        &:before {
+            .icon-file('menu/petroleum-black');
+            .homepage-icon();
+        }
+    }
+
+    &.coal-icon {
+        &:before {
+            .icon-file('menu/coal-black');
+            .homepage-icon();
+        }
+    }
+
+    &.renewable-icon {
+        &:before {
+            .icon-file('menu/renewable-black');
+            .homepage-icon();
+        }
+    }
+
+    &.total-energy-icon {
+        &:before {
+            .icon-file('menu/total-energy-black');
+            .homepage-icon();
+        }
+    }
+}
+
+.ico-menu {
+
+    &.facebook,
+    &.twitter,
+    &.youtube,
+    &.flickr,
+    &.linkedin,
+    &.email,
+    &.rss {
+        display: inline-block;
+
+        &:before {
+            .controls-icon(40px, 40px);
+        }
+
+        font-size: 0;
+        text-indent: -9999px;
+    }
+}
+
+.ico-menu {
+    &.analysis-projections-icon {
+        &:before {
+            .icon-file('menu/analysis-projections');
+            .nav-bar-icon();
+        }
+    }
+
+    &.markets-finance-icon {
+        &:before {
+            .icon-file('menu/markets-finance');
+            .nav-bar-icon();
+        }
+    }
+
+    &.disruptions-icon {
+        &:before {
+            .icon-file('menu/disruptions');
+            .nav-bar-icon();
+            background-size: 88%;
+        }
+    }
+
+    &.environment-icon {
+        &:before {
+            .icon-file('menu/environment');
+            .nav-bar-icon();
+        }
+    }
+
+    /*-Sources & Uses Icons --------------*/
+    &.petroleum-icon {
+        &:before {
+            .icon-file('menu/petroleum');
+            .nav-bar-icon();
+        }
+    }
+
+    &.natural-gas-icon {
+        &:before {
+            .icon-file('menu/natural-gas');
+            .nav-bar-icon();
+        }
+    }
+
+    &.electricity-icon {
+        &:before {
+            .icon-file('menu/electricity');
+            .nav-bar-icon();
+        }
+    }
+
+    &.consumption-icon {
+        &:before {
+            .icon-file('menu/consumption');
+            .nav-bar-icon();
+        }
+    }
+
+    &.coal-icon {
+        &:before {
+            .icon-file('menu/coal');
+            .nav-bar-icon();
+        }
+    }
+
+    &.nuclear-icon {
+        &:before {
+            .icon-file('menu/nuclear');
+            .nav-bar-icon();
+        }
+    }
+
+    &.renewable-icon {
+        &:before {
+            .icon-file('menu/renewable');
+            .nav-bar-icon();
+        }
+    }
+
+    &.total-energy-icon {
+        &:before {
+            .icon-file('menu/total-energy');
+            .nav-bar-icon();
+        }
+    }
+
+    /*-News Icons -------------------------------*/
+    &.featured-reports-icon {
+        &:before {
+            .icon-file('menu/featured-reports');
+            .nav-bar-icon();
+        }
+    }
+
+    &.press-room-icon {
+        &:before {
+            .icon-file('menu/press-room');
+            .nav-bar-icon();
+        }
+    }
+
+    &.whats-new-icon {
+        &:before {
+            .icon-file('menu/whats-new');
+            .nav-bar-icon();
+        }
+    }
+
+    &.upcoming-icon {
+        &:before {
+            .icon-file('menu/upcoming');
+            .nav-bar-icon();
+        }
+    }
+
+    /*-Tools Icons ----------------------------*/
+    &.eia-glossary-icon {
+        &:before {
+            .icon-file('menu/glossary');
+            .nav-bar-icon();
+        }
+    }
+
+    &.data-tools-model-icon {
+        &:before {
+            .icon-file('menu/data-tools-model');
+            .nav-bar-icon();
+        }
+    }
+
+    &.open-data-icon {
+        &:before {
+            .icon-file('menu/open-data');
+            .nav-bar-icon();
+        }
+    }
+
+    &.beta-icon {
+        &:before {
+            .icon-file('menu/beta');
+            .nav-bar-icon();
+        }
+    }
+
+    &.open-source-code-icon {
+        //&:before {
+        //    .icon-open-data;
+        //    .nav-bar-icon();
+        //}
+
+
+        &:before {
+            .icon-open-source-code();
+            .nav-bar-icon();
+            background-position-y: 2px;
+        }
+
+    }
+
+    &.follow-us-icon {
+        &:before {
+            .icon-file('menu/follow-us');
+            .nav-bar-icon();
+        }
+    }
+
+    &.reports-icon {
+        &:before {
+            .icon-file('menu/reports');
+            .nav-bar-icon();
+        }
+    }
+
+    &.survey-forms-icon {
+        &:before {
+            .icon-file('menu/survey-forms');
+            .nav-bar-icon();
+        }
+    }
+
+    &.email-complex-icon {
+        &:before {
+            .icon-file('menu/email-complex');
+            .nav-bar-icon();
+        }
+    }
+
+    &.email-simple {
+        &:before {
+            .icon-file('menu/email-simple');
+            .nav-bar-icon();
+        }
+    }
+
+    &.rss-complex-icon {
+        &:before {
+            .icon-file('general/rss-complex');
+            .nav-bar-icon();
+        }
+    }
+
+    /*-Learn About Energy Icons -----------------*/
+    &.today-in-energy-icon {
+        &:before {
+            .icon-file('menu/today-in-energy');
+            .nav-bar-icon();
+        }
+    }
+
+    &.energy-explained-icon {
+        &:before {
+            .icon-file('menu/energy-explained');
+            .nav-bar-icon();
+        }
+    }
+
+    &.energy-in-brief-icon {
+        &:before {
+            .icon-file('menu/energy-in-brief');
+            .nav-bar-icon();
+        }
+    }
+
+    &.faq-icon {
+        &:before {
+            .icon-file('menu/faq');
+            .nav-bar-icon();
+        }
+    }
+
+    &.teachers-icon {
+        &:before {
+            .icon-file('menu/teachers');
+            .nav-bar-icon();
+        }
+    }
+
+    /*-Geography Icons ------------------------*/
+    &.states-icon {
+        &:before {
+            .icon-file('menu/states');
+            .nav-bar-icon();
+        }
+    }
+
+    &.maps-icon {
+        &:before {
+            .icon-file('menu/maps');
+            .nav-bar-icon();
+        }
+    }
+
+    &.international-icon {
+        &:before {
+            .icon-international();
+            .nav-bar-icon();
+        }
+    }
+
+    /*-A-Z Icon --------------------------*/
+    &.a-z-index-icon {
+        &:before {
+            .icon-file('menu/a-z-index');
+            .nav-bar-icon();
+        }
+    }
+
+    /*-Regional Icon --------------------------*/
+    &.regional-icon {
+        &:before {
+            .icon-file('menu/regional');
+            .nav-bar-icon();
+        }
+    }
+}
+
+ul {
+    &.icon-list {
+        li {
+            &.ico {
+                &.email {
+                    &:before {
+                        .icon-file('menu/email-simple');
+                    }
+                }
+
+                &.rss {
+                    &:before {
+                        .icon-file('general/rss-complex');
+                    }
+                }
+
+                &.reports {
+                    &:before {
+                        .icon-file('menu/featured-reports');
+                    }
+                }
+
+                &.calendar {
+                    &:before {
+                        .icon-file('menu/upcoming');
+                    }
+                }
+
+                &.radio {
+                    &:before {
+                        .icon-file('general/radio-spot');
+                    }
+                }
+
+                &.faq {
+                    &:before {
+                        .icon-file('menu/faq');
+                    }
+                }
+            }
+        }
+    }
+}
+
+button {
+    &.search-submit {
+        //font-size: 0;
+        text-indent: -9999px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+
+        &:before {
+            .controls-icon(19px, 19px);
+            .icon-file('general/search-submit');
+        }
+    }
+
+    i {
+        display: none;
+    }
+}
+
+
+// -Topics Icons ---------------------------*/
+
+// -Sources & Uses Icons --------------*/
+
+// -News Icons -------------------------------*/
+
+// -Tools Icons ----------------------------*/
+
+/* moved to icons.less
+.icon-open-source-code(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
+    @icon-filter-svg: ~'<svg id="icon-open-source-code" xmlns="http://www.w3.org/2000/svg" viewBox="15 15 40 40"><rect x="33.4" y="30.1" width="2.9" height="24.84" transform="translate(13.7 -8.2) rotate(16.7)" fill="@{fill-color}"/><polygon points="43.7 33.9 41.7 36 48.3 42.4 41.7 49 43.8 51.1 52.4 42.4 52.4 42.4 43.7 33.9" fill="@{fill-color}"/><polygon points="25.9 33.9 27.9 36 21.4 42.4 27.9 49 25.8 51.1 17.3 42.4 17.2 42.4 25.9 33.9" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+*/
+
+/*
+.icon-rss-complex(@fill-color: @eia-green, @fill-color-lt: @eia-green) {
+    @icon-filter-svg: ~'<svg id="icon-rss" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M9.29,5H30.71A4.29,4.29,0,0,1,35,9.29V30.72A4.28,4.28,0,0,1,30.71,35H9.29A4.28,4.28,0,0,1,5,30.72V9.29A4.29,4.29,0,0,1,9.29,5Z" fill="none" stroke="@{fill-color-lt}" stroke-miterlimit="10" stroke-width="2.83"/><path d="M12.17,31.06a3.22,3.22,0,1,1,3.22-3.22A3.23,3.23,0,0,1,12.17,31.06ZM23.7,29.17A12.9,12.9,0,0,0,10.83,16.3a1.88,1.88,0,0,0,0,3.77,9.13,9.13,0,0,1,9.1,9.1A1.89,1.89,0,1,0,23.7,29.17Zm7.35,0A20.26,20.26,0,0,0,10.83,8.94a1.88,1.88,0,0,0,0,3.77A16.51,16.51,0,0,1,27.29,29.17,1.89,1.89,0,1,0,31.06,29.17Z" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+	*/
+
+// -Learn About Energy Icons -----------------
+
+// -Geography Icons ------------------------
+
+.icon-international() {
+    .icon-file('menu/international');
+}
+
+// -A-Z Icon --------------------------*/
+
+
+/* this was moved to icons.less
+
+.icon-radio-spot(@fill-color: @eia-green, @fill-color-lt: tint(@eia-green, 60%)) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-radio-spot"><path d="M4.56,7.62h0A2.32,2.32,0,0,0,6.86,9.44h.28A2.32,2.32,0,0,0,9.4,7.62h0a.27.27,0,0,0,.27-.27V6.13a.27.27,0,0,0-.27-.26H4.56a.27.27,0,0,0-.27.26V7.35A.27.27,0,0,0,4.56,7.62Z" fill="@{fill-color-lt}" style="isolation:isolate"/><path d="M9.46,3A2.33,2.33,0,0,0,7.14.65H6.86A2.33,2.33,0,0,0,4.54,3V5.2H9.46ZM7,1.3a.39.39,0,1,1-.39.39A.4.4,0,0,1,7,1.3ZM5.6,4.7a.42.42,0,0,1-.38-.45A.42.42,0,0,1,5.6,3.8.43.43,0,0,1,6,4.25.43.43,0,0,1,5.6,4.7Zm0-1.34a.42.42,0,0,1-.38-.45.42.42,0,0,1,.38-.45A.43.43,0,0,1,6,2.91.43.43,0,0,1,5.6,3.36Zm.19-1.22a.32.32,0,1,1,.33-.32A.32.32,0,0,1,5.79,2.14ZM7,4.7a.45.45,0,1,1,.45-.45A.45.45,0,0,1,7,4.7ZM7,3.36a.45.45,0,1,1,.45-.45A.45.45,0,0,1,7,3.36Zm.89-1.54a.32.32,0,1,1,.32.32A.32.32,0,0,1,7.89,1.82ZM8.41,4.7A.42.42,0,0,1,8,4.25a.39.39,0,1,1,.77,0A.42.42,0,0,1,8.41,4.7Zm0-1.34A.42.42,0,0,1,8,2.91a.39.39,0,1,1,.77,0A.42.42,0,0,1,8.41,3.36Z" fill="@{fill-color}"/><path d="M9.75,12.08h-1c-.41-.05-.74-.32-1-1A4.18,4.18,0,0,0,11,6.75a.47.47,0,0,0-.47-.47.48.48,0,0,0-.48.47A3.18,3.18,0,0,1,7,10.17,3.18,3.18,0,0,1,3.94,6.75a.48.48,0,0,0-.48-.47A.47.47,0,0,0,3,6.75,4.19,4.19,0,0,0,6.15,11c-.23.73-.56,1-1,1.05h-1a.68.68,0,0,0-.67.68v.32a.27.27,0,0,0,.27.27h6.36a.27.27,0,0,0,.27-.27v-.32A.69.69,0,0,0,9.75,12.08Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+
+.icon-search(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25"><path d="M0.9,20.3c-0.4,1.1,1.3,3.5,3.2,3.5s6-6.5,6.6-7.1a6.4,6.4,0,0,1-2.3-2.3c-0.8.8-7.1,4.7-7.5,5.9" fill="@{fill-color}"/><path d="M18.7,1.7A8,8,0,1,0,23.2,13l0.2-.4,0.3-.7a8,8,0,0,0,.4-3.3V8.2a8,8,0,0,0-5.3-6.6m2.9,9.5a5.9,5.9,0,0,1-.6,1.2l-0.3.4A5.9,5.9,0,1,1,18,3.7h0a5.8,5.8,0,0,1,3.4,3V7.3a5.8,5.8,0,0,1,0,3.9" fill="@{fill-color}"/><path d="M0.9,20.3c-0.4,1.1,1.3,3.5,3.2,3.5s6-6.5,6.6-7.1a6.4,6.4,0,0,1-2.3-2.3c-0.8.8-7.1,4.7-7.5,5.9" fill="@{fill-color}"/><path d="M18.7,1.7A8,8,0,1,0,23.2,13l0.2-.4,0.3-.7a8,8,0,0,0,.4-3.3V8.2a8,8,0,0,0-5.3-6.6m2.9,9.5a5.9,5.9,0,0,1-.6,1.2l-0.3.4A5.9,5.9,0,1,1,18,3.7h0a5.8,5.8,0,0,1,3.4,3V7.3a5.8,5.8,0,0,1,0,3.9" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url no-repeat center center;
+}
+
+.icon-cancel(@fill-color: @eia-blue, @fill-opacity: 1) {
+    @icon-filter-svg: ~'<svg id="icon-cancel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="cancel-path"><circle cx="18" cy="18" r="16.5" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="25.8 22.7 21.1 18 25.8 13.3 22.7 10.2 18 14.9 13.3 10.2 10.2 13.3 14.9 18 10.2 22.7 13.3 25.8 18 21.1 22.7 25.8 25.8 22.7" fill="#ffffff"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url no-repeat center center;
+}
+
+.search-submit(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 18 18"><defs><linearGradient id="linear-gradient" x1="9.18" y1="0.72" x2="9.18" y2="17.22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-opacity="0"/><stop offset="1"/></linearGradient></defs><g id="icon-submit-arrow"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="@{fill-color}"/><g opacity="0.5"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="url(#linear-gradient)"/></g></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+	*/
+
+.nav-bar-icon(@icon-width: 55px, @icon-height: 55px) {
+    content: " ";
+    height: @icon-height;
+    width: @icon-width;
+    display: block;
+    border: 1px solid var(--eia-green);
+    border-radius: 100%;
+    background-size: 68%;
+}
+
+.homepage-icon(@icon-width: 55px, @icon-height: 55px) {
+    content: " ";
+    height: @icon-height;
+    width: @icon-width;
+    display: block;
+    //border: 1px solid @eia-green;
+    border-radius: 100%;
+    background-size: 68%;
+}

@@ -1,0 +1,60 @@
+// Small site-wide rules that load right after the icons
+html {
+    scrollbar-gutter: stable;
+}
+
+ul.icon-list li.ico.faq:before,
+ul.icon-list li.ico.radio:before {
+    background-size: 100%;
+    content: " ";
+    display: block;
+    float: left;
+    position: relative;
+}
+
+ul.icon-list li.ico.faq:before {
+    width: 40px;
+    height: 40px;
+    margin: 0 12px 0 0;
+
+}
+
+.secondary ul li.ico {
+    display: flex;
+    margin: 5px 0 8px;
+}
+
+.ico.printer:before {
+    margin-bottom: -5px;
+    margin-right: .6em;
+
+}
+
+li a,
+p a {
+    line-height: 1.2;
+}
+
+.secondary ul li a {
+    line-height: 1.2;
+}
+
+@media (min-width: 801px) {
+    .screen-navigation .secondary.navigation>ul>li {
+        margin: 5px 0 8px 0;
+    }
+}
+
+@media (min-width:801px) {
+    .visualizations {
+        margin-bottom: .5em
+    }
+
+    .visualizations>div {
+        margin-bottom: 1.5em
+    }
+
+    .visualizations.l-row.l-six-col-even .l-col {
+        width: 14.666%
+    }
+}

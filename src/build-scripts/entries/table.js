@@ -1,1 +1,1 @@
-import '/src/assets/styles/less/theme/tables/imports.css'
+import '/src/assets/styles/bundles/table.less'

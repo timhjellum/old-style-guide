@@ -1,0 +1,146 @@
+.excel-add-in-icon(@fill-color: @eia-green) {
+    @icon-filter-svg: ~'<svg id="excel-add-in" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 65 65"><path d="M59.65,10.91H36.75v1.7H59.53V53.1H36.75v1.82h22.9a1.74,1.74,0,0,0,1.74-1.75V12.65A1.74,1.74,0,0,0,59.65,10.91Z" fill="@{fill-color}"/><rect x="46.08" y="16.58" width="9.38" height="5.02" fill="@{fill-color}"/><path d="M36.75,21.6h7.47v-5H36.75Z" fill="@{fill-color}"/><rect x="46.08" y="23.56" width="9.38" height="5.02" fill="@{fill-color}"/><path d="M44.22,28.58v-5H36.75v5Z" fill="@{fill-color}"/><rect x="46.08" y="30.44" width="9.38" height="5.02" fill="@{fill-color}"/><path d="M44.22,35.46v-5H36.75v5Z" fill="@{fill-color}"/><rect x="46.08" y="37.35" width="9.38" height="5.02" fill="@{fill-color}"/><path d="M44.22,42.37v-5H36.75v5Z" fill="@{fill-color}"/><rect x="46.08" y="44.23" width="9.38" height="5.02" fill="@{fill-color}"/><path d="M44.22,49.24v-5H36.75v5Z" fill="@{fill-color}"/><path d="M3.09,10.35V55.09l33.66,5.69V4.65ZM25.71,42.86H21.53S19,36.62,18.4,35.53l-2.59,6.6H11.68L16.21,33,12,23.75h4.25l2.49,6.61c.37-1.22,2.78-7.16,2.78-7.16h4.23L20.91,33Z" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+// -News Icons -------------------------------*/
+
+
+.api-icon {
+    span {
+        &.ico {
+            &.bulk-downloads {
+                &:before {
+                    .controls-icon(70px, 60px);
+                    .icon-file('open-data/bulk-downloads');
+                }
+            }
+
+            &.api {
+                &:before {
+                    .controls-icon(70px, 60px);
+                    .icon-file('open-data/api');
+                }
+            }
+
+            &.addon {
+                &:before {
+                    .controls-icon(70px, 60px);
+                    .icon-file('file-types/spreadsheet-blank');
+                }
+            }
+
+            &.widgets {
+                &:before {
+                    .icon-file('open-data/widgets');
+                    .controls-icon(70px, 60px);
+                }
+            }
+
+            &.intro {
+                &:before {
+                    .icon-file('menu/featured-reports');
+                    .controls-icon(70px, 60px);
+                }
+            }
+        }
+    }
+}
+
+.ico {
+    &.api-key {
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-key();
+        }
+    }
+}
+
+.opendata-navigation {
+    .ico {
+
+        &.intro,
+        &.api,
+        &.widgets,
+        &.addon {
+            &:before {
+                .controls-icon(@icon-width: 42px, @icon-height: 51px);
+            }
+
+            &:hover {
+                &:before {
+                    .controls-icon(@icon-width: 42px, @icon-height: 51px);
+                }
+            }
+        }
+
+        &.intro {
+            &:before {
+                .icon-file('menu/featured-reports-light-grey');
+                .nav-bar-icon();
+            }
+
+            &:hover {
+                &:before {
+                    .icon-file('menu/featured-reports');
+                    .nav-bar-icon();
+                }
+            }
+
+            &.active {
+                &:before {
+                    .icon-file('menu/featured-reports');
+                    .nav-bar-icon();
+                }
+            }
+        }
+
+
+        &.addon {
+            &:before {
+                .controls-icon(42px, 51px);
+                .icon-file('file-types/spreadsheet-blank-light-grey');
+            }
+
+            &:hover {
+                &:before {
+                    .icon-file('file-types/xls-blank');
+                }
+            }
+
+            &.active {
+                &:before {
+                    .controls-icon(42px, 51px);
+                    .icon-file('file-types/xls-blank');
+                }
+            }
+        }
+
+&.api {
+            &:before {
+                .icon-file('open-data/api-light-grey');
+            }
+
+            &:hover {
+                &:before {
+                    .icon-file('open-data/api');
+                }
+            }
+
+            &.active {
+                &:before {
+                    .icon-file('open-data/api');
+                }
+            }
+        }
+
+        &.widgets {
+            &:before {
+                .icon-file('open-data/widgets-light-grey');
+            }
+        }
+    }
+}

@@ -1,0 +1,59 @@
+// This stylesheet also applies when printing, and global.min.css (media="screen") doesn't, so it needs its own copy of the variables
+@import '../base/variables/custom-properties';
+@import '../base/variables/font-sizes';
+@import '../base/variables/font-styles';
+
+@media print and (color) {
+    * {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+}
+
+@media print {
+    @page {
+        margin: 1cm;
+    }
+
+    @import '../base/mixins/tables';
+    @import '../base/mixins/fonts';
+    @import '../base/mixins/mixins';
+    @import '../base/variables/colors';
+    @import '../base/variables/font-family';
+    @import '../base/variables/font-sizes';
+    @import '../base/variables/font-styles';
+    @import '../base/variables/responsive';
+    @import '../base/tables';
+
+    @import "../icons/icons-vars";
+    @import "../icons/icons-mixins";
+    @import "../icons/icons";
+    @import "../icons/icons-list";
+    @import "../icons/icons-file-type";
+    @import "../icons/icons-social";
+    @import "../icons/icons-header";
+    @import "../icons/icons-logos";
+    @import "../icons/icons-weekly";
+    @import "../icons/icons-opendata";
+    @import '../components/tables/table-icons';
+    @import '../pages/print/accessibility';
+    @import "../pages/print/accordion";
+    @import "../pages/print/article";
+    @import '../pages/print/base';
+    @import "../pages/print/contact";
+    @import "../pages/print/dont-print";
+    @import "../pages/print/header-preview";
+    @import "../pages/print/header";
+    @import "../pages/print/homepage";
+    @import "../pages/print/layouts";
+    @import "../pages/print/lists";
+    @import "../pages/print/modules";
+    @import "../pages/print/primary";
+    @import "../pages/print/print-preview";
+    @import "../pages/print/report-header";
+    @import "../pages/print/reports";
+    @import "../pages/print/secondary";
+    @import "../pages/print/shared";
+    @import "../pages/print/tables";
+}

@@ -1,0 +1,1625 @@
+// Hide the overflow in IE.
+svg:not(:root) {
+    overflow: hidden;
+}
+
+.ico_down {
+    &:before {
+        .icon-down-arrow();
+        .controls-icon();
+    }
+}
+
+.ico_up {
+    &:before {
+        .icon-up-arrow();
+        .controls-icon();
+    }
+}
+
+.right-arrow-head {
+    &:before {
+        .icon-right-arrow-head();
+        .controls-icon();
+    }
+}
+
+// up / down arrows on: https://wwwdev.eia.gov/petroleum/gasdiesel/index.php
+.value_down {
+    &:before {
+        .icon-down-arrow(@fill-color: @eia-green);
+        .controls-icon(12px, 14px);
+        position: relative;
+        top: 1px;
+        margin: 0 5px 0 0;
+        display: inline-block;
+    }
+}
+
+.value_up {
+    &:before {
+        .icon-up-arrow(@fill-color: @eia-red);
+        .controls-icon(12px, 14px);
+        position: relative;
+        top: 1px;
+        margin: 0 5px 0 0;
+        display: inline-block;
+    }
+}
+
+.fancybox-item {
+    &.fancybox-close {
+
+        text-indent: -9999px;
+        line-height: 0;
+        .icon-cancel();
+        .controls-icon(40px, 40px);
+
+        &>span {
+
+            text-indent: -9999px;
+            line-height: 0;
+            margin: 0;
+        }
+    }
+}
+
+.ico {
+    span {
+        margin-left: 3px;
+        margin-right: 3px;
+        font-size: var(--sm); // 12 pixels // 12 pixels
+        color: var(--eia-508-link-color);
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &.radio {
+        &:before {
+            .icon-file('general/radio-spot');
+            .controls-icon();
+        }
+    }
+
+    &.down-arrow {
+        &:before {
+            .icon-down-arrow();
+            .controls-icon();
+        }
+    }
+
+    &.up-arrow {
+        &:before {
+            .icon-up-arrow();
+            .controls-icon();
+        }
+    }
+
+    /*-search submit -------------------------- */
+    &.search-submit {
+        &:before {
+            .controls-icon();
+            .icon-file('general/search-submit');
+        }
+    }
+
+    /*-Close Icon --------------------------*/
+    &.close {
+
+        text-indent: -9999px;
+        line-height: 0;
+        //&:before {
+        .icon-cancel();
+        .controls-icon();
+
+        //}
+        &>span {
+
+            text-indent: -9999px;
+            line-height: 0;
+            margin: 0;
+        }
+    }
+
+    /*-general Icon --------------------------*/
+    &.analysis {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/analysis');
+        }
+    }
+
+    &.cancel {
+        font-size: 0;
+        text-indent: -9999px;
+        line-height: 0;
+
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-cancel();
+        }
+    }
+
+    &.column-chart {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/column-chart');
+        }
+    }
+
+    &.compare {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/compare');
+        }
+    }
+
+    &.d-arrow {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-d-arrow();
+        }
+    }
+
+    &.download {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-download();
+        }
+    }
+
+    &.edit {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/edit');
+        }
+    }
+
+    &.filter {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-filter();
+        }
+    }
+
+    &.grab-dot {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/grab-dot');
+        }
+    }
+
+    &.grid-column {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-grid-column(@fill-color: #99d5ef);
+        }
+    }
+
+    &.grid-line {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-grid-line(@fill-color: #99d5ef);
+        }
+    }
+
+    &.grid-map {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/grid-map-light-blue');
+        }
+    }
+
+    &.grid-parent-column {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-grid-parent-column(@fill-color: #99d5ef);
+        }
+    }
+
+    &.grid-parent-line {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/grid-parent-line-light-blue');
+        }
+    }
+
+    &.grid-parent-map {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/grid-parent-map-light-blue');
+        }
+    }
+
+    &.grid-parent-pin {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-grid-parent-pin(@fill-color: #99d5ef);
+        }
+    }
+
+    &.grid-pin {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-grid-pin(@fill-color: #99d5ef);
+        }
+    }
+
+    &.grid-key {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-grid-key(@fill-color: #99d5ef);
+        }
+    }
+
+    &.open-source-code {
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-open-source-code(@fill-color: @eia-blue, @fill-color-lt: fade(@eia-blue, 40%));
+            background-position-y: 2px;
+            display: inline-block;
+        }
+    }
+
+    &.help {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        display: inline-block;
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-help();
+        }
+    }
+
+    &.key {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-key();
+        }
+    }
+
+    &.l-arrow {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-l-arrow();
+        }
+    }
+
+    &.l-range {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/l-range');
+        }
+    }
+
+    &.line-chart {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-line-chart();
+        }
+    }
+
+    &.map {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/map');
+        }
+    }
+
+    &.pause {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-pause();
+        }
+    }
+
+    &.pin {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-pin();
+        }
+    }
+
+    &.play {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-play();
+        }
+    }
+
+    &.r-arrow {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-r-arrow();
+        }
+    }
+
+    &.r-range {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/r-range');
+        }
+    }
+
+    &.remove {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-remove();
+        }
+    }
+
+    &.reset {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-reset();
+        }
+    }
+
+    &.reset-animation {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-reset-animation();
+        }
+    }
+
+    &.scroll-h {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-scroll-h();
+        }
+    }
+
+    &.scroll-v {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-scroll-v();
+        }
+    }
+
+    &.search-icon {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/search');
+        }
+    }
+
+    &.slide {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/slide');
+        }
+    }
+
+    &.sort {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-sort();
+        }
+    }
+
+    &.sort-down {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-sort-down();
+        }
+    }
+
+    &.sort-up {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-d-arrow();
+        }
+    }
+
+    &.submit {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-submit();
+        }
+    }
+
+    &.checkmark {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-checkmark();
+        }
+    }
+
+    &.dash {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-dash();
+        }
+    }
+
+    &.dot {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-dot();
+        }
+    }
+
+    &.collapse {
+
+        //span {
+        //position:absolute;
+        //left:-10000px;
+        //top:auto;
+        //}
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-collapse();
+        }
+    }
+
+    &.zoom {
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+
+        &:before {
+            .controls-icon(20px, 20px);
+            .icon-file('general/zoom');
+        }
+    }
+
+    &.enlarge-image {
+        margin: -8px 0 10px 0;
+        display: block;
+
+        span {
+            margin: 0 0 0 0;
+            font-size: 16px;
+        }
+
+        &:before {
+            .controls-icon(16px, 16px);
+            .icon-file('general/zoom');
+            display: inline-block;
+        }
+    }
+
+    &.d {
+        &:before {
+            .icon-single(@fill-color: @eia-blue, @letter: D);
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.a {
+        &:before {
+            .icon-single(@fill-color: @eia-green, @letter: A);
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.p {
+        &:before {
+            .icon-single(@fill-color: @eia-brown, @letter: P);
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.da {
+        &:before {
+            .icon-dual(@fill-color-top: @eia-blue,
+                @fill-color-bottom: @eia-green,
+                @letter-top: D,
+                @letter-bottom: A);
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.ap {
+        &:before {
+            .icon-dual(@fill-color-top: @eia-green,
+                @fill-color-bottom: @eia-brown,
+                @letter-top: A,
+                @letter-bottom: P);
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.dp {
+        &:before {
+            .icon-dual(@fill-color-top: @eia-blue,
+                @fill-color-bottom: @eia-brown,
+                @letter-top: D,
+                @letter-bottom: P);
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.dap {
+        &:before {
+            .icon-file('general/triple');
+            .controls-icon(35px, 35px);
+        }
+    }
+
+    &.d,
+    &.a,
+    &.p,
+    &.da,
+    &.ap,
+    &.dp,
+    &.dap {
+        margin: 0;
+
+        span {
+            position: absolute;
+            left: -10000px;
+            top: auto;
+        }
+    }
+
+    &.residential {
+        &:before {
+            .controls-icon(55px, 55px);
+            .icon-file('general/residential');
+        }
+    }
+
+    &.commercial {
+        &:before {
+            .controls-icon(55px, 55px);
+            .icon-file('general/commercial');
+        }
+    }
+
+    &.industrial {
+        &:before {
+            .controls-icon(55px, 55px);
+            .icon-file('general/industrial');
+        }
+    }
+
+    &.residential,
+    &.commercial,
+    &.industrial {
+        margin: 0;
+
+        &>span {
+
+            text-indent: -9999px;
+            line-height: 0;
+            margin: 0;
+        }
+    }
+
+    // accordion + / -
+    &.expand-plus {
+        &:before {
+            .controls-icon(12px, 12px);
+            .icon-remove(@fill-color: @eia-blue);
+            transform: rotate(45deg);
+        }
+
+        span {
+            // this hides the textual labels of the icons on tables.
+            position: absolute;
+            left: -10000px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+    }
+
+    &.collapse-minus {
+        &:before {
+            .controls-icon(12px, 12px);
+            .icon-dash(@fill-color: @eia-blue);
+        }
+
+        span {
+            // this hides the textual labels of the icons on tables.
+            position: absolute;
+            left: -10000px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+    }
+
+    &.info {
+        &:before {
+            .icon-file('general/info');
+            .controls-icon(20px, 20px);
+            display: inline-block;
+            margin: 0 6px 0 0;
+        }
+
+        &>span {
+            font-size: 0;
+            text-indent: -9999px;
+            line-height: 0;
+            margin: 0;
+        }
+    }
+
+    &.printer {
+        &:before {
+            .icon-print();
+            .controls-icon(20px, 20px);
+            display: inline-block;
+            margin-bottom: -5px;
+        }
+    }
+}
+
+p,
+div {
+    &.info {
+        &:before {
+            .icon-file('general/info');
+            .controls-icon(20px, 20px);
+        }
+    }
+}
+
+a {
+    span {
+        &.ico {
+            &.info {
+                &:before {
+                    //					.icon-info();
+                    //					.controls-icon(20px, 20px);
+                    display: inline-block; // required until this icon code is removed from http://www.eia.gov/dashboard/newengland/overview
+                    margin: 0 6px 0 0;
+                }
+            }
+        }
+    }
+
+    &:hover {
+        text-decoration: underline;
+
+        span {
+            &.inline {
+                text-decoration-line: underline;
+
+                .ico {
+                    text-decoration-line: underline;
+                    text-decoration-color: var(--eia-blue);
+                }
+            }
+        }
+    }
+}
+
+div {
+    &.ico {
+        padding-left: 6px;
+        min-height: 15px; // same as icon
+        padding-top: 6px;
+    }
+}
+
+p {
+    &.ico {
+        &:before {
+            padding: 0;
+            margin: 0 4px -1px 0;
+        }
+    }
+}
+
+.external-link {
+    &:before {
+        .icon-external-link();
+        .controls-icon();
+    }
+}
+
+.tour {
+    &:before {
+        .icon-file('general/tour');
+        .controls-icon();
+    }
+}
+
+.bottom,
+.top {
+    &:before {
+        .icon-up-arrow(@fill-color: @eia-blue);
+        .controls-icon(18px, 16px);
+        display: inline-block;
+        margin-right: 2px;
+    }
+}
+
+.bottom {
+    &:before {
+        transform: rotate(-180deg);
+    }
+}
+
+.ico {
+    &.add-download {
+        &:before {
+            .icon-add-download();
+            .controls-icon();
+        }
+    }
+
+    &.add-chart {
+        &:before {
+            .icon-add-chart();
+            .controls-icon();
+        }
+    }
+
+    &.full-screen {
+        &:before {
+            .icon-file('general/full-screen');
+            .controls-icon();
+        }
+    }
+
+    &.options {
+        &:before {
+            .icon-file('general/options');
+            .controls-icon();
+        }
+    }
+
+    &.table {
+        &:before {
+            .icon-file('general/table');
+            .controls-icon();
+        }
+    }
+
+    &.lock {
+        &:before {
+            .icon-lock();
+            .controls-icon();
+        }
+    }
+
+    &.unlock {
+        &:before {
+            .icon-unlock();
+            .controls-icon();
+        }
+    }
+
+    &.clone {
+        &:before {
+            .icon-file('general/clone');
+            .controls-icon();
+        }
+    }
+
+    //}
+    //.rss-feeds {
+    //	.ico {
+    &.rss-icon-format {
+        &:before {
+            .icon-file('general/rss-complex-orange');
+            .controls-icon(15px, 16px);
+            display: inline-block;
+            margin: 0 0 -4px 0;
+            //height: 40px;
+            //width: 40px;
+            //margin: -5px 12px 0 0;
+            //position: relative;
+        }
+
+        span {
+            position: unset;
+            margin-left: 3px;
+            margin-right: 3px;
+            //font-family: Arial, Helvetica, sans-serif;
+            //font-weight: @regular; // 400
+            //color: #333;
+            font-size: var(--sm); // 12 pixels
+            color: var(--eia-508-link-color);
+        }
+    }
+}
+
+//}
+
+/*
+				&.email-complex-icon {
+					&:before {
+						.icon-email-complex;
+						//.nav-bar-icon();
+						//display: inline-block;
+						float: left;
+						margin: -9px 12px 0 -9px;
+						border-width: 0;
+						border-color: transparent;
+						border-style: none;
+							border-radius: 0;
+							//background-size: auto; // 68%;
+					}
+				}
+				&.email-simple {
+					&:before {
+						.icon-email-simple;
+						.nav-bar-icon();
+						//display: inline-block;
+						float: left;
+						margin: -9px 12px 0 -9px;
+						border-width: 0;
+						border-color: transparent;
+						border-style: none;
+							border-radius: 0;
+							//background-size: auto; // 68%;
+					}
+				}
+				&.rss-icon-format {
+					&:before {
+						.icon-rss-complex(@fill-color: @eia-orange, @fill-color-lt: @eia-orange);
+						.controls-icon(15px, 16px);
+						float: left;
+						background-size: 100%;
+						height: 40px;
+						width: 40px;
+						margin: -5px 12px 0 0;
+						position: relative;
+					}
+				}
+	&.rss-complex-icon {
+		&:before {
+			.icon-rss-complex(@fill-color: @eia-orange, @fill-color-lt: @eia-orange);
+			.nav-bar-icon();
+			//display: inline-block;
+			float: left;
+			margin: -9px 12px 0 -9px;
+			border-width: 0;
+			border-color: transparent;
+			border-style: none;
+				border-radius: 0;
+				background-size: 60%;
+		}
+	}
+	*/
+
+/*-search icon (magnifying glass) -------------------------- */
+&.search-icon {
+    &:before {
+        .controls-icon(20px, 20px);
+        .icon-file('general/search');
+    }
+}
+
+.external-link {
+    &:before {
+        .controls-icon(12px, 12px);
+        display: inline-block;
+    }
+}
+
+a.external-link,
+a[href*=".com"],
+a[href^="http:"],
+a[href^="https:"] {
+    &:after {
+        .icon-external-link();
+        .controls-icon(10px, 10px);
+        margin: 0 0 0 2px;
+        display: inline-block;
+    }
+
+    &.eia-button {
+        &:after {
+            .icon-external-link(@fill-color: #fff);
+            .controls-icon(10px, 10px);
+            content: " ";
+            display: block;
+            margin: 0 0 0 4px;
+            display: inline-block;
+
+        }
+    }
+}
+
+a[href*="eia.gov"],
+.global-nav a[href*=".com"],
+.global-nav a[href^="http:"],
+.global-nav a[href^="https:"],
+.social a,
+.social a[href^="https:"],
+.bx-viewport a,
+.bx-viewport a[href^="https:"] {
+    &:after {
+        content: none;
+        background: none;
+    }
+}
+
+/*
+.logomark-mono(full, @color) {
+@top-swoosh: @eia-yellow-mono;
+@middle-swoosh: @eia-green-mono;
+@bottom-swoosh: @eia-blue-mono;
+@logo-text-color: @color;
+}
+*/
+
+// ---Up and Down arrows for use in data highlights and elsewhere on the website---
+.icon-down-arrow(@fill-color: @eia-purple) {
+    @icon-filter-svg: ~'<svg id="icon-down-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="1 4.2 5 11 9 4.2 6.6 4.2 6.6 1 3.4 1 3.4 4.2 1 4.2" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-up-arrow(@fill-color: @eia-green) {
+    @icon-filter-svg: ~'<svg id="icon-up-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="9 7.8 5 1 1 7.8 3.4 7.8 3.4 11 6.6 11 6.6 7.8 9 7.8" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+//---Right arrow for use in footer and similar---
+.icon-right-arrow-head(@fill-color: tint(@eia-black, 60%)) {
+    @icon-filter-svg: ~'<svg id="icon-right-arrow-head" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 14"><path id="path" d="M1,13L7,7,1,1V13Z" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+@icon-image-tint: 60%;
+
+/*
+.icon-tour(@fill-color: @eia-blue) {
+@icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-tour"><path d="M7,.5A6.5,6.5,0,1,0,13.5,7,6.5,6.5,0,0,0,7,.5Zm.52,11.67L7,11l-.52,1.2A5.2,5.2,0,0,1,1.83,7.52L3,7l-1.2-.52A5.2,5.2,0,0,1,6.48,1.83L7,3l.52-1.2a5.2,5.2,0,0,1,4.65,4.65L11,7l1.2.52A5.2,5.2,0,0,1,7.52,12.17Z" fill="@{fill-color}"/><path d="M10.17,3.83,7.07,5.56H7A1.45,1.45,0,0,0,5.55,7s0,0,0,.07l-1.73,3.1,3.1-1.73H7A1.45,1.45,0,0,0,8.45,7s0,0,0-.07ZM7,7.64A.64.64,0,1,1,7.64,7,.64.64,0,0,1,7,7.64Z" fill="@{fill-color}"/></g></svg>';
+.inline-svg-code(@icon-filter-svg);
+background:  @-inline-svg-url @-bg-defaults;
+}
+*/
+
+
+/*
+.icon-info(@fill-color: @eia-blue) {
+	@icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><g id="icon-info"><circle cx="7" cy="7" r="6" fill="none" stroke="@{fill-color}" stroke-miterlimit="10"/><path d="M8.17,6V9.3a1,1,0,0,0,.12.56A.85.85,0,0,0,8.9,10v.57H5.61V10h.12c.31,0,.5,0,.58-.16a.93.93,0,0,0,.12-.55V7.7a1,1,0,0,0-.12-.56C6.23,7,6,7,5.73,7H5.61V6.42ZM6.36,4.14a.93.93,0,0,1,.28-.68.94.94,0,0,1,.68-.29A.91.91,0,0,1,8,3.46a.91.91,0,0,1,.28.68A.94.94,0,0,1,8,4.83a.94.94,0,0,1-1.37,0A1,1,0,0,1,6.36,4.14Z" fill="@{fill-color}"/></g></svg>';
+	.inline-svg-code(@icon-filter-svg);
+	background: @-inline-svg-url @-bg-defaults;
+}
+*/
+
+
+/*---External link icon--*/
+.icon-external-link(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13.92 13.92"><polygon points="10 12.92 0.92 12.92 0.92 3.84 5.46 3.84 5.46 5.12 2.2 5.12 2.2 11.63 8.71 11.63 8.71 8.38 10 8.38 10 12.92" fill="@{fill-color}"/><polygon points="12.92 6.44 12.92 0.92 7.39 0.92 9.7 3.22 5 7.92 5.91 8.83 10.61 4.13 12.92 6.44" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+// ---Up and Down arrows for use in data highlights and elsewhere on the website---
+/*
+.icon-down-arrow(@fill-color: @eia-green) {
+	@icon-filter-svg: ~'<svg id="icon-down-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="1 4.2 5 11 9 4.2 6.6 4.2 6.6 1 3.4 1 3.4 4.2 1 4.2" fill="@{fill-color}"/></svg>';
+	.inline-svg-code(@icon-filter-svg);
+	background: @-inline-svg-url @-bg-defaults;
+}
+.icon-up-arrow(@fill-color: @eia-purple) {
+	@icon-filter-svg: ~'<svg id="icon-up-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><polygon points="9 7.8 5 1 1 7.8 3.4 7.8 3.4 11 6.6 11 6.6 7.8 9 7.8" fill="@{fill-color}"/></svg>';
+	.inline-svg-code(@icon-filter-svg);
+	background: @-inline-svg-url @-bg-defaults;
+}
+*/
+//---Right arrow for use in footer and similar---
+.icon-right-arrow-head(@fill-color: tint(@eia-black, 60%)) {
+    @icon-filter-svg: ~'<svg id="icon-right-arrow-head" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 14"><path id="path" d="M1,13L7,7,1,1V13Z" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+/*---External link icon--*/
+.icon-external-link(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13.92 13.92"><polygon points="10 12.92 0.92 12.92 0.92 3.84 5.46 3.84 5.46 5.12 2.2 5.12 2.2 11.63 8.71 11.63 8.71 8.38 10 8.38 10 12.92" fill="@{fill-color}"/><polygon points="12.92 6.44 12.92 0.92 7.39 0.92 9.7 3.22 5 7.92 5.91 8.83 10.61 4.13 12.92 6.44" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+// -Submit search icon ----------------*/
+
+.arrow-button(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 18 18"><g id="icon-submit-arrow"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="@{fill-color}"/><g opacity="0.5"><path d="M9.18,0.72A8.25,8.25,0,1,0,17.43,9,8.25,8.25,0,0,0,9.18.72ZM10,10.57L7.62,12.51V4.77L10,6.7,12.3,8.64Z" fill="@{fill-color}"/></g></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-d-arrow(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-d-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 8"><path id="path" d="M1.2,1.1L7,6.9l5.8-5.8H1.2Z" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-download(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-download" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 22"><g id="download-path"><path id="Path_2385" data-name="Path 2385" d="M14.2,10.2V1.1h-3v9.1H8.2l4.3,7.5,4.3-7.5H14.2Z" fill="@{fill-color}"/><rect id="Rectangle_413" data-name="Rectangle 413" x="1.1" y="16.3" width="22.9" height="4.57" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-filter(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-filter" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 31"><path id="filter-path" d="M28.5,1.7H0.5L11.2,14.3v15h6.6v-15Z" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-grid-column(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-grid-column" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><g id="grid-column-path"><rect x="1" y="0.3" width="20" height="15.33" rx="3" ry="3" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="17.3 12.7 17.3 2.7 14.9 2.7 14.9 12.7 12.4 12.7 12.4 5.2 10 5.2 10 12.7 7.5 12.7 7.5 8.7 5.1 8.7 5.1 12.7 3.3 12.7 3.3 13.3 19 13.3 19 12.7 17.3 12.7" fill="#ffffff"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+// .icon-grid-line(@fill-color: @port-blue, @fill-opacity: 0.5) {
+.icon-grid-line(@fill-color: @eia-blue, @fill-opacity: 1) {
+    @icon-filter-svg: ~'<svg id="icon-grid-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><g id="grid-line-path"><rect x="1" y="0.3" width="20" height="15.33" rx="3" ry="3" fill="@{fill-color}" opacity="@{fill-opacity}"/><polyline points="18.5 12.9 10.9 12.9 3.6 12.9 3.5 12.9 3.5 3.1" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.75"/><polyline points="17 3.3 12.5 9.3 9.2 5.3 5.7 10.5" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="1.5"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-grid-parent-column(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-grid-parent-column" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 16"><g id="grid-parent-column-path"><rect x="1" y="0.3" width="28" height="15.33" rx="3" ry="3" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="25.3 12.7 25.3 2.7 22.9 2.7 22.9 12.7 20.4 12.7 20.4 5.2 18 5.2 18 12.7 15.5 12.7 15.5 8.7 13.1 8.7 13.1 12.7 11.3 12.7 11.3 13.3 27 13.3 27 12.7 25.3 12.7" fill="#ffffff"/><polygon points="7.4 10.1 5.9 7.6 4.4 5 7.4 5 10.4 5 8.9 7.6 7.4 10.1" fill="#ffffff"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-grid-parent-pin(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-grid-parent-pin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 18"><g id="grid-parent-pin-path"><path d="M24.6,16.8L19,11.2a5.5,5.5,0,1,1,2.3-2l5.5,5.5,0.5,2.6ZM14.7,2.1a2.2,2.2,0,1,0,2.2,2.2A2.2,2.2,0,0,0,14.7,2.1Z" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="4.4 12.1 2.6 9 0.7 5.9 4.4 5.9 8.1 5.9 6.2 9 4.4 12.1" fill="@{fill-color}" opacity="@{fill-opacity}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-grid-pin(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-grid-pin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18"><path d="M14.5,16.8L8.8,11.2a5.5,5.5,0,1,1,2.3-2l5.5,5.5,0.5,2.6ZM4.5,2.1A2.2,2.2,0,1,0,6.7,4.2,2.2,2.2,0,0,0,4.5,2.1Z" fill="@{fill-color}" opacity="@{fill-opacity}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-grid-key(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-key" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 10"><path d="M16,3.5V7H14.4V5.2H13.2V7H11.5V5.2H9.3v1H7.5C7.2,8.1,6.2,9.5,4.9,9.5S2.9,8.4,2.4,6.8A1.8,1.8,0,0,1,1,5,1.8,1.8,0,0,1,2.4,3.2C2.9,1.6,3.8.5,4.9,0.5s2.2,1.3,2.5,3H16ZM3.3,4.1a0.9,0.9,0,1,0,0,1.9,0.9,0.9,0,1,0,0-1.9" fill="@{fill-color}" opacity="@{fill-opacity}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-help(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 22"><g id="help-path"><path id="Path_2386" data-name="Path 2386" d="M4.7,4.7c0-1.9,3.7-2,3.7,1.7S6.2,9.7,6.2,14.7H7.6c0.8-5,4.5-5.3,4.5-8.3S10.9,2.8,9.5,2.2,5,1.4,3.6,2.5,1.4,4.9,2.2,6.7s2.3,1.1,2.7.1S4.7,5.3,4.7,4.7" fill="@{fill-color}"/><path id="Path_2387" data-name="Path 2387" d="M8.6,18.4a1.9,1.9,0,1,1-1.9-1.9,1.9,1.9,0,0,1,1.9,1.9" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-key(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-key" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 10"><path d="M16,3.5V7H14.4V5.2H13.2V7H11.5V5.2H9.3v1H7.5C7.2,8.1,6.2,9.5,4.9,9.5S2.9,8.4,2.4,6.8A1.8,1.8,0,0,1,1,5,1.8,1.8,0,0,1,2.4,3.2C2.9,1.6,3.8.5,4.9,0.5s2.2,1.3,2.5,3H16ZM3.3,4.1a0.9,0.9,0,1,0,0,1.9,0.9,0.9,0,1,0,0-1.9" fill="@{fill-color}" opacity="@{fill-opacity}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-l-arrow(@fill-color: @port-blue) {
+    @icon-filter-svg: ~'<svg id="icon-l-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 15"><polygon points="1.5 7.5 4 5.3 6.5 3.1 6.5 7.5 6.5 11.9 4 9.7 1.5 7.5" fill="@{fill-color}"/><rect x="6.5" y="1.4" width="2" height="12.29" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-line-chart(@fill-color: shade(white, 30.2%), @fill-opacity: 0.8) {
+    @icon-filter-svg: ~'<svg id="icon-line-chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31 27"><g id="line-chart-path"><path id="Path_2451" data-name="Path 2451" d="M29.2,25H1.8V2" fill="none" stroke="@{fill-color}" opacity="@{fill-opacity}" stroke-miterlimit="10" stroke-width="2"/><path id="Path_2452" data-name="Path 2452" d="M26.3,4.3l-7,13.6L11,12,4.2,22.2" fill="none" stroke="@{fill-color}" opacity="@{fill-opacity}" stroke-miterlimit="10" stroke-width="4"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-pause(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><rect x="2.1" y="2.1" width="3.3" height="9.9" fill="@{fill-color}"/><rect x="8.6" y="2.1" width="3.3" height="9.9" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-pin(@fill-color: @port-blue, @fill-opacity: 0.5) {
+    @icon-filter-svg: ~'<svg id="icon-pin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path d="M8,9.2L4.9,6.2A3,3,0,1,1,3.6.5a3,3,0,0,1,3,3,3,3,0,0,1-.5,1.6l3,3L9.4,9.5Zm-5.4-8A1.2,1.2,0,1,0,3.8,2.4,1.2,1.2,0,0,0,2.6,1.2Z" fill="@{fill-color}" opacity="@{fill-opacity}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-play(@fill-color: shade(white, 30.2%)) {
+    @icon-filter-svg: ~'<svg id="icon-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><polygon points="1.8 12.9 12.2 7 1.8 1.1 1.8 12.9" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-r-arrow(@fill-color: @port-blue) {
+    @icon-filter-svg: ~'<svg id="icon-r-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 15"><polygon points="13.5 7.5 11 5.3 8.5 3.1 8.5 7.5 8.5 11.9 11 9.7 13.5 7.5" fill="@{fill-color}"/><rect x="6.5" y="1.4" width="2" height="12.29" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-remove(@fill-color: @eia-blue, @bg-fill-color: @eia-blue, @bg-fill-opacity: 0) {
+    @icon-filter-svg: ~'<svg id="icon-remove" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 23"><circle cx="11.5" cy="11.5" r="10.5" fill="@{bg-fill-color}" opacity="@{bg-fill-opacity}"/><polygon points="19.3 16.2 14.6 11.5 19.3 6.8 16.2 3.7 11.5 8.4 6.8 3.7 3.7 6.8 8.4 11.5 3.7 16.2 6.8 19.3 11.5 14.6 16.2 19.3 19.3 16.2" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-reset(@fill-color: @eia-red, @fill-opacity: 0.8) {
+    @icon-filter-svg: ~'<svg id="icon-reset" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="reset-path"><path d="M34.5,18A16.5,16.5,0,1,1,18,1.5,16.5,16.5,0,0,1,34.5,18Z" fill="@{fill-color}" opacity="@{fill-opacity}"/><path d="M18.1,24.5a6.4,6.4,0,1,1,4-11.4l-3.2,2.8,8.4,1.2V8.6l-2.9,2.6a9.4,9.4,0,1,0,2.5,10.1l-3-.4A6.4,6.4,0,0,1,18.1,24.5Z" fill="#ffffff"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-reset-animation(@fill-color: shade(white, 30.2%), @fill-opacity: 0.8) {
+    @icon-filter-svg: ~'<svg id="icon-replay" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><path d="M7,10.7A3.7,3.7,0,1,1,9.3,4.2L7.5,5.7l4.8,0.7V1.6L10.6,3.1a5.4,5.4,0,1,0,1.5,5.8l-1.7-.3A3.7,3.7,0,0,1,7,10.7Z" fill="@{fill-color}" opacity="@{fill-opacity}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-scroll-h {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 10"><g style="isolation:isolate"><g id="icon-scroll-h"><g id="scroll-h-path"><g opacity="0.2" style="mix-blend-mode:darken"><rect x="2.4" y="1.5" width="1" height="7"/><rect x="5.3" y="1.5" width="1" height="7"/><rect x="8.5" y="1.5" width="1" height="7"/><rect x="11.6" y="1.5" width="1" height="7"/></g><g opacity="0.4" style="mix-blend-mode:lighten"><rect x="1.4" y="1.5" width="1" height="7" fill="#ffffff"/><rect x="4.3" y="1.5" width="1" height="7" fill="#ffffff"/><rect x="7.5" y="1.5" width="1" height="7" fill="#ffffff"/><rect x="10.6" y="1.5" width="1" height="7" fill="#ffffff"/></g></g></g></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-scroll-v {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 14"><g style="isolation:isolate"><g id="icon-scroll-v"><g id="scroll-v-path"><g opacity="0.2" style="mix-blend-mode:darken"><rect x="1.5" y="2.4" width="7" height="1"/><rect x="1.5" y="5.3" width="7" height="1"/><rect x="1.5" y="8.5" width="7" height="1"/><rect x="1.5" y="11.6" width="7" height="1"/></g><g opacity="0.4" style="mix-blend-mode:lighten"><rect x="1.5" y="1.4" width="7" height="1" fill="#fff"/><rect x="1.5" y="4.3" width="7" height="1" fill="#fff"/><rect x="1.5" y="7.5" width="7" height="1" fill="#fff"/><rect x="1.5" y="10.6" width="7" height="1" fill="#fff"/></g></g></g></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-sort(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg id="icon-sort" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 16"><g id="sort-path"><g id="group-47"><path id="path" d="M1.2,10.1L7,15.9l5.8-5.8H1.2Z" fill="@{fill-color}"/></g><g id="group-47-2" data-name="group-47"><path id="path-2" data-name="path" d="M12.8,5.9L7,0.1,1.2,5.9H12.8Z" fill="@{fill-color}"/></g></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-sort-down(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg id="icon-sort" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 16"><g id="group-47-2" data-name="group-47"><path id="path-2" data-name="path" d="M12.8,5.9L7,0.1,1.2,5.9H12.8Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-select-arrow-blue(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg id="icon-sort" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 16"><g id="group-47"><path id="path" d="M1.2,10.1L7,15.9l5.8-5.8H1.2Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+}
+
+.icon-select-arrow-green(@fill-color: @eia-green) {
+    @icon-filter-svg: ~'<svg id="icon-sort" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 16"><g id="group-47"><path id="path" d="M1.2,10.1L7,15.9l5.8-5.8H1.2Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+}
+
+.icon-sort-up(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg id="icon-sort" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 16"><g id="group-47"><path id="path" d="M1.2,10.1L7,15.9l5.8-5.8H1.2Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-submit(@fill-color: fade(@eia-green, 80%), @fill-opacity: 0.8) {
+    @icon-filter-svg: ~'<svg id="icon-submit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="submit-path"><path d="M34.5,18A16.5,16.5,0,1,1,18,1.5,16.5,16.5,0,0,1,34.5,18Z" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="28.3 13.5 24.5 9.7 15.4 18.8 11.5 14.9 7.8 18.7 15.4 26.3 15.4 26.3 15.4 26.3 28.3 13.5" fill="#ffffff"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-checkmark(@fill-color: @eia-dark-grey) {
+    @icon-filter-svg: ~'<svg id="icon-checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><polygon points="28.3 13.5 24.5 9.7 15.4 18.8 11.5 14.9 7.8 18.7 15.4 26.3 15.4 26.3 15.4 26.3 28.3 13.5" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-dash(@fill-color: @eia-dark-grey) {
+    @icon-filter-svg: ~'<svg id="icon-dash" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect id="Rectangle_dash" data-name="Rectangle dash" x="10" y="16" width="16" height="6" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-dot(@fill-color: @eia-dark-grey) {
+    @icon-filter-svg: ~'<svg id="icon-dot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12"><circle cx="6" cy="6" r="3" fill="@{fill-color}" /></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-collapse(@fill-color: @eia-blue, @bg-fill-color: @eia-blue, @bg-fill-opacity: 0) {
+    @icon-filter-svg: ~'<svg id="icon-collapse" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="collapse-path"><path d="M34.5,18A16.5,16.5,0,1,1,18,1.5,16.5,16.5,0,0,1,34.5,18Z" fill="@{bg-fill-color}" opacity="@{bg-fill-opacity}"/><rect id="Rectangle_collapse" data-name="Rectangle collapse" x="10" y="15" width="16" height="6" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-single(@fill-color: @eia-blue, @letter: A) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35"><rect width="35" height="35" fill="@{fill-color}"/><text transform="translate(12.44 22.87)" font-size="14" fill="#f7f7f7" font-family="Arial" font-weight="700">@{letter}</text></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-dual(@fill-color-top: @eia-blue, @fill-color-bottom: @eia-green, @letter-top: D, @letter-bottom: A) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35"><polygon points="0 33.87 0 -0.14 34 -0.14 0 33.87" fill="@{fill-color-top}"/><polygon points="1 34.87 35 34.87 35 0.86 1 34.87" fill="@{fill-color-bottom}"/><text transform="translate(4.42 15.36)" font-size="14" fill="#fff" font-family="Arial" font-weight="700">@{letter-top}</text><text transform="translate(19 29.86)" font-size="14" fill="#fff" font-family="Arial" font-weight="700">@{letter-bottom}</text></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-print(@fill-color: @eia-blue, @fill-color-lt: tint(@eia-blue, 40%)) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15.04 13.94"><g id="icon-print"><path d="M13.81,6.24H11.89V2.54L10.08.72h-7V6.24H1.18A.76.76,0,0,0,.43,7v4.45a.2.2,0,0,0,.2.2H3l-.8,1.59H12.74L12,11.64h2.4a.2.2,0,0,0,.21-.2V7A.76.76,0,0,0,13.81,6.24Zm-10.22,0v-5h6.49l1.31,1.32V7.35H3.59ZM3,12.73l.55-1.09.53-1.05h6.75l.53,1.05.54,1.08ZM13.13,9a.52.52,0,1,1,.52-.52A.52.52,0,0,1,13.13,9Z" fill="@{fill-color}"/><polygon points="11.9 2.54 10.08 0.72 10.08 2.54 11.9 2.54" fill="@{fill-color-lt}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-add-download(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37.1 22"><g id="icon-add-downloads"><g id="download-path"><path id="Path_2385" data-name="Path 2385" d="M26.28,10.24V1.09h-3v9.15h-2.9l4.26,7.47,4.27-7.47Z" fill="@{fill-color}"/><rect id="Rectangle_413" data-name="Rectangle 413" x="13.17" y="16.33" width="22.86" height="4.57" fill="@{fill-color}"/></g><path d="M4.52,15.12V11.86H1.24V9.62H4.52V6.36H6.71V9.62H10v2.24H6.71v3.26Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-add-chart(@fill-color: @eia-blue, @fill-color-lt: tint(@eia-blue, 40%)) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28"><g id="icon-add-visual"><rect x="5.6" y="0.9" width="21.8" height="20.52" rx="2" ry="2" fill="@{fill-color-lt}"/><rect x="7.6" y="2.9" width="17.8" height="16.52" fill="#fff"/><rect x="0.7" y="5.8" width="21.8" height="20.52" rx="2" ry="2" fill="@{fill-color}"/><rect x="2.7" y="7.8" width="17.8" height="16.52" fill="#fff"/><path d="M10.4,21V17.4H6.7V14.8h3.7V11.2h2.4v3.6h3.7v2.6H12.8V21Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-lock(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31 31"><g id="icon-lock"><path d="M26.3,13.1H23.9v-4a8.4,8.4,0,0,0-16.8,0v4H4.7a.8.8,0,0,0-.7.8V26.6a3.7,3.7,0,0,0,3.7,3.7H23.3A3.7,3.7,0,0,0,27,26.6V13.9A.8.8,0,0,0,26.3,13.1Zm-9.7,9.1v2.9c0,.6-2.2.6-2.2,0V22.2a2.1,2.1,0,0,1-.7-1.5,1.8,1.8,0,1,1,3.6,0A2.1,2.1,0,0,1,16.6,22.2ZM20,13.1H11v-4a4.5,4.5,0,0,1,9,0Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-unlock(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31 31"><g id="icon-unlock"><path d="M16.6,22.2v2.9c0,.6-2.2.6-2.2,0V22.2a2.1,2.1,0,0,1-.7-1.5,1.8,1.8,0,1,1,3.6,0A2.1,2.1,0,0,1,16.6,22.2ZM4.7,13.1a.8.8,0,0,0-.7.8V26.6a3.8,3.8,0,0,0,3.7,3.7H23.3A3.8,3.8,0,0,0,27,26.6V13.9a.8.8,0,0,0-.7-.8H23.9v-4a8.4,8.4,0,0,0-16.8,0v1.3H11V9.1a4.5,4.5,0,0,1,9,0v4Z" fill="@{fill-color}"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+.icon-submit(@fill-color: @eia-blue) {
+    @icon-filter-svg: ~'<svg id="submit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><path d="M34.5,18A16.5,16.5,0,1,1,18,1.5,16.5,16.5,0,0,1,34.5,18Z" fill="@{fill-color}"/><polygon points="28.3 13.5 24.5 9.7 15.4 18.8 11.5 14.9 7.8 18.7 15.4 26.3 15.4 26.3 15.4 26.3 28.3 13.5" fill="#fff"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+
+// moved from header
+.icon-cancel(@fill-color: @eia-blue, @fill-opacity: 1) {
+    @icon-filter-svg: ~'<svg id="icon-cancel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><g id="cancel-path"><circle cx="18" cy="18" r="16.5" fill="@{fill-color}" opacity="@{fill-opacity}"/><polygon points="25.8 22.7 21.1 18 25.8 13.3 22.7 10.2 18 14.9 13.3 10.2 10.2 13.3 14.9 18 10.2 22.7 13.3 25.8 18 21.1 22.7 25.8 25.8 22.7" fill="#ffffff"/></g></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.icon-open-source-code(@fill-color: @eia-green, @fill-color-lt: fade(@eia-green, 40%)) {
+    @icon-filter-svg: ~'<svg id="icon-open-source-code" xmlns="http://www.w3.org/2000/svg" viewBox="15 15 40 40"><rect x="33.4" y="30.1" width="2.9" height="24.84" transform="translate(13.7 -8.2) rotate(16.7)" fill="@{fill-color}"/><polygon points="43.7 33.9 41.7 36 48.3 42.4 41.7 49 43.8 51.1 52.4 42.4 52.4 42.4 43.7 33.9" fill="@{fill-color}"/><polygon points="25.9 33.9 27.9 36 21.4 42.4 27.9 49 25.8 51.1 17.3 42.4 17.2 42.4 25.9 33.9" fill="@{fill-color}"/></svg>';
+    .inline-svg-code(@icon-filter-svg);
+    background: @-inline-svg-url @-bg-defaults;
+}
+

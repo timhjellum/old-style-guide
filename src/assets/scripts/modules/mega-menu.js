@@ -79,6 +79,11 @@ class PrimaryNavigation {
 
 			}
 		});
+		this.megaMenuOverlay.addEventListener("animationend", (event) => {
+			if (event.animationName === "overlayInactive") {
+				this.megaMenuOverlay.classList.remove("closing");
+			}
+		});
 		window.addEventListener("keydown", (event) => {
 			if (event.key === "Escape") {
 				this.closeMegaMenuOverlay();
@@ -102,18 +107,24 @@ class PrimaryNavigation {
 		this.megaMenuOverlay.setAttribute("aria-modal", "true");
 		this.megaMenuOverlay.setAttribute("aria-hidden", "false");
 		this.megaMenuOverlay.setAttribute("aria-label", "You can close this modal content with the ESC key");
+		this.megaMenuOverlay.classList.remove("closing");
 		this.megaMenuOverlay.classList.add("active")
 		this.body.classList.add("no-scroll");
 		const scrollY = window.scrollY;
-		this.body.style.top = `-${scrollY}`;
+		this.body.style.top = `-${scrollY}px`;
 	}
 
 	closeMegaMenuOverlay() {
+		// Escape calls this on every page, so do nothing unless the menu is open
+		if (!this.megaMenuOverlay.classList.contains("active")) return;
+
 		this.megaMenuOverlay.removeAttribute("role");
 		this.megaMenuOverlay.removeAttribute("tabindex");
 		this.megaMenuOverlay.removeAttribute("aria-modal");
 		this.megaMenuOverlay.removeAttribute("aria-hidden");
 		this.megaMenuOverlay.removeAttribute("aria-label");
+		// .closing keeps the overlay on screen while it fades out
+		this.megaMenuOverlay.classList.add("closing");
 		this.megaMenuOverlay.classList.remove("active")
 		this.body.classList.remove("no-scroll");
 		const scrollY = this.body.style.top;

@@ -1,0 +1,23 @@
+// Form element defaults and the standalone .link-button.
+// These have to load before the layout and spacing classes. All other form styles are in components/forms/forms.less.
+form {
+    font-size: var(--base-font-size);
+    font-weight: var(--400);
+    font-family: "Jost", sans-serif;
+    line-height: 1.1;
+}
+
+button,
+input,
+select,
+textarea,
+fieldset,
+legend {
+    font-weight: var(--400);
+    font-family: "Jost", sans-serif;
+    line-height: 1.1;
+}
+
+.link-button {
+    .link-button();
+}
